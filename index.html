@@ -2,8 +2,14 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>Noticia tenis 28-29 diciembre 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Musetti elimina a Alcaraz y Djokovic alcanza la final en Riad</title>
+<meta property="og:title" content="Musetti elimina a Alcaraz y Djokovic alcanza la final en Riad">
+<meta property="og:description" content="Musetti vence a Alcaraz 6-4, 7-5 y Djokovic a Zverev 6-3, 6-4 en las semis del Six Kings Slam">
+<meta property="og:image" content="https://img.youtube.com/vi/ZfOihWB3euw/hqdefault.jpg">
+<meta property="article:modified_time" content="2026-12-29T22:45:00+01:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -11,29 +17,50 @@
     background: #F4F2F2;
     color: #1C1718;
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    font-size: 15px;
-    line-height: 1.45;
+    line-height: 1.5;
     max-width: 360px;
     margin: 0 auto;
-    padding: 0 16px 24px;
+    padding: 0 16px 32px;
   }
-  .header {
+  header {
     background: #6B0F1A;
-    color: #fff;
-    padding: 14px 16px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin: 0 -16px 12px;
+    color: #FFFFFF;
+    padding: 16px;
+    margin: 0 -16px 16px;
   }
-  .header h1 {
-    font-size: 17px;
+  header h1 {
+    font-size: 1.25rem;
     font-weight: 700;
-    letter-spacing: 0.2px;
+    line-height: 1.3;
   }
-  .header .fecha {
-    font-size: 13px;
-    opacity: 0.95;
+  header .fecha {
+    font-size: 0.85rem;
+    opacity: 0.9;
+    margin-top: 6px;
+  }
+  .resumen {
+    background: #FFFFFF;
+    border: 1px solid #E3DDDD;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 16px;
+    font-size: 0.95rem;
+  }
+  .resumen p { margin-bottom: 8px; }
+  .resumen p:last-child { margin-bottom: 0; }
+  h2 {
+    color: #6B0F1A;
+    font-size: 1.1rem;
+    margin: 20px 0 10px;
+    font-weight: 700;
+  }
+  .torneo {
+    font-size: 0.9rem;
+    color: #655C5E;
+    font-weight: 600;
+    margin: 14px 0 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
   }
   .card {
     background: #FFFFFF;
@@ -42,155 +69,180 @@
     padding: 14px;
     margin-bottom: 12px;
   }
-  .resumen {
-    background: #F3E6E8;
-    border: 1px solid #E3DDDD;
-    border-radius: 10px;
-    padding: 14px;
-    margin-bottom: 12px;
-    font-size: 14px;
-    color: #1C1718;
-  }
-  h2 {
-    color: #6B0F1A;
-    font-size: 16px;
-    font-weight: 700;
-    margin-bottom: 10px;
-  }
-  h3 {
-    color: #6B0F1A;
-    font-size: 14px;
-    font-weight: 700;
-    margin: 12px 0 6px;
-  }
-  p { margin-bottom: 8px; color: #1C1718; }
-  .sec { color: #655C5E; font-size: 13px; }
-  .match {
+  .card p { margin-bottom: 8px; font-size: 0.92rem; }
+  .card p:last-child { margin-bottom: 0; }
+  .partido-header {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
     gap: 10px;
-    margin-bottom: 10px;
-    padding-bottom: 10px;
-    border-bottom: 1px solid #E3DDDD;
+    margin-bottom: 8px;
   }
-  .match:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-  .match-info { flex: 1; }
+  .partido-header .nombres { flex: 1; font-weight: 600; font-size: 0.95rem; }
   .score {
     font-family: "Barlow Condensed", sans-serif;
     font-weight: 700;
-    font-size: 18px;
+    font-size: 1.15rem;
     color: #6B0F1A;
     white-space: nowrap;
-    text-align: right;
   }
-  a { color: #6B0F1A; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .highlights a {
+  .video-wrap {
+    margin-top: 10px;
+    position: relative;
+  }
+  .video-wrap a {
     display: block;
-    margin-bottom: 10px;
+    position: relative;
+    text-decoration: none;
   }
-  .thumb {
+  .video-wrap img {
     width: 100%;
     border-radius: 6px;
-    border: 1px solid #E3DDDD;
     display: block;
   }
-  .fuentes li { margin-bottom: 6px; font-size: 13px; }
-  .pie {
-    text-align: center;
-    font-size: 12px;
-    color: #655C5E;
-    margin-top: 16px;
-    padding-top: 12px;
-    border-top: 1px solid #E3DDDD;
+  .play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 48px;
+    height: 48px;
+    background: rgba(107, 15, 26, 0.85);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-  ul { padding-left: 18px; }
+  .play-icon::after {
+    content: "";
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 16px solid #fff;
+    margin-left: 3px;
+  }
+  .video-caption {
+    font-size: 0.8rem;
+    color: #655C5E;
+    margin-top: 4px;
+  }
+  .mas-videos {
+    font-size: 0.8rem;
+    margin-top: 4px;
+  }
+  .mas-videos a { color: #6B0F1A; }
+  .cita {
+    background: #F3E6E8;
+    border-left: 3px solid #6B0F1A;
+    padding: 10px 12px;
+    margin: 10px 0;
+    font-size: 0.9rem;
+    font-style: italic;
+  }
+  .fuentes {
+    margin-top: 24px;
+    font-size: 0.85rem;
+  }
+  .fuentes ul { padding-left: 18px; }
+  .fuentes li { margin-bottom: 6px; }
+  .fuentes a { color: #6B0F1A; }
+  footer {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #E3DDDD;
+    font-size: 0.8rem;
+    color: #655C5E;
+    text-align: center;
+  }
+  footer .actualizado { margin-top: 6px; font-weight: 600; color: #1C1718; }
 </style>
 </head>
 <body>
 
-<div class="header">
-  <h1>Noticia de tenis</h1>
-  <div class="fecha">28-29 dic 2026</div>
-</div>
+<header>
+  <h1>Musetti elimina a Alcaraz y Djokovic alcanza la final en Riad</h1>
+  <div class="fecha">28-29 de diciembre de 2026</div>
+</header>
 
-<div class="resumen">
-  Las semifinales del Six Kings Slam en Riad definieron la final entre Novak Djokovic y Lorenzo Musetti. Musetti eliminó a Carlos Alcaraz en dos sets y Djokovic superó al número uno Alexander Zverev. El miércoles se disputarán el partido por el tercer puesto y la final. Alcaraz reconoció molestias en la rodilla derecha tras un mes sin competir.
-</div>
+<section class="resumen">
+  <p>Lorenzo Musetti sorprendió a Carlos Alcaraz en las semifinales del Six Kings Slam de Riad y se clasificó para la final. El italiano no concedió ni un solo punto de quiebre y cerró 6-4, 7-5.</p>
+  <p>En la otra semifinal, Novak Djokovic superó a Alexander Zverev por 6-3, 6-4 y disputará el título el miércoles ante Musetti. Alcaraz y Zverev jugarán el partido por el tercer puesto el mismo día.</p>
+  <p>Alcaraz reconoció molestias en la rodilla derecha y advirtió que podría reducir su calendario en 2027 si es necesario.</p>
+</section>
+
+<h2>Resultados de los torneos principales</h2>
+
+<div class="torneo">Six Kings Slam (exhibición) · Riad</div>
 
 <div class="card">
-  <h2>Resultados de los torneos principales</h2>
-  <h3>Six Kings Slam (exhibición, Riad)</h3>
-
-  <div class="match">
-    <div class="match-info">
-      <p><strong>Lorenzo Musetti d. Carlos Alcaraz</strong> 6-4, 7-5</p>
-      <p class="sec">Musetti, sustituto de última hora, no concedió ni una bola de break. Rompió el saque de Alcaraz en el tercer juego del primer set y de nuevo en el undécimo del segundo. El italiano perdió solo 10 puntos con su servicio. Alcaraz, con poco ritmo tras un mes de descanso, no encontró huecos para atacar. El partido duró 1 h 27-29 min. Musetti jugará la final; Alcaraz el partido por el tercer puesto.</p>
-    </div>
-    <div class="score">6-4<br>7-5</div>
+  <div class="partido-header">
+    <div class="nombres">Lorenzo Musetti d. Carlos Alcaraz</div>
+    <div class="score">6-4, 7-5</div>
   </div>
-
-  <div class="match">
-    <div class="match-info">
-      <p><strong>Novak Djokovic d. Alexander Zverev</strong> 6-3, 6-4</p>
-      <p class="sec">Djokovic no afrontó ninguna bola de break en el primer set y rompió en el primer juego del segundo. Mantuvo el control con un servicio sólido y cerró en 91 minutos. Es su segunda victoria seguida sobre el número uno del ranking (tras Pekín en octubre). Djokovic disputa la final el miércoles; Zverev el partido por el tercer puesto ante Alcaraz.</p>
-    </div>
-    <div class="score">6-3<br>6-4</div>
-  </div>
-
-  <p class="sec">Final: Djokovic – Musetti (miércoles 30 de diciembre, no antes de las 19:00 hora peninsular, Netflix). Partido por el 3.er puesto: Alcaraz – Zverev (aprox. 17:30 hora peninsular).</p>
-  <p class="sec">Premio al campeón: 6 millones de dólares. Cada participante recibe 1,5 millones solo por jugar.</p>
-</div>
-
-<div class="card">
-  <h2>Foco en jugadores españoles</h2>
-  <p>Carlos Alcaraz cayó en semifinales del Six Kings Slam ante Musetti. Era su primer partido desde finales de noviembre (ATP Finals y Copa Davis). Jugó con vendaje en la rodilla derecha.</p>
-  <p>Tras el partido declaró: «Estaba un poco preocupado por mi rodilla derecha y me sometí a sesiones de tratamiento después de las vacaciones, pero no fue la razón por la que perdí hoy. Musetti jugó muy bien». También señaló falta de ritmo tras un mes casi sin tocar la raqueta.</p>
-  <p>Sobre 2027 añadió que podría saltarse algún torneo si necesita recuperarse: escuchará a su cuerpo y no dudará en retirarse si es necesario. El miércoles juega el partido por el tercer puesto ante Zverev (aprox. 17:30 hora peninsular).</p>
-  <p>No se registraron otros resultados relevantes de jugadores españoles en el circuito principal en estas dos jornadas.</p>
-</div>
-
-<div class="card">
-  <h2>Challengers e ITF con españoles</h2>
-  <p>No se localizaron resultados destacados de jugadores españoles en Challenger o ITF disputados el 28 o 29 de diciembre de 2026.</p>
-</div>
-
-<div class="card">
-  <h2>Highlights</h2>
-  <div class="highlights">
+  <p>Musetti, que entró en el cuadro como reemplazo de Alex de Minaur, firmó su primera victoria sobre Alcaraz en pista dura. El italiano rompió el saque del español en el tercer juego del primer set y mantuvo la ventaja hasta el final. En el segundo, Alcaraz no encontró ni una bola de break; Musetti volvió a quebrar con 5-5 y cerró el partido en 1 h 27 min.</p>
+  <p>El italiano perdió solo 10 puntos con su servicio y no concedió ninguna oportunidad de quiebre. Alcaraz, con escaso ritmo tras un mes sin competir, no estuvo a su nivel habitual.</p>
+  <div class="video-wrap">
     <a href="https://www.youtube.com/watch?v=ZfOihWB3euw" target="_blank" rel="noopener">
-      <img class="thumb" src="https://img.youtube.com/vi/ZfOihWB3euw/hqdefault.jpg" alt="Highlights Musetti vs Alcaraz">
-      <span class="sec">Musetti – Alcaraz (highlights)</span>
+      <img src="https://img.youtube.com/vi/ZfOihWB3euw/hqdefault.jpg" alt="Highlights Musetti vs Alcaraz">
+      <div class="play-icon"></div>
     </a>
-    <a href="https://www.youtube.com/watch?v=KE9GreRD5YA" target="_blank" rel="noopener">
-      <img class="thumb" src="https://img.youtube.com/vi/KE9GreRD5YA/hqdefault.jpg" alt="Highlights Djokovic vs Zverev">
-      <span class="sec">Djokovic – Zverev (highlights)</span>
-    </a>
+    <div class="video-caption">Highlights Musetti-Alcaraz · House of Highlights</div>
   </div>
-  <p class="sec">Más cobertura: <a href="https://www.skysports.com/tennis/news/13628194/six-kings-slam-carlos-alcaraz-upset-by-lorenzo-musetti-as-novak-djokovic-takes-down-alexander-zverev" target="_blank" rel="noopener">Sky Sports</a> · <a href="https://as.com/tenis/mas_tenis/tropiezo-millonario-f202612-n/" target="_blank" rel="noopener">AS</a> · <a href="https://www.repubblica.it/sport/tennis/2026/12/28/diretta/diretta_six_kings_slam_musetti_alcaraz-425830948/" target="_blank" rel="noopener">la Repubblica</a></p>
 </div>
 
 <div class="card">
-  <h2>Posts de 𝕏</h2>
-  <p>No se localizaron publicaciones relevantes de cuentas oficiales (@atptour, @WTA, torneo o jugadores) sobre los partidos de estas jornadas.</p>
+  <div class="partido-header">
+    <div class="nombres">Novak Djokovic d. Alexander Zverev</div>
+    <div class="score">6-3, 6-4</div>
+  </div>
+  <p>Djokovic dominó desde el inicio. Perdió solo cinco puntos con el saque en el primer set (44 minutos) y quebró de inmediato en el segundo. Zverev, que arrastraba molestias en la espalda, no pudo imponer su ritmo y cedió en 1 h 31 min.</p>
+  <p>El serbio alcanza por primera vez la final del Six Kings Slam. El miércoles 30 de diciembre (no antes de las 19:00 hora española) se medirá a Musetti por el premio de seis millones de dólares. Alcaraz y Zverev disputarán el tercer puesto a las 17:30.</p>
+  <div class="video-wrap">
+    <a href="https://www.youtube.com/watch?v=KE9GreRD5YA" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/KE9GreRD5YA/hqdefault.jpg" alt="Highlights Djokovic vs Zverev">
+      <div class="play-icon"></div>
+    </a>
+    <div class="video-caption">Highlights Djokovic-Zverev · Netflix Sports</div>
+  </div>
 </div>
 
+<h2>Foco en jugadores españoles</h2>
+
 <div class="card">
+  <p>Carlos Alcaraz volvió a la competición tras un mes de parón y cayó en semifinales. El murciano saltó a la pista con un estabilizador en la rodilla derecha, la misma que le molestó al final de 2026.</p>
+  <div class="cita">«Estaba un poco preocupado por mi rodilla derecha y me sometí a sesiones de tratamiento después de las vacaciones, pero no fue la razón por la que perdí hoy. Espero que mi rodilla mejore en los próximos días.»</div>
+  <p>Alcaraz también admitió falta de ritmo tras las vacaciones y dejó claro que priorizará la salud en 2027: si necesita recuperarse, no dudará en saltarse torneos. El miércoles 30 se enfrentará a Zverev por el tercer puesto (17:30, Netflix).</p>
+  <p>Martín Landaluce, campeón de las Next Gen ATP Finals el 13 de diciembre, no compitió en estas fechas. Su título cierra un año de despegue en el que alcanzó el puesto 55 del ranking.</p>
+</div>
+
+<h2>Challengers e ITF con españoles</h2>
+
+<div class="card">
+  <p>No se registraron resultados relevantes de jugadores españoles en Challengers o ITF durante el 28 y 29 de diciembre de 2026.</p>
+</div>
+
+<h2>Posts de 𝕏</h2>
+
+<div class="card">
+  <p>No se localizaron publicaciones relevantes de cuentas oficiales</p>
+</div>
+
+<section class="fuentes">
   <h2>Fuentes</h2>
-  <ul class="fuentes">
-    <li>Sky Sports – <a href="https://www.skysports.com/tennis/news/13628194/six-kings-slam-carlos-alcaraz-upset-by-lorenzo-musetti-as-novak-djokovic-takes-down-alexander-zverev" target="_blank" rel="noopener">Six Kings Slam: Alcaraz upset by Musetti, Djokovic beats Zverev</a></li>
-    <li>AS – <a href="https://as.com/tenis/mas_tenis/tropiezo-millonario-f202612-n/" target="_blank" rel="noopener">Tropiezo millonario (Alcaraz-Musetti)</a></li>
-    <li>Tennis Majors – <a href="https://www.tennismajors.com/atp/the-right-knee-concerns-me-a-little-bit-alcaraz-reveals-knee-treatment-ahead-of-his-australian-open-title-defence-868573.html" target="_blank" rel="noopener">Alcaraz on right knee concerns</a></li>
-    <li>Mundo Deportivo – <a href="https://www.mundodeportivo.com/tenis/20261229/1004267804/alcaraz-derrota-six-kings-slam-poco-preocupado-mi-rodilla-derecha-me-someti-sesiones-tratamiento-vacaciones-espero-mejore-proximos-dias.html" target="_blank" rel="noopener">Declaraciones de Alcaraz sobre la rodilla</a></li>
-    <li>Flashscore – <a href="https://www.flashscore.es/noticias/tenis-six-kings-slam-alcaraz-pierde-contra-musetti/ja6MWvWg/" target="_blank" rel="noopener">Alcaraz pierde la semifinal</a></li>
+  <ul>
+    <li>AS — <a href="https://as.com/tenis/mas_tenis/tropiezo-millonario-f202612-n/" target="_blank" rel="noopener">Tropiezo millonario</a></li>
+    <li>AS — <a href="https://as.com/tenis/mas_tenis/alcaraz-espero-que-el-estado-de-mi-rodilla-mejore-en-los-proximos-dias-f202612-n/" target="_blank" rel="noopener">Alcaraz: «Espero que el estado de mi rodilla mejore»</a></li>
+    <li>Sky Sports — <a href="https://www.skysports.com/tennis/news/13628194/six-kings-slam-carlos-alcaraz-upset-by-lorenzo-musetti-as-novak-djokovic-takes-down-alexander-zverev" target="_blank" rel="noopener">Musetti upsets Alcaraz, Djokovic beats Zverev</a></li>
+    <li>Mundo Deportivo — <a href="https://www.mundodeportivo.com/tenis/20261229/1004267804/alcaraz-derrota-six-kings-slam-poco-preocupado-mi-rodilla-derecha-me-someti-sesiones-tratamiento-vacaciones-espero-mejore-proximos-dias.html" target="_blank" rel="noopener">Alcaraz habla de su rodilla</a></li>
+    <li>ATP Tour — <a href="https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday" target="_blank" rel="noopener">Landaluce gana las Next Gen ATP Finals</a></li>
   </ul>
-</div>
+</section>
 
-<div class="pie">
-  Resumen generado con inteligencia artificial a partir de las fuentes indicadas. Puede contener errores.<br>
-  Actualizado: 29 de diciembre de 2026, 18:30
-</div>
+<footer>
+  <p>Resumen generado con inteligencia artificial a partir de las fuentes indicadas. Puede contener errores.</p>
+  <p class="actualizado">Actualizado: 29 de diciembre de 2026, 22:45</p>
+</footer>
 
 </body>
 </html>

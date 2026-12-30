@@ -89,6 +89,7 @@ li{margin:0 0 6px}
 .radar{display:block;width:100%;max-width:420px;height:auto;margin:0 auto}
 .radar text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;fill:var(--texto)}
 .radar .n{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:22px;fill:var(--acento)}
+.radar .p{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:400;font-size:13px;fill:var(--sec)}
 .dos{display:grid;gap:12px}
 @media(min-width:560px){.dos{grid-template-columns:1fr 1fr}.dos .tarjeta{margin:0}}
 details{background:var(--tarjeta);border:1px solid var(--borde);border-radius:10px;margin-top:24px}
@@ -117,9 +118,10 @@ dd{margin:2px 0 0;color:var(--sec)}
 .dibujos svg{width:72px;height:auto}
 .filas{margin:16px 0 0;padding:0;list-style:none}
 .filas>li{border-top:1px solid var(--borde);padding:10px 0;margin:0}
-.fila-nota{display:grid;grid-template-columns:1fr 30px;gap:10px;align-items:center;height:22px}
+.fila-nota{display:grid;grid-template-columns:1fr 92px;gap:10px;align-items:center;height:22px}
 .fila-nota svg{width:100%;height:12px;display:block}
-.fila-nota .num{font-size:19px;text-align:right}
+.fila-nota .num{font-size:19px}
+.pal{font-size:14px;color:var(--sec)}
 .veredicto p{font-size:17px}
 .veredicto p:last-child{margin:0}
 footer{max-width:640px;margin:0 auto;padding:8px 16px calc(24px + env(safe-area-inset-bottom));color:var(--sec);font-size:14px}
@@ -162,7 +164,17 @@ const FORMULA = {
   ajuste_maximo: 10,
   minimo: 5,
   maximo: 95,
-  diferencia_minima: 8   // por debajo, "prácticamente iguales"
+  diferencia_minima: 4,  // en la nota final; por debajo, "prácticamente iguales"
+  // Nota que se enseña: calculada -> interna (10 a 95, la usa el test) -> final (50 a 95, la que se ve).
+  mostrada: {
+    desde_catalogo: 30,  // con estas raquetas o más, la nota es la posición en la lista
+    estirar: 1.6,        // con menos: 50 + (nota - 50) x 1,6
+    minimo: 10,
+    maximo: 95,
+    final: [50, 95],     // la escala interna pasa a esta
+    palabras: [[85, "Muy alta"], [75, "Alta"], [65, "Media"], [0, "Justa"]],
+    grafico: [40, 100]   // centro y borde del radar; principio y fin de las barras
+  }
 };
 
 /* =====================================================================
@@ -173,7 +185,8 @@ const FORMULA = {
 const ENCAJE = {
   objetivo: 75,          // nota a partir de la cual una raqueta "cumple"
   base: 0.4,             // todas las notas cuentan algo
-  fuera_de_nivel: 10     // puntos que pierde por cada escalón de nivel
+  fuera_de_nivel: 10,    // puntos que pierde por cada escalón que le falta al jugador
+  minimo_recomendar: 60  // por debajo no se recomienda
 };
 const NIVELES = ["iniciación", "intermedio", "avanzado", "competición"];
 const PREGUNTAS = [
@@ -276,6 +289,25 @@ const CATALOGO = (typeof RAQUETAS !== "undefined" && Array.isArray(RAQUETAS) ? R
     buscar: plano([r.marca, r.modelo, r.version, r.anio].join(" "))
   }))
   .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
+// Desde aquí, r.notas es la nota interna (test y encaje) y r.final la que se ve.
+const POR_POSICION = CATALOGO.length >= FORMULA.mostrada.desde_catalogo;
+NOTAS.forEach(({ id }) => {
+  const M = FORMULA.mostrada, con = CATALOGO.filter(r => esNum(r.notas[id])), calc = con.map(r => r.notas[id]);
+  const porDebajo = calc.map(v => calc.filter(o => o < v).length), tope = Math.max(...porDebajo);
+  con.forEach((r, i) => {
+    if (POR_POSICION) {
+      r.notas[id] = tope ? Math.round(M.minimo + (M.maximo - M.minimo) * porDebajo[i] / tope) : 50;
+      (r.supera = r.supera || {})[id] = Math.floor(100 * porDebajo[i] / con.length);
+    } else r.notas[id] = limitar(Math.round(50 + (calc[i] - 50) * M.estirar), M.minimo, M.maximo);
+  });
+});
+CATALOGO.forEach(r => {
+  const M = FORMULA.mostrada, [a, b] = M.final;
+  r.final = {};
+  NOTAS.forEach(({ id }) => { const v = r.notas[id]; r.final[id] = esNum(v) ? Math.round(a + (v - M.minimo) * (b - a) / (M.maximo - M.minimo)) : null; });
+});
+const palabra = v => esNum(v) ? FORMULA.mostrada.palabras.find(p => v >= p[0])[1] : "";
+const enGrafico = v => { const [a, b] = FORMULA.mostrada.grafico; return limitar((v - a) / (b - a), 0, 1); };
 const PORID = new Map(CATALOGO.map(r => [String(r.id), r]));
 const MEDIA = {};
 NOTAS.forEach(n => {
@@ -336,7 +368,7 @@ function radar(rs) {
   NOTAS.forEach((n, i) => { const p = pos(i, 1); s += `<path d="M${cx} ${cy}L${p[0].toFixed(1)} ${p[1].toFixed(1)}" stroke="#E3DDDD"/>`; });
   rs.forEach((r, j) => {
     const t = TRAZOS[j];
-    const pts = NOTAS.map((n, i) => esNum(r.notas[n.id]) ? pos(i, r.notas[n.id] / 100) : null).filter(Boolean);
+    const pts = NOTAS.map((n, i) => esNum(r.final[n.id]) ? pos(i, enGrafico(r.final[n.id])) : null).filter(Boolean);
     s += `<polygon points="${pts.map(p => p.map(q => q.toFixed(1)).join(",")).join(" ")}" fill="${t.color}" fill-opacity="${solo ? 0.14 : 0.06}" stroke="${t.color}" stroke-width="2.500" stroke-linejoin="round" ${t.dash ? `stroke-dasharray="${t.dash}"` : ""}/>`;
     s += pts.map(p => marca(t, p[0], p[1])).join("");
   });
@@ -344,17 +376,17 @@ function radar(rs) {
   NOTAS.forEach((n, i) => {
     let [x, y, a] = et[i];
     if (solo) {
-      const v = rs[0].notas[n.id], txt = (esNum(v) ? v : "–") + (rs[0].aprox[n.id] && esNum(v) ? "*" : "");
-      s += `<text x="${x}" y="${i === 0 ? 16 : y}" text-anchor="${a}">${n.nombre}</text><text class="n" x="${x}" y="${(i === 0 ? 16 : y) + 21}" text-anchor="${a}">${txt}</text>`;
+      const v = rs[0].final[n.id], txt = (esNum(v) ? v : "–") + (rs[0].aprox[n.id] && esNum(v) ? "*" : "");
+      s += `<text x="${x}" y="${i === 0 ? 16 : y}" text-anchor="${a}">${n.nombre}</text><text class="n" x="${x}" y="${(i === 0 ? 16 : y) + 21}" text-anchor="${a}">${txt}<tspan class="p" dx="4">${palabra(v)}</tspan></text>`;
     } else s += `<text x="${x}" y="${i === 0 ? 40 : i === 3 ? y + 2 : y + 5}" text-anchor="${a}">${n.nombre}</text>`;
   });
-  const alt = rs.map(r => r.nombre + ": " + NOTAS.map(n => n.nombre.toLowerCase() + " " + (esNum(r.notas[n.id]) ? r.notas[n.id] : "sin dato")).join(", ")).join(". ");
-  return `<svg class="radar" viewBox="-18 0 356 ${solo ? 276 : 258}" role="img" aria-label="Gráfico con las seis notas de 0 a 100. ${esc(alt)}.">${s}</svg>`;
+  const alt = rs.map(r => r.nombre + ": " + NOTAS.map(n => n.nombre.toLowerCase() + " " + (esNum(r.final[n.id]) ? r.final[n.id] + ", " + palabra(r.final[n.id]).toLowerCase() : "sin dato")).join("; ")).join(". ");
+  return `<svg class="radar" viewBox="-18 0 356 ${solo ? 276 : 258}" role="img" aria-label="Gráfico con las seis notas, de 50 a 95. ${esc(alt)}.">${s}</svg>`;
 }
 const muestraTrazo = j => { const t = TRAZOS[j]; return `<svg width="44" height="14" viewBox="0 0 44 14" aria-hidden="true"><path d="M0 7H44" stroke="${t.color}" stroke-width="2.500" ${t.dash ? `stroke-dasharray="${t.dash}"` : ""}/>${marca(t, 22, 7)}</svg>`; };
 function barraNota(v, j) {
   const t = TRAZOS[j];
-  return `<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6H200" stroke="#E3DDDD" stroke-width="2"/><path d="M0 6H${(v || 0) * 2}" stroke="${t.color}" stroke-width="6" ${t.dash ? `stroke-dasharray="${t.dash}"` : ""}/></svg>`;
+  return `<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6H200" stroke="#E3DDDD" stroke-width="2"/><path d="M0 6H${esNum(v) ? (enGrafico(v) * 200).toFixed(1) : 0}" stroke="${t.color}" stroke-width="6" ${t.dash ? `stroke-dasharray="${t.dash}"` : ""}/></svg>`;
 }
 
 /* ---------- Estado ---------- */
@@ -379,9 +411,14 @@ function pesosDelTest() {
   PREGUNTAS.forEach(p => { const o = elegida(p.id); if (o) for (const k in o.p) w[k] += o.p[k]; });
   return w;
 }
+// "nivel" es a partir de cuál se aprovecha la raqueta, no un tope.
+function nivelMinimo(r) {
+  const n = [].concat(r.nivel || []).map(x => NIVELES.indexOf(x)).filter(i => i >= 0);
+  return n.length ? Math.min(...n) : -1;
+}
 function saltoNivel(r) {
-  const yo = NIVELES.indexOf(respuestas.nivel), ella = (r.nivel || []).map(n => NIVELES.indexOf(n)).filter(i => i >= 0);
-  return yo < 0 || !ella.length ? 0 : Math.min(...ella.map(i => Math.abs(i - yo)));
+  const yo = NIVELES.indexOf(respuestas.nivel);
+  return yo < 0 ? 0 : Math.max(0, nivelMinimo(r) - yo);
 }
 function encaje(r, w) {
   let suma = 0, total = 0;
@@ -408,7 +445,7 @@ function explicar(r) {
     else if (CATALOGO.length > 1 && dif <= -3) { no.push(`Dices que ${o.d}, y esta ${n.menos} que la media.`); usadas.add(o.n); }
     else { si.push(`Dices que ${o.d}: en ${n.pide} está en la media.`); usadas.add(o.n); }
   });
-  if (!si.length) si.push(saltoNivel(r) ? "No destaca en lo que pides: sale aquí porque hay pocas raquetas en la lista." : "Encaja con tu nivel, aunque no destaca en lo que pides.");
+  if (!si.length) si.push(saltoNivel(r) ? "No destaca en lo que pides." : "Encaja con tu nivel, aunque no destaca en lo que pides.");
   // Qué se pierde: primero lo que el jugador ha pedido; si no, su punto más flojo.
   let pierde = no[0];
   if (!pierde) {
@@ -432,7 +469,7 @@ const volver = () => `<div class="volver"><button class="enlace" data-volver>Vol
 const casilla = r => `<label class="marcar"><input type="checkbox" data-sel="${esc(r.id)}" ${seleccion.includes(String(r.id)) ? "checked" : ""}>Comparar<span class="oculto"> ${esc(r.nombre)}</span></label>`;
 function tarjetaLista(r, nota) {
   const d = nota ? [NOTA[nota]] : destacadas(r, 2);
-  const txt = d.map(n => `<b>${n.nombre}</b> <span class="num">${esNum(r.notas[n.id]) ? r.notas[n.id] : "–"}</span>${r.aprox[n.id] ? " aproximada" : ""}`).join(" · ");
+  const txt = d.map(n => `<b>${n.nombre}</b> <span class="num">${esNum(r.final[n.id]) ? r.final[n.id] : "–"}</span> ${palabra(r.final[n.id])}${r.aprox[n.id] ? " (aproximada)" : ""}`).join(" · ");
   return `<li class="tarjeta ficha-lista"><div class="dibujo">${dibujo(r, true)}</div>
 <a class="cuerpo" href="${url(r)}"><h3>${esc(r.nombre)}</h3><span class="sec peq">${esc(r.detalle)}</span><p>${esc(r.frase)}</p><span class="destaca">${nota ? "" : "Destaca en "}${txt}</span></a>${casilla(r)}</li>`;
 }
@@ -473,7 +510,7 @@ function pInicio() {
 function pEstilo(e) {
   if (!NOTA[e]) return ir("#/", true);
   const rs = CATALOGO.slice().sort((a, b) => (b.notas[e] ?? -1) - (a.notas[e] ?? -1));
-  $("#app").innerHTML = `${volver()}<h1 tabindex="-1">${NOTA[e].busca}</h1><p class="sec" style="margin-top:6px">Ordenadas de más a menos ${NOTA[e].pide}. Notas de 0 a 100.</p>${LISTA_HTML}`;
+  $("#app").innerHTML = `${volver()}<h1 tabindex="-1">${NOTA[e].busca}</h1><p class="sec" style="margin-top:6px">Ordenadas de más a menos ${NOTA[e].pide}. Notas de 50 a 95.</p>${LISTA_HTML}`;
   pintarLista(rs, e);
 }
 function pTest(n) {
@@ -503,7 +540,7 @@ function pTest(n) {
 }
 function frenteActual(r, act) {
   if (!act || act === r) return "";
-  const d = NOTAS.filter(n => esNum(r.notas[n.id]) && esNum(act.notas[n.id])).map(n => ({ n, d: r.notas[n.id] - act.notas[n.id] })).filter(x => Math.abs(x.d) >= FORMULA.diferencia_minima).sort((a, b) => Math.abs(b.d) - Math.abs(a.d));
+  const d = NOTAS.filter(n => esNum(r.notas[n.id]) && esNum(act.notas[n.id])).map(n => ({ n, d: r.final[n.id] - act.final[n.id] })).filter(x => Math.abs(x.d) >= FORMULA.diferencia_minima).sort((a, b) => Math.abs(b.d) - Math.abs(a.d));
   const mas = d.filter(x => x.d > 0).slice(0, 2).map(x => x.n.pide), menos = d.filter(x => x.d < 0).slice(0, 2).map(x => x.n.pide);
   const t = !d.length ? "es prácticamente igual" : [mas.length ? "ganas " + lista(mas) : "", menos.length ? "pierdes " + lista(menos) : ""].filter(Boolean).join(", pero ");
   return `<p class="pierde"><b>Frente a tu ${esc(act.nombre)}:</b> ${t}.</p>`;
@@ -513,7 +550,7 @@ function tarjetaResultado(x, act, etiqueta) {
   return `<article class="tarjeta"><div class="res">${dibujo(x.r, true)}<div>${etiqueta ? `<span class="etiqueta">${etiqueta}</span>` : ""}${x.r === act ? `<span class="etiqueta">Es la que usas</span>` : ""}
 <h3>${esc(x.r.nombre)}</h3><span class="sec peq">${esc(x.r.detalle)}</span><p class="encaje"><span class="num">${x.e}%</span> de encaje</p></div></div>
 <ul class="motivos">${e.si.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
-${fuera ? `<p style="margin:8px 0 0">Está pensada para nivel ${esc(lista(x.r.nivel))}, no para el tuyo.</p>` : ""}
+${fuera ? `<p style="margin:8px 0 0">Se aprovecha a partir de nivel ${NIVELES[nivelMinimo(x.r)]}: quizá sea pronto para ella.</p>` : ""}
 <p class="pierde"><b>Qué pierdes:</b> ${esc(e.pierde)}</p>${frenteActual(x.r, act)}
 <div style="margin-top:14px"><a class="boton claro" href="${url(x.r)}">Ver la ficha</a></div></article>`;
 }
@@ -521,13 +558,15 @@ function pResultado() {
   if (!testCompleto()) return ir("#/test/" + faltaPaso(), true);
   const w = pesosDelTest(), act = PORID.get(String(respuestas.actual));
   const orden = CATALOGO.map(r => ({ r, e: encaje(r, w) })).sort((a, b) => b.e - a.e || (w.comodidad > 5 ? (b.r.notas.comodidad || 0) - (a.r.notas.comodidad || 0) : 0));
-  const top = orden.slice(0, 3), sor = elegirSorpresa(orden.slice(3), top, w);
+  const mia = orden.find(x => x.r === act), buenas = orden.filter(x => x !== mia && x.e >= ENCAJE.minimo_recomendar);
+  const top = buenas.slice(0, 3), sor = elegirSorpresa(buenas.slice(3), top, w);
   const brazo = respuestas.brazo === "aveces" || respuestas.brazo === "si";
-  $("#app").innerHTML = `${volver()}<h1 tabindex="-1">${top.length > 1 ? "Las que mejor encajan contigo" : "La que mejor encaja contigo"}</h1><div style="height:14px"></div>
+  $("#app").innerHTML = `${volver()}<h1 tabindex="-1">${top.length > 1 ? "Las que mejor encajan contigo" : top.length ? "La que mejor encaja contigo" : "Ninguna encaja del todo contigo"}</h1><div style="height:14px"></div>
 ${brazo ? `<div class="aviso"><p>Hemos dado prioridad a la comodidad.</p><p>Si te duele, consulta con un fisioterapeuta. Cambiar de raqueta no siempre lo arregla.</p></div>` : ""}
 ${respuestas.nivel === "iniciación" ? `<div class="aviso"><p>Estás empezando: elige la talla y el peso con tu entrenador. Importan más que el modelo.</p></div>` : ""}
-${top.map(x => tarjetaResultado(x, act)).join("")}
+${top.length ? top.map(x => tarjetaResultado(x, act)).join("") : `<div class="tarjeta"><p>Ninguna ${mia ? "otra " : ""}raqueta de esta lista llega al ${ENCAJE.minimo_recomendar} % con lo que pides.</p><a class="boton claro" href="#/">Ver todas las raquetas</a></div>`}
 ${sor ? `<h2>La sorpresa</h2><p class="sec">No es de las tres primeras, pero juega distinto y merece una prueba.</p>${tarjetaResultado(sor, act, "Sorpresa")}` : ""}
+${mia ? `<h2>Tu raqueta de ahora</h2>${tarjetaResultado(mia, act)}` : ""}
 ${top.length > 1 ? `<a class="boton" href="#/comparar/${top.map(x => encodeURIComponent(x.r.id)).join(",")}">Comparar ${top.length === 2 ? "las dos" : "las tres"}</a>` : ""}
 <a class="boton claro" href="#/test/1">Repetir el test</a>
 <p class="sec peq" style="margin-top:16px">La media es la de ${CATALOGO.length === 1 ? "la única raqueta" : "las " + CATALOGO.length + " raquetas"} de esta lista.</p>`;
@@ -587,7 +626,7 @@ function parecidas(r) {
   const fila = x => `<li><a class="enlace" href="${url(x)}">${esc(x.nombre)}</a></li>`;
   if (p.length) return `<h2>Parecidas</h2><ul class="fuentes">${p.map(fila).join("")}</ul>`;
   const c = CATALOGO.filter(x => x !== r).map(x => {
-    const d = NOTAS.filter(n => esNum(r.notas[n.id]) && esNum(x.notas[n.id])).map(n => ({ n, d: x.notas[n.id] - r.notas[n.id] }));
+    const d = NOTAS.filter(n => esNum(r.notas[n.id]) && esNum(x.notas[n.id])).map(n => ({ n, d: x.final[n.id] - r.final[n.id] }));
     return { x, d, t: d.length ? d.reduce((a, b) => a + b.d * b.d, 0) / d.length : Infinity };
   }).sort((a, b) => a.t - b.t)[0];
   if (!c || !c.d.length) return "";
@@ -595,6 +634,12 @@ function parecidas(r) {
   const igual = Math.abs(g.d) < FORMULA.diferencia_minima;
   return `<h2>Parecidas</h2><p>${igual ? "La que más se le parece de la lista:" : "En esta lista no hay ninguna muy parecida. La más cercana es esta, y se nota sobre todo en que " + (g.d > 0 ? g.n.mas : g.n.menos) + "."}</p><ul class="fuentes">${fila(c.x)}</ul>`;
 }
+function frasesPosicion(r) {
+  if (!r.supera) return "";
+  const d = NOTAS.filter(n => r.supera[n.id] > 0).sort((a, b) => r.notas[b.id] - r.notas[a.id]).slice(0, 2);
+  return d.map(n => `<p style="margin:8px 0 0">Más ${n.pide} que el ${r.supera[n.id]} % de las raquetas de esta lista.</p>`).join("");
+}
+const NOTA_RADAR = `<p class="sec peq" style="margin:12px 0 0">Las notas comparan unas raquetas con otras. Una nota justa no es un defecto: es a lo que renuncia para ser mejor en otra cosa.</p>`;
 const puntos = a => `<ul>${(a || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul>`;
 function pFicha(id) {
   const r = PORID.get(id);
@@ -602,12 +647,12 @@ function pFicha(id) {
   const ap = NOTAS.filter(n => r.aprox[n.id] && esNum(r.notas[n.id]));
   $("#app").innerHTML = `${volver()}<div class="cab-ficha">${dibujo(r)}<div><h1 tabindex="-1">${esc(r.nombre)}</h1><span class="sec">${esc(r.detalle)}</span><p class="frase">${esc(r.frase)}</p></div></div>
 <div class="dos quien" style="margin-top:20px"><section class="tarjeta"><h2>Para quién es</h2><p>${esc(r.para_quien)}</p></section><section class="tarjeta"><h2>Para quién no</h2><p>${esc(r.no_para_quien)}</p></section></div>
-<h2>Cómo juega</h2><div class="tarjeta">${radar([r])}${ap.length ? `<p class="sec peq" style="margin:8px 0 0">* Nota aproximada: falta alguna medida.</p>` : ""}</div>
+<h2>Cómo juega</h2><div class="tarjeta">${radar([r])}${ap.length ? `<p class="sec peq" style="margin:8px 0 0">* Nota aproximada: falta alguna medida.</p>` : ""}${frasesPosicion(r)}${NOTA_RADAR}</div>
 ${casilla(r)}
 <div class="dos">${(r.lo_mejor || []).length ? `<section><h2>Lo mejor</h2>${puntos(r.lo_mejor)}</section>` : ""}${(r.lo_peor || []).length ? `<section><h2>Lo peor</h2>${puntos(r.lo_peor)}</section>` : ""}</div>
 ${r.sensaciones ? `<h2>Sensaciones</h2><p>${esc(r.sensaciones)}</p>` : ""}
 ${bloqueVideos(r.videos, "Míralo en pista")}
-${(r.nivel || []).length ? `<h2>Nivel</h2><p>${mayus(esc(lista(r.nivel)))}.</p>` : ""}${(r.nivel || []).includes("iniciación") ? `<div class="aviso"><p>Si estás empezando, elige la talla y el peso con tu entrenador.</p></div>` : ""}
+${nivelMinimo(r) >= 0 ? `<h2>Nivel</h2><p>${nivelMinimo(r) ? "A partir de nivel " + NIVELES[nivelMinimo(r)] : "Para cualquier nivel"}.</p>` : ""}${nivelMinimo(r) === 0 ? `<div class="aviso"><p>Si estás empezando, elige la talla y el peso con tu entrenador.</p></div>` : ""}
 ${parecidas(r)}
 <h2>Fuentes</h2><ul class="fuentes">${(r.fuentes || []).filter(f => enlaceOk(f.enlace)).map(f => `<li><a href="${esc(f.enlace)}">${esc(f.nombre)}</a></li>`).join("")}</ul>
 <p class="sec peq" style="margin-top:10px">${r.comprobado ? "Datos comprobados el " + esc(String(r.comprobado).split("-").reverse().join("/")) + "." : ""}</p>
@@ -616,27 +661,30 @@ ${parecidas(r)}
 }
 
 /* ---------- Comparar ---------- */
+// Cuatro frases como máximo: una por raqueta que gana en algo, dónde se nota y qué es igual.
 function veredicto(rs) {
-  const MIN = FORMULA.diferencia_minima, gana = new Map(rs.map(r => [r, []])), iguales = [], medias = [];
+  const MIN = FORMULA.diferencia_minima, gana = new Map(rs.map(r => [r, []])), iguales = new Map();
+  const repe = new Set(rs.map(r => r.modelo)).size < rs.length;
+  const la = r => "la " + esc(repe ? r.nombre + " " + r.detalle : r.modelo);
+  const igual = (quien, n) => iguales.set(quien, (iguales.get(quien) || []).concat(n.pide));
   let mayor = null;
   NOTAS.forEach(n => {
-    const v = rs.filter(r => esNum(r.notas[n.id])).sort((a, b) => b.notas[n.id] - a.notas[n.id]);
+    const v = rs.filter(r => esNum(r.final[n.id])).sort((a, b) => b.final[n.id] - a.final[n.id]);
     if (v.length < 2) return;
-    const x = i => v[i].notas[n.id], rango = x(0) - x(v.length - 1);
-    if (!mayor || rango > mayor.rango) mayor = { n, rango, a: v[0], z: v[v.length - 1] };
-    if (rango < MIN) iguales.push(n.pide);
+    const x = i => v[i].final[n.id], rango = x(0) - x(v.length - 1);
+    if (!mayor || rango > mayor.rango) mayor = { n, rango };
+    if (rango < MIN) igual(v.length < rs.length ? la(v[0]) + " y " + la(v[1]) : "", n);
     else if (x(0) - x(1) >= MIN) gana.get(v[0]).push(n.pide);
-    else medias.push(`En ${n.pide}, la ${v[0].nombre} y la ${v[1].nombre} son prácticamente iguales, por delante de la ${v[2].nombre}.`);
+    else igual(rs.filter(r => r === v[0] || r === v[1]).map(la).join(" y "), n);
   });
-  const corto = r => "la " + r.nombre;
-  const p = [];
-  rs.forEach(r => { const g = gana.get(r); if (g.length) p.push(`Si buscas <b>${lista(g)}</b>, ${esc(corto(r))}.`); });
-  rs.forEach(r => { if (!gana.get(r).length && p.length) medias.push(`La ${r.nombre} no gana con claridad en ninguna nota: es la opción intermedia.`); });
-  if (!p.length && !medias.length) return `<p>Son prácticamente iguales en todo. Elige por precio, por sensaciones o pruébalas.</p>`;
-  let h = p.map(t => `<p>${t}</p>`).join("") + medias.map(t => `<p>${esc(t)}</p>`).join("");
-  if (mayor && mayor.rango >= MIN) h += `<p>Se notará sobre todo en <b>${mayor.n.pide}</b>: <span class="num">${mayor.a.notas[mayor.n.id]}</span> la ${esc(mayor.a.nombre)} y <span class="num">${mayor.z.notas[mayor.n.id]}</span> la ${esc(mayor.z.nombre)}.</p>`;
-  if (iguales.length) h += `<p>En ${lista(iguales)} son prácticamente iguales.</p>`;
-  return h;
+  if (!mayor) return `<p>Faltan medidas para poder compararlas.</p>`;
+  if (mayor.rango < MIN) return `<p>Son prácticamente iguales en todo. Elige por precio o por sensaciones.</p>`;
+  const f = rs.filter(r => gana.get(r).length).map(r => `Si buscas <b>${lista(gana.get(r))}</b>, ${la(r)}.`);
+  const nota = `Se notará sobre todo en <b>${mayor.n.pide}</b>.`;
+  if (f.length + (iguales.size ? 1 : 0) < 4) f.push(nota);
+  else { const k = rs.filter(r => gana.get(r).length).findIndex(r => gana.get(r).includes(mayor.n.pide)); f[k < 0 ? f.length - 1 : k] += " " + nota; }
+  if (iguales.size) f.push("Prácticamente iguales: " + [...iguales].map(([q, n]) => (q ? q + " " : "") + "en " + lista(n)).join("; ") + ".");
+  return f.map(t => `<p>${t}</p>`).join("");
 }
 function pComparar(ids) {
   const rs = [...new Set((ids || "").split(",").map(s => { try { return decodeURIComponent(s); } catch (e) { return s; } }))].map(i => PORID.get(i)).filter(Boolean).slice(0, 3);
@@ -647,8 +695,8 @@ function pComparar(ids) {
 <div class="dibujos">${rs.map(r => dibujo(r)).join("")}</div>
 <div class="tarjeta veredicto"><h2 style="margin-top:0">Con cuál quedarte</h2>${veredicto(rs)}</div>
 ${bloqueVideos(vids, "Míralas en pista")}
-<h2>Sus notas</h2><div class="tarjeta"><ul class="leyenda">${rs.map((r, j) => `<li><a href="${url(r)}">${muestraTrazo(j)}<span>${esc(r.nombre)}</span></a></li>`).join("")}</ul>${radar(rs)}
-<ul class="filas">${NOTAS.map(n => `<li><b>${n.nombre}</b>${rs.map((r, j) => `<div class="fila-nota">${barraNota(r.notas[n.id], j)}<span class="num"><span class="oculto">${esc(r.nombre)}: </span>${esNum(r.notas[n.id]) ? r.notas[n.id] : "–"}${r.aprox[n.id] && esNum(r.notas[n.id]) ? "*" : ""}</span></div>`).join("")}</li>`).join("")}</ul>
+<h2>Sus notas</h2><div class="tarjeta"><ul class="leyenda">${rs.map((r, j) => `<li><a href="${url(r)}">${muestraTrazo(j)}<span>${esc(r.nombre)}</span></a></li>`).join("")}</ul>${radar(rs)}${NOTA_RADAR}
+<ul class="filas">${NOTAS.map(n => `<li><b>${n.nombre}</b>${rs.map((r, j) => `<div class="fila-nota">${barraNota(r.final[n.id], j)}<span><span class="oculto">${esc(r.nombre)}: </span><span class="num">${esNum(r.final[n.id]) ? r.final[n.id] : "–"}${r.aprox[n.id] && esNum(r.final[n.id]) ? "*" : ""}</span> <span class="pal">${palabra(r.final[n.id])}</span></span></div>`).join("")}</li>`).join("")}</ul>
 ${rs.some(r => NOTAS.some(n => r.aprox[n.id])) ? `<p class="sec peq" style="margin:0">* Nota aproximada: falta alguna medida.</p>` : ""}</div>
 <h2>Para quién no</h2><div class="tarjeta">${rs.map((r, i) => `<p${i === rs.length - 1 ? ' style="margin:0"' : ""}><b>${esc(r.nombre)}.</b> ${esc(r.no_para_quien)}</p>`).join("")}</div>`;
   vigilarMiniaturas();

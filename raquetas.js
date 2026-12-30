@@ -2170,6 +2170,706 @@ const RAQUETAS = [
     comprobado: "2026-12-30"
   },
   {
+    id: "wilson-defyer-98-pro-2026",
+    marca: "Wilson",
+    modelo: "Defyer 98 Pro",
+    version: "305 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 324,
+      inercia_swingweight: 319,
+      rigidez_ra: 64,
+      perfil_mm: [22, 23.5, 22],
+      patron: "16x20"
+    },
+    color_principal: "#C8202F",
+    color_secundario: "#1C1B1E",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Rapidísima y llena de efecto, pero ligera ante los cañonazos.",
+    para_quien: "Para jugadores avanzados con brazo rápido que atacan con liftado y no les importa añadir algo de peso.",
+    no_para_quien: "No es para ti si quieres una raqueta sólida tal como viene de la tienda o si no sueles centrar la bola.",
+    lo_mejor: [
+      "Muy rápida de preparar y acelerar",
+      "Efecto abundante",
+      "Saque con mucho cortado y liftado"
+    ],
+    lo_peor: [
+      "Se tuerce si no le das en el centro",
+      "Sufre al devolver saques muy fuertes"
+    ],
+    sensaciones: "Al golpear acelera sola y la bola gira mucho, aunque pide centrar bien. En el saque el efecto abre la pista, y a varios les faltó algo de peso detrás del golpe. En la volea se coloca enseguida, pero las bolas pesadas la mueven.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WRL98review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Punto de Break: prueba en pista, en español",
+        enlace: "https://www.puntodebreak.com/2026/09/21/probamos-nueva-wilson-defyer-98-pro-efecto-explosivo-tenis-moderno",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la Defyer 98 Pro y la Defyer 100",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-defyer-p98-and-p100-review-the-python-gets-a-new-name-and-fresh-paint/67918",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "k7-a19lrjXo",
+        titulo: "PONEMOS a PRUEBA la nueva WILSON DEFYER: La MÁS EXPLOSIVA del mercado",
+        canal: "Punto de Break",
+        idioma: "es",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "kBFZo7m3ezY",
+        titulo: "Wilson Defyer 98 Pro vs Babolat Pure Aero 98: Which Spin Racquet Wins?",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "babolat-pure-aero-98-2026"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-defyer-100-2026",
+    marca: "Wilson",
+    modelo: "Defyer 100",
+    version: "300 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 325,
+      inercia_swingweight: 326,
+      rigidez_ra: 66,
+      perfil_mm: [23.8, 25, 23],
+      patron: "16x19"
+    },
+    color_principal: "#C8202F",
+    color_secundario: "#1C1B1E",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Efecto con orden: más control que pegada gratis.",
+    para_quien: "Para jugadores de nivel medio o alto que quieren efecto y seguridad sin tener que retocar la raqueta.",
+    no_para_quien: "No es para ti si esperas que la raqueta ponga la fuerza o si tienes la muñeca delicada.",
+    lo_mejor: [
+      "Efecto sin cambiar tu golpe",
+      "Muy buena al resto",
+      "Firme en la red para lo que pesa"
+    ],
+    lo_peor: [
+      "Varias probadoras echaron de menos potencia",
+      "Comodidad discutida: una acabó con molestias de muñeca"
+    ],
+    sensaciones: "Al golpear es sólida y dirige bien, con opiniones divididas sobre su fuerza. En el saque es constante y gira la bola, pero no regala velocidad. En la volea responde con rapidez y aguanta bien los pasantes.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WRL100review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la Defyer 98 Pro y la Defyer 100",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-defyer-p98-and-p100-review-the-python-gets-a-new-name-and-fresh-paint/67918",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "O5r2AN6jxPs",
+        titulo: "Wilson Defyer 100 Review: Does It Live Up to the Hype? Here's Our Full Racquet Review",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "LBiOdW56D2Q",
+        titulo: "The Python becomes the Defyer! Wilson Defyer Review",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "wilson-defyer-98-pro-2026"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-rf-01-pro-2024",
+    marca: "Wilson",
+    modelo: "RF 01 Pro",
+    version: "320 g",
+    anio: 2024,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 337,
+      equilibrio_encordada_mm: 324,
+      inercia_swingweight: 331,
+      rigidez_ra: 67,
+      perfil_mm: [23.2, 23, 22],
+      patron: "16x19"
+    },
+    color_principal: "#1A1A1C",
+    color_secundario: "#8E9196",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Peso de verdad para sacar fuerte y mandar en la red.",
+    para_quien: "Para jugadores fuertes y con buena técnica que atacan, cortan el revés y suben a volear.",
+    no_para_quien: "No es para ti si te cansas con raquetas pesadas, buscas tacto blando o vives del liftado.",
+    lo_mejor: [
+      "Saque plano con mucha pegada",
+      "Volea firme y precisa",
+      "Estable y más manejable de lo que pesa"
+    ],
+    lo_peor: [
+      "Tacto duro, sobre todo arriba del aro",
+      "Ayuda poco con el liftado"
+    ],
+    sensaciones: "Al golpear la bola sale tensa y profunda, y el revés cortado es de lo mejor. En el saque el plano corre mucho, mientras que el liftado lo tienes que poner tú. En la volea se mantiene quieta y permite jugar con toque.",
+    nivel: [
+      "competición"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WRPHOFreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://prod.tennis.com/news/articles/racquet-review-wilson-rf-01-pro-made-in-tandem-with-roger-federer",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama RF",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-rf-racquet-analysis/39885",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "i_7iCZOuU00",
+        titulo: "The Wilson RF 01 Pro: Roger Federer's new tennis racquet of choice is here; Tennis Warehouse review!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-rf-01-2024",
+    marca: "Wilson",
+    modelo: "RF 01",
+    version: "300 g",
+    anio: 2024,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 326,
+      inercia_swingweight: 319,
+      rigidez_ra: 64,
+      perfil_mm: [23.2, 23, 22],
+      patron: "16x19"
+    },
+    color_principal: "#1A1A1C",
+    color_secundario: "#8E9196",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Ágil y precisa, para jugar en toda la pista.",
+    para_quien: "Para jugadores completos que quieren una raqueta de control rápida, sin el peso de la versión Pro.",
+    no_para_quien: "No es para ti si necesitas un punto dulce grande, fuerza gratis o un liftado muy alto.",
+    lo_mejor: [
+      "Muy fácil de mover",
+      "Dirige bien la bola",
+      "Voleas y ángulos con confianza"
+    ],
+    lo_peor: [
+      "Punto dulce que se hace pequeño",
+      "Poca pegada si no aceleras"
+    ],
+    sensaciones: "Al golpear es rápida y obediente, pero la fuerza depende de tu brazo. En el saque entran muchos primeros, sin llegar a la velocidad de la Pro. En la volea se maneja muy bien y solo tiembla si no le das en el centro.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cinco probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WRFHOFreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://www.tennis.com/news/articles/racquet-review-wilson-rf-01-brand-new-co-created-roger-federer-collection",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Punto de Break: prueba en pista, en español",
+        enlace: "https://www.puntodebreak.com/2024/10/24/analizamos-wilson-rf-01-raqueta-inspirada-roger-federer",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama RF",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-rf-racquet-analysis/39885",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "9PzwA9uya20",
+        titulo: "PONEMOS a PRUEBA: La WILSON RF 01 (INSPIRADA en FEDERER)",
+        canal: "Punto de Break",
+        idioma: "es",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "VpA8Cq2sbYY",
+        titulo: "Wilson RF 01 Global Tennis Racquet Review: quick, spin-friendly precision & designed w/ Federer",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-rf-01-future-2024",
+    marca: "Wilson",
+    modelo: "RF 01 Future",
+    version: "280 g",
+    anio: 2024,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 295,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 301,
+      rigidez_ra: 64,
+      perfil_mm: [23.2, 23, 22],
+      patron: "16x19"
+    },
+    color_principal: "#1A1A1C",
+    color_secundario: "#8E9196",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "La ligera de la familia: vuela en la mano.",
+    para_quien: "Para jóvenes que pasan a raqueta de adulto y para quien quiere una de 98 muy ligera.",
+    no_para_quien: "No es para ti si te enfrentas a pegadores o si buscas una raqueta que empuje la bola por ti.",
+    lo_mejor: [
+      "Rapidísima en todos los golpes",
+      "Más estable de lo que promete su peso",
+      "Buena base para añadirle peso"
+    ],
+    lo_peor: [
+      "Los golpes muy fuertes la desplazan",
+      "Aro de 98, menos generoso para aprender"
+    ],
+    sensaciones: "Al golpear corre mucho y pide un rato de adaptación a su poco peso. En el saque gustó a todos, aunque a veces la bola llega blanda. En la volea se coloca al instante, pero se nota ligera si estiras el brazo.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://tennis-warehouse.com/Wilson_RF_01_Future/descpageRCWILSON-WRFFR.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WRFFRreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama RF",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-rf-racquet-analysis/39885",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "ydzRdBWutqU",
+        titulo: "Wilson RF 01 Future tennis racquet review - created with Roger Federer for the next gen of tennis!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-ultra-100-v5",
+    marca: "Wilson",
+    modelo: "Ultra 100",
+    version: "v5",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 322,
+      rigidez_ra: 67,
+      perfil_mm: [24, 26.5, 24.5],
+      patron: "16x19"
+    },
+    color_principal: "#2F35C4",
+    color_secundario: "#35C3C9",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Pegada fácil, sobre todo con el primer saque.",
+    para_quien: "Para jugadores de club que atacan desde el fondo, golpean más bien plano y quieren velocidad con poco esfuerzo.",
+    no_para_quien: "No es para ti si buscas tacto, precisión en golpes finos o tienes el brazo sensible.",
+    lo_mejor: [
+      "Primer saque plano muy rápido",
+      "Se maneja con facilidad",
+      "Contragolpes con mucha fuerza"
+    ],
+    lo_peor: [
+      "Firme para varios probadores, aunque a otro le pareció suave",
+      "Pierde tacto y control en los golpes finos"
+    ],
+    sensaciones: "Al golpear da profundidad enseguida, aunque cuesta algo hacerse a su tacto. En el saque el plano corre mucho y el segundo es menos preciso. En la volea remata bien, pero avisa cuando no le das en el centro.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WU1005review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Punto de Break: prueba en pista, en español",
+        enlace: "https://www.puntodebreak.com/2025/10/02/wilson-ultra-100-v5-potencia-explosiva-servicio-tenis",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la Ultra 100 y la Ultra 99 Pro",
+        enlace: "https://www.tennisnerd.net/gear/racquets/wilson-ultra-v5-review-ultra-100-and-ultra-99-pro/48888",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "8ewQ0-N9buE",
+        titulo: "PONEMOS a PRUEBA la nueva WILSON ULTRA 100 V5: POTENCIA y PRECISIÓN",
+        canal: "Punto de Break",
+        idioma: "es",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "y-rYdKabLdY",
+        titulo: "Wilson Ultra 100 v5 Tennis Racquet Review: power just got an upgrade; see if it is a game changer",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-ultra-99-pro-v5",
+    marca: "Wilson",
+    modelo: "Ultra 99 Pro",
+    version: "v5",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 99,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 335,
+      inercia_swingweight: 330,
+      rigidez_ra: 69,
+      perfil_mm: [22, 23.5, 21.5],
+      patron: "16x18"
+    },
+    color_principal: "#2F35C4",
+    color_secundario: "#35C3C9",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Bola pesada y mucho efecto para brazos con fuerza.",
+    para_quien: "Para jugadores avanzados de fondo que aceleran de verdad y quieren pegar fuerte con una raqueta estable.",
+    no_para_quien: "No es para ti si golpeas plano, has tenido problemas de brazo o no quieres cambiar cuerdas a menudo.",
+    lo_mejor: [
+      "Potente y muy estable",
+      "Saque con velocidad y efecto",
+      "Revés cortado con mordiente"
+    ],
+    lo_peor: [
+      "Las cuerdas pierden tensión y se mueven pronto",
+      "Pesa en la mano en partidos largos"
+    ],
+    sensaciones: "Al golpear la bola sale con peso y giro cuando la aceleras. En el saque destaca, con velocidad y buen cortado. En la volea es firme y contundente, aunque no la más rápida para reaccionar.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WU99P5review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis Companion: prueba en pista",
+        enlace: "https://tenniscompanion.org/wilson-ultra-99-pro-v5/",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la Ultra 100 y la Ultra 99 Pro",
+        enlace: "https://www.tennisnerd.net/gear/racquets/wilson-ultra-v5-review-ultra-100-and-ultra-99-pro/48888",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "idGxg7l88lA",
+        titulo: "Wilson Ultra 99 Pro v5 Tennis Racquet Review: the Steam 99 is back, what player is it for?!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "mTVFOT8tptc",
+        titulo: "WILSON ULTRA V5 REVIEW - 99 Pro and 100",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "wilson-ultra-100-v5"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-clash-100-pro-v3",
+    marca: "Wilson",
+    modelo: "Clash 100 Pro",
+    version: "v3",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 320,
+      inercia_swingweight: 327,
+      rigidez_ra: 57,
+      perfil_mm: [24.5, 24.5, 24.5],
+      patron: "16x20"
+    },
+    color_principal: "#1D1B1D",
+    color_secundario: "#D9382E",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Mucha comodidad y fuerza fácil, con un tacto apagado.",
+    para_quien: "Para jugadores con golpes largos que quieren cuidar el brazo sin renunciar a potencia y estabilidad.",
+    no_para_quien: "No es para ti si necesitas sentir bien la bola o si juegas muy cerca de las líneas.",
+    lo_mejor: [
+      "Muy blanda y amable con el brazo",
+      "Punto dulce enorme",
+      "Potencia y efecto sin forzar"
+    ],
+    lo_peor: [
+      "Tacto apagado, poca conexión con la bola",
+      "A veces la bola sale más larga de lo previsto"
+    ],
+    sensaciones: "Al golpear la bola se hunde en las cuerdas y sale fuerte y con giro. En el saque perdona los fallos de ritmo y coloca bien. En la volea es estable y cómoda, pero las dejadas se quedan algo altas.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/CL1P3Vreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://prod.tennis.com/news/articles/racquet-review-wilson-clash-100-pro-v3-lighter-user-friendly-enjoyable",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "JJLff_mAtRk",
+        titulo: "Wilson Clash 100 Pro v3 Tennis Racquet Review: w/ an updated spec, a game-changer for spin & feel?",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "jLPuHrlXgrM",
+        titulo: "Wilson Clash 100 and Pro Review (V3) - The best comfort racquet?",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "wilson-clash-100-v3"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-pro-staff-97-classic-2026",
+    marca: "Wilson",
+    modelo: "Pro Staff 97 Classic",
+    version: "misma raqueta que la v14, en negro",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 97,
+      peso_encordada_g: 332,
+      equilibrio_encordada_mm: 320,
+      inercia_swingweight: 325,
+      rigidez_ra: 66,
+      perfil_mm: [21.5, 21.5, 21.5],
+      patron: "16x19"
+    },
+    color_principal: "#1A1A1C",
+    color_secundario: "#8E9196",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Precisión y firmeza clásicas para quien pone su propia fuerza.",
+    para_quien: "Para jugadores con técnica completa que atacan por toda la pista y quieren notar cada golpe.",
+    no_para_quien: "No es para ti si buscas potencia fácil, efecto exagerado o sueles llegar tarde a la bola.",
+    lo_mejor: [
+      "Estabilidad de primera",
+      "Volea precisa, con mucho tacto",
+      "Control de dirección y profundidad"
+    ],
+    lo_peor: [
+      "Exige físico: el peso se nota al defender",
+      "Castiga si preparas tarde"
+    ],
+    sensaciones: "Al golpear es seca y sólida, y sabes siempre dónde va la bola. En el saque coloca con exactitud, pero la velocidad sale de tu brazo. En la volea está su mejor versión, firme y con toque.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WPS97Creview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis Companion: prueba en pista de la v14, la misma raqueta",
+        enlace: "https://tenniscompanion.org/wilson-pro-staff-97-v14/",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "WVc0J0a94Xo",
+        titulo: "Wilson Pro Staff 97 v14 Tennis Racquet Review: find precision, pop, plow through in the 2023 update!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
     id: "babolat-pure-drive-2025",
     marca: "Babolat",
     modelo: "Pure Drive",

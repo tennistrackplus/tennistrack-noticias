@@ -1442,6 +1442,734 @@ const RAQUETAS = [
     comprobado: "2026-12-30"
   },
   {
+    id: "head-boom-pro-2026",
+    marca: "Head",
+    modelo: "Boom Pro",
+    version: "Hy-Bor, 310 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 326,
+      equilibrio_encordada_mm: 320,
+      inercia_swingweight: 325,
+      rigidez_ra: 64,
+      perfil_mm: [22, 22, 21.5],
+      patron: "16x19"
+    },
+    color_principal: "#2FA9CC",
+    color_secundario: "#15191E",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Una Boom que se ha vuelto seria y obediente.",
+    para_quien: "Para jugadores de buen nivel que quieren algo de ayuda en la potencia sin perder la dirección.",
+    no_para_quien: "No es para ti si quieres notar mucho la bola en la mano o si buscas un efecto exagerado.",
+    lo_mejor: [
+      "Estable en los golpes de fondo",
+      "Cómoda también en sesiones largas",
+      "Se mueve bien para su peso"
+    ],
+    lo_peor: [
+      "Tacto apagado: a veces se siente poco la bola",
+      "El efecto es discreto"
+    ],
+    sensaciones: "Al golpear es compacta y la bola sale sin sorpresas. En el saque da control y constancia, aunque no todos encontraron la potencia que querían. En la volea bloquea firme; las voleas profundas y las dejadas piden unos días de adaptación.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HBOOP6review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la Boom MP y la Boom Pro",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/head-boom-2026-review-controlled-power-gets-smarter-and-slightly-firmer/64495",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "GNfWb2aMpp8",
+        titulo: "Head Boom Pro 2026 Tennis Racquet Review | Does Hy-Bor Change Everything?!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-boom-mp-2026",
+    marca: "Head",
+    modelo: "Boom MP",
+    version: "Hy-Bor, 295 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 312,
+      equilibrio_encordada_mm: 325,
+      inercia_swingweight: 316,
+      rigidez_ra: 61,
+      perfil_mm: [23, 24, 22],
+      patron: "16x19"
+    },
+    color_principal: "#B9A4DE",
+    color_secundario: "#6B58A6",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Ligera, amable y con chispa desde el primer peloteo.",
+    para_quien: "Para jugadores de club y de dobles que quieren velocidad y efecto sin pelearse con la raqueta.",
+    no_para_quien: "No es para ti si tus rivales pegan muy fuerte o si vives de las dejadas y las voleas finas.",
+    lo_mejor: [
+      "Rapidísima: te salva cuando llegas tarde",
+      "Muy cómoda",
+      "Mucho liftado con poco esfuerzo"
+    ],
+    lo_peor: [
+      "Se mueve en la mano ante bolas pesadas",
+      "Cuesta dar profundidad a voleas y restos"
+    ],
+    sensaciones: "Al golpear vuela por el aire y la bola sale con fuerza y efecto. En el saque se acelera fácil, aunque a algunos les faltó pegada en el primero. En la volea es rápida de colocar, pero tiembla si no la coges centrada.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HBOMPAreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la Boom MP y la Boom Pro",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/head-boom-2026-review-controlled-power-gets-smarter-and-slightly-firmer/64495",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "dghGh1y2aFo",
+        titulo: "Head Boom MP 2026 Tennis Racquet Review | Coco's Endorsed Racquet Gets Updated w/ Easy Depth & Spin",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-prestige-pro-2023",
+    marca: "Head",
+    modelo: "Prestige Pro",
+    version: "Auxetic 2.0, 320 g",
+    anio: 2023,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 337,
+      equilibrio_encordada_mm: 320,
+      inercia_swingweight: 324,
+      rigidez_ra: 58,
+      perfil_mm: [20, 20, 20],
+      patron: "18x20"
+    },
+    color_principal: "#1F1D20",
+    color_secundario: "#8A2433",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Un bisturí: toque y precisión a cambio de poca potencia.",
+    para_quien: "Para jugadores con mucha técnica que disfrutan del toque, la red y el revés cortado.",
+    no_para_quien: "No es para ti si necesitas puntos fáciles, si te defiendes mucho o si tu golpe no es muy limpio.",
+    lo_mejor: [
+      "Tacto de los que ya casi no se encuentran",
+      "Control excelente en todos los golpes",
+      "Suave con el brazo"
+    ],
+    lo_peor: [
+      "A todos los probadores les faltó potencia",
+      "Exige centrar mucho la bola"
+    ],
+    sensaciones: "Al golpear es blanda, conectada y muy precisa, pero la velocidad la pones tú. El saque va donde quieres sin hacer daño. En la volea está su mejor versión, con dejadas y ángulos muy finos.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/PRPRORreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://prod.tennis.com/news/articles/racquet-review-head-prestige-pro-2023",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama Prestige 2023",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/head-prestige-2023-review/32124",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "GZxr7Gru-qQ",
+        titulo: "Head Prestige Pro 2023 Tennis Racquet Review: surgical control & outstanding feel - 18x20; 20mm beam",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-prestige-tour-2023",
+    marca: "Head",
+    modelo: "Prestige Tour",
+    version: "Auxetic 2.0, 315 g",
+    anio: 2023,
+    medidas: {
+      cabeza_in2: 95,
+      peso_encordada_g: 332,
+      equilibrio_encordada_mm: 325,
+      inercia_swingweight: 330,
+      rigidez_ra: 62,
+      perfil_mm: [22, 22, 22],
+      patron: "16x19"
+    },
+    color_principal: "#1F1D20",
+    color_secundario: "#8A2433",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Cabeza de 95 para sacar fuerte y muy colocado.",
+    para_quien: "Para competidores y doblistas con experiencia que quieren peso, precisión y un saque con variedad.",
+    no_para_quien: "No es para ti si juegas a la defensiva, si fallas a menudo el centro o si entrenas poco.",
+    lo_mejor: [
+      "El saque: velocidad, efecto y colocación",
+      "Bola pesada y profunda",
+      "Aguanta muy bien los saques potentes"
+    ],
+    lo_peor: [
+      "Castiga los golpes descentrados",
+      "Ayuda poco cuando te desplazan"
+    ],
+    sensaciones: "Al golpear empuja la bola con mucho peso si completas el swing. En el saque es donde más brilla, tanto en plano como liftado. En la volea es sólida y precisa, sin ser la más ágil.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/THPRTRreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://www.tennis.com/news/articles/racquet-review-head-prestige-tour-2023",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama Prestige 2023",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/head-prestige-2023-review/32124",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "3lxhI8zsp0c",
+        titulo: "Head Prestige Tour Tennis Racquet Review new for 2023 - 22mm beam, 16x19 pattern: think modern spin!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-prestige-mp-2023",
+    marca: "Head",
+    modelo: "Prestige MP",
+    version: "Auxetic 2.0, 310 g",
+    anio: 2023,
+    medidas: {
+      cabeza_in2: 99,
+      peso_encordada_g: 326,
+      equilibrio_encordada_mm: 332,
+      inercia_swingweight: 327,
+      rigidez_ra: 62,
+      perfil_mm: [21.5, 21.5, 21.5],
+      patron: "18x19"
+    },
+    color_principal: "#1F1D20",
+    color_secundario: "#8A2433",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "La Prestige más accesible, con más pegada de la esperada.",
+    para_quien: "Para quien quiere una raqueta de control con algo más de cabeza y de potencia que las clásicas.",
+    no_para_quien: "No es para ti si buscas el toque puro de una Prestige o una raqueta que se mueva sola.",
+    lo_mejor: [
+      "Buena potencia para ser de control",
+      "Blanda y confortable",
+      "Firme en la red"
+    ],
+    lo_peor: [
+      "No es ágil: el peso se nota en la cabeza",
+      "A otros probadores les supo a poco frente a sus hermanas"
+    ],
+    sensaciones: "Al golpear mezcla dirección y fuerza, sobre todo si la aceleras de verdad. En el saque cuesta cogerle el punto: a unos se les iba larga y a otros les faltaba velocidad. En la volea es estable y con buen tacto.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HPRMPreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama Prestige 2023",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/head-prestige-2023-review/32124",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "Pyl1rNrjaw8",
+        titulo: "Head Prestige MP 2023 tennis racquet review: precision & traditional feel for modern players (18x19)",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-instinct-mp-2025",
+    marca: "Head",
+    modelo: "Instinct MP",
+    version: "Auxetic, 300 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 317,
+      rigidez_ra: 64,
+      perfil_mm: [23, 26, 23],
+      patron: "16x19"
+    },
+    color_principal: "#7DB4DE",
+    color_secundario: "#1B1D22",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Pega fuerte y se mueve fácil, sin pedir mucho.",
+    para_quien: "Para jugadores en progresión que atacan desde el fondo y quieren velocidad con poco esfuerzo.",
+    no_para_quien: "No es para ti si tu juego va de precisión y toque o si te toca devolver bolas muy pesadas.",
+    lo_mejor: [
+      "Potencia y profundidad fáciles",
+      "El saque gana velocidad y efecto",
+      "Ligera de mover"
+    ],
+    lo_peor: [
+      "Inestable fuera del centro",
+      "La bola sale alta y a veces se va larga"
+    ],
+    sensaciones: "Al golpear la bola sale viva y profunda, con un vuelo alto que hay que controlar. En el saque es donde más ayuda. En la volea reacciona rápido y remata bien, pero da poco tacto.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/Head_Instinct_MP_2025/descpageRCHEAD-HINMP.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HINMPreview.html",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "Hp2nmKr7EkM",
+        titulo: "A great tennis racquet at a great value (under $200) Head Instinct MP 2025 Review: power & spin!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-squared-2026",
+    marca: "Head",
+    modelo: "Squared",
+    version: "295 g, doble tubo",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 309,
+      equilibrio_encordada_mm: 305,
+      inercia_swingweight: 291,
+      rigidez_ra: 60,
+      perfil_mm: [23, 25, 24],
+      patron: "16x18"
+    },
+    color_principal: "#C3CBD0",
+    color_secundario: "#3A3F45",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Casi todo el peso en la mano: se mueve sola.",
+    para_quien: "Para quien empieza o vuelve a jugar, y para quien quiere cuidar el brazo y divertirse.",
+    no_para_quien: "No es para ti si juegas partidos contra pegadores o si golpeas plano y buscas pegada.",
+    lo_mejor: [
+      "La más fácil de mover, según todos sus probadores",
+      "Amable con el brazo",
+      "Efecto muy accesible"
+    ],
+    lo_peor: [
+      "Tiembla con bolas a partir de cierta velocidad",
+      "Le falta peso para acabar los puntos"
+    ],
+    sensaciones: "Al golpear la bola sube y baja con facilidad, siempre que no llegues tarde. En el saque da efecto sin cansar, aunque a algunos les costó coger el ritmo. En la volea reacciona al instante, pero las bolas fuertes la empujan.",
+    nivel: [
+      "iniciación"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://tennis-warehouse.com/Head_Squared/descpageRCHEAD-HSQUR.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HSQURreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba en pista",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/head-squared-review-the-best-beginner-racket/65499",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "ZWUog0fplQM",
+        titulo: "Head Squared Racquet Review: This Racquet Makes Tennis Easy! Power & Spin Tested",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "ZhNAbmXozXk",
+        titulo: "HEAD Squared Review - the best beginner racquet and more!!?",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-blade-98-16x19-v10",
+    marca: "Wilson",
+    modelo: "Blade 98 16x19",
+    version: "v10",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 322,
+      rigidez_ra: 61,
+      perfil_mm: [21.5, 21.5, 20.5],
+      patron: "16x19"
+    },
+    color_principal: "#1F5A43",
+    color_secundario: "#E2543F",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "La Blade de siempre, ahora con un poco más de fuerza.",
+    para_quien: "Para jugadores con buena técnica que suben a la red, usan el cortado y quieren control sin dureza.",
+    no_para_quien: "No es para ti si necesitas ayuda para acabar los puntos o si te falta velocidad de brazo.",
+    lo_mejor: [
+      "Volea estable, ágil y fácil de dirigir",
+      "Más sólida que la versión anterior",
+      "Buen revés cortado"
+    ],
+    lo_peor: [
+      "A varios les costó rematar puntos",
+      "Menos precisa a las esquinas que la 18x20"
+    ],
+    sensaciones: "Al golpear es sólida y algo amortiguada, con la bola más viva que en la Blade anterior. En el saque el plano sale más fácil, aunque una probadora no encontró velocidad. En la volea dejó las mejores sensaciones de la prueba.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WB9810review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Punto de Break: prueba en pista, en español",
+        enlace: "https://www.puntodebreak.com/2026/07/01/probamos-wilson-blade-98-v10-16x19-mas-agresiva-igual-blade",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama Blade v10",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-blade-v10-review/65231",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "cD_kxjq2qc8",
+        titulo: "PONEMOS a PRUEBA la nueva WILSON BLADE 98 V10 16X19: MÁS AGRESIVA QUE NUNCA",
+        canal: "Punto de Break",
+        idioma: "es",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "1BQHykpWDZc",
+        titulo: "Wilson Blade 98 16x19 v10 Tennis Racquet Review: Ultimate Control Frame or Overhyped?",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-blade-98-18x20-v10",
+    marca: "Wilson",
+    modelo: "Blade 98 18x20",
+    version: "v10",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 325,
+      rigidez_ra: 61,
+      perfil_mm: [21.5, 21.5, 20.5],
+      patron: "18x20"
+    },
+    color_principal: "#1F5A43",
+    color_secundario: "#E2543F",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Dirección milimétrica para quien golpea plano y a tiempo.",
+    para_quien: "Para jugadores avanzados que aplanan la bola, juegan con poco margen y colocan bien los pies.",
+    no_para_quien: "No es para ti si vives del liftado, si te quedas a menudo en la red o si buscas una raqueta que perdone.",
+    lo_mejor: [
+      "Muy precisa, también al sacar",
+      "Suave y agradable al impacto",
+      "Excelente para voleas cortadas y dejadas"
+    ],
+    lo_peor: [
+      "Bola baja: cuesta pasarla con margen",
+      "Perdona menos que la 16x19"
+    ],
+    sensaciones: "Al golpear la bola sale tensa, con más fuerza que en versiones anteriores. En el saque clava los objetivos, pero el liftado muerde menos. En la volea da mucha confianza y permite jugar con efecto cortado.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WB9818review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama Blade v10",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-blade-v10-review/65231",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "701sGqA7fss",
+        titulo: "Wilson Blade 98 18x20 v10 Tennis Racquet Review: Control, Feel & What Is New In This Update",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "2yfNOlc7WPo",
+        titulo: "Blade V10 Review including 98, 100, and 100 Pro!",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "wilson-blade-98-16x19-v10",
+          "wilson-blade-100-v10"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-blade-100-v10",
+    marca: "Wilson",
+    modelo: "Blade 100",
+    version: "v10",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 319,
+      rigidez_ra: 61,
+      perfil_mm: [22, 22, 22],
+      patron: "16x19"
+    },
+    color_principal: "#1F5A43",
+    color_secundario: "#E2543F",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "El sabor de la Blade en una raqueta más fácil.",
+    para_quien: "Para jugadores de club que quieren control, pero con más perdón y más ayuda que en una de 98.",
+    no_para_quien: "No es para ti si buscas precisión de cirujano, tacto fino en la red o mucho peso detrás de la bola.",
+    lo_mejor: [
+      "Saque completo: plano, cortado y liftado",
+      "Perdona más que las Blade de 98",
+      "Fácil para pelotear desde el primer día"
+    ],
+    lo_peor: [
+      "Menos fina en dejadas y ángulos",
+      "Le cuesta atravesar bolas muy pesadas"
+    ],
+    sensaciones: "Al golpear da profundidad sin esfuerzo, con un vuelo algo alto al que hay que acostumbrarse. En el saque inspira confianza, también con el segundo. En la volea va bien para atacar y peor para el toque delicado.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://tennis-warehouse.com/Wilson_Blade_100_v10/descpageRCWILSON-WB1001.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Companion: prueba en pista",
+        enlace: "https://tenniscompanion.org/wilson-blade-100-v10/",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama Blade v10",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-blade-v10-review/65231",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "2yfNOlc7WPo",
+        titulo: "Blade V10 Review including 98, 100, and 100 Pro!",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "wilson-blade-98-16x19-v10",
+          "wilson-blade-98-18x20-v10"
+        ],
+        minuto: 625
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
     id: "babolat-pure-drive-2025",
     marca: "Babolat",
     modelo: "Pure Drive",

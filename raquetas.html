@@ -125,6 +125,20 @@ dd{margin:2px 0 0;color:var(--sec)}
 .veredicto p{font-size:17px}
 .veredicto p:last-child{margin:0}
 footer{max-width:640px;margin:0 auto;padding:8px 16px calc(24px + env(safe-area-inset-bottom));color:var(--sec);font-size:14px}
+/* Tableta: la lista y los resultados, en dos columnas. */
+@media(min-width:760px){
+main:has(#lista),main:has(>article),body:has(#lista) footer{max-width:1040px}
+.barra>div{max-width:1008px}
+.estilos{grid-template-columns:repeat(3,1fr)}
+.portada .boton{max-width:480px}
+#lista{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#lista .tarjeta{margin:0}
+#mas{max-width:480px;margin:16px auto 0}
+main:has(>article){display:grid;grid-template-columns:1fr 1fr;column-gap:12px}
+main:has(>article)>*{grid-column:1/-1}
+main:has(>article)>article{grid-column:auto}
+main:has(>article)>.boton{width:100%;max-width:480px;justify-self:center}
+}
 @media(max-width:330px){.estilos{grid-template-columns:1fr}.cab-ficha{grid-template-columns:88px 1fr}.cab-ficha svg{width:88px}}
 </style>
 </head>

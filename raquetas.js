@@ -2870,6 +2870,778 @@ const RAQUETAS = [
     comprobado: "2026-12-30"
   },
   {
+    id: "wilson-blade-pro-98-16x19-v10",
+    marca: "Wilson",
+    modelo: "Blade Pro 98 16x19",
+    version: "v10, probada en su versión anterior (v9)",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 335,
+      inercia_swingweight: 337,
+      rigidez_ra: 61,
+      perfil_mm: [21.5, 21.5, 21.5],
+      patron: "16x19"
+    },
+    color_principal: "#1F5A43",
+    color_secundario: "#E2543F",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Golpes pesados como piedras, si llegas a tiempo.",
+    para_quien: "Para jugadores de alto nivel, con fuerza y buena técnica, que quieren una raqueta muy estable para personalizar.",
+    no_para_quien: "No es para ti si eres jugador medio de club, llegas justo a la bola o buscas efecto fácil.",
+    lo_mejor: [
+      "Mucha pegada desde el fondo",
+      "Aguanta quieta ante cualquier bola",
+      "Buen control y tacto en la red"
+    ],
+    lo_peor: [
+      "Cuesta moverla, sobre todo de revés",
+      "No perdona si dudas o llegas tarde"
+    ],
+    sensaciones: "Al golpear la bola sale muy pesada, aunque a dos probadoras se les atragantó el revés. En el saque da potencia, mejor en plano que con efecto. En la volea es sólida, pero lenta cuando el intercambio se acelera.",
+    nivel: [
+      "competición"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://tennis-warehouse.com/Wilson_Blade_Pro_98_16x19_v10/descpageRCWILSON-WB98P1.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba de la versión anterior, la v9, con cuatro probadores",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WBPRO6review.html",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "FKueCeXAOys",
+        titulo: "Wilson Blade Pro 16x19 v9 tennis racquet review; feel & tour level stability from their Pro Labs!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "wilson-blade-pro-98-18x20-v10",
+    marca: "Wilson",
+    modelo: "Blade Pro 98 18x20",
+    version: "v10, probada en su versión anterior (v9)",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 335,
+      inercia_swingweight: 341,
+      rigidez_ra: 60,
+      perfil_mm: [21.5, 21.5, 21.5],
+      patron: "18x20"
+    },
+    color_principal: "#1F5A43",
+    color_secundario: "#E2543F",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Aplomo total al resto, con un tacto muy blando.",
+    para_quien: "Para jugadores avanzados que pegan plano y fuerte y quieren sentir la raqueta detrás de cada golpe.",
+    no_para_quien: "No es para ti si necesitas liftar con facilidad o cambiar de golpe muy deprisa.",
+    lo_mejor: [
+      "Brillante al resto, incluso con saques fuertes",
+      "Tacto muy suave",
+      "Cortados bajos y con control"
+    ],
+    lo_peor: [
+      "Pesada de mover en la red",
+      "Sacar con efecto pide mucho esfuerzo"
+    ],
+    sensaciones: "Al golpear empuja la bola con mucha solidez y poca ayuda para el efecto. En el saque el plano corre bien, pero el segundo liftado cuesta. En la volea controla muy bien las bolas bajas y sufre en los cambios rápidos.",
+    nivel: [
+      "competición"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://tennis-warehouse.com/Wilson_Blade_Pro_98_18x20_v10/descpageRCWILSON-WB98P8.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba de la versión anterior, la v9, con cuatro probadores",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WBPROVreview.html",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "tLTonArP0FU",
+        titulo: "Wilson Blade Pro 18x20 v9: laser-like precision meets outstanding feel and impressive plow through",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "yonex-ezone-98-2025",
+    marca: "Yonex",
+    modelo: "EZONE 98",
+    version: "305 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 325,
+      inercia_swingweight: 320,
+      rigidez_ra: 63,
+      perfil_mm: [23.8, 24.5, 19.5],
+      patron: "16x19"
+    },
+    color_principal: "#5A6FDB",
+    color_secundario: "#37C2B4",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Blanda y cómoda, con fuerza de sobra para mandar.",
+    para_quien: "Para jugadores de nivel medio o alto que quieren una 98 cómoda, ágil y con buena salida de bola.",
+    no_para_quien: "No es para ti si te gusta notar mucho la bola o si prefieres raquetas con más peso.",
+    lo_mejor: [
+      "Muy cómoda, casi silenciosa",
+      "Saque veloz y con buen salto",
+      "Ágil en toda la pista"
+    ],
+    lo_peor: [
+      "A varios les faltó peso ante grandes pegadores",
+      "Tacto tan blando que informa poco"
+    ],
+    sensaciones: "Al golpear es suave y manda la bola profunda. En el saque dio las mejores sensaciones, con brazo rápido y buen salto. En la volea ayuda en las dejadas, aunque con bolas muy fuertes se echa de menos algo de peso.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/EZ98BBreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://prod.tennis.com/news/articles/racquet-review-yonex-ezone-98-powerful-control-performance",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "uDZebifxyZ0",
+        titulo: "Yonex EZONE 98 2025 Tennis Racquet Review: could this replace your favorite EZONE from the past?!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "yonex-ezone-100-2025",
+    marca: "Yonex",
+    modelo: "EZONE 100",
+    version: "300 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 315,
+      rigidez_ra: 68,
+      perfil_mm: [24.5, 26.5, 23],
+      patron: "16x19"
+    },
+    color_principal: "#5A6FDB",
+    color_secundario: "#37C2B4",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Todoterreno potente que se deja llevar desde el primer día.",
+    para_quien: "Para jugadores de fondo de nivel medio o alto que quieren profundidad y efecto sin pelearse con la raqueta.",
+    no_para_quien: "No es para ti si juegas muy plano y ajustado o si te enfrentas siempre a bolas muy pesadas.",
+    lo_mejor: [
+      "Saque rápido con poco esfuerzo",
+      "Resto cómodo, tanto bloqueando como atacando",
+      "Se mueve con mucha facilidad"
+    ],
+    lo_peor: [
+      "Los golpes más fuertes la empujan un poco",
+      "Tanta potencia resta certeza en algunos golpes"
+    ],
+    sensaciones: "Al golpear da profundidad y efecto casi sin pedirlos. En el saque destaca en todas las variantes. En la volea reacciona rápido, pero el toque fino pide mano suave.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/EZ10BBreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis Companion: prueba en pista",
+        enlace: "https://tenniscompanion.org/2025-yonex-ezone-100/",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "1UKNcry_pCk",
+        titulo: "¿Cual es la Mejor Yonex? - Ezone Vs Vcore",
+        canal: "Coach Cala",
+        idioma: "es",
+        tipo: "comparativa",
+        con: [
+          "yonex-vcore-100-2026"
+        ],
+        minuto: null
+      },
+      {
+        id_youtube: "lpXJe1DEpMc",
+        titulo: "GLOBAL Review: Yonex EZONE 100 2025: an overhaul with the frame's geometry & new dampening",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "yonex-vcore-95-2026",
+    marca: "Yonex",
+    modelo: "VCORE 95",
+    version: "8.ª generación, 310 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 95,
+      peso_encordada_g: 326,
+      equilibrio_encordada_mm: 320,
+      inercia_swingweight: 323,
+      rigidez_ra: 62,
+      perfil_mm: [22, 22, 22],
+      patron: "16x20"
+    },
+    color_principal: "#C21F3A",
+    color_secundario: "#1D1A1D",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Bisturí de cabeza pequeña que vuela junto a la red.",
+    para_quien: "Para jugadores expertos con mano fina que ganan por colocación, variedad y subidas a la red.",
+    no_para_quien: "No es para ti si fallas el centro a menudo o si quieres que la raqueta te regale profundidad.",
+    lo_mejor: [
+      "Volea muy precisa",
+      "Control de dirección al sacar y restar",
+      "Cómoda y con buen tacto"
+    ],
+    lo_peor: [
+      "Profundidad que tienes que fabricar tú",
+      "Se quedó algo ligera para un probador"
+    ],
+    sensaciones: "Al golpear es estable y obediente, con más control que fuerza. En el saque coloca muy bien, y los probadores no coincidieron en cuánta potencia da. En la volea es donde más convenció, por precisión y tacto.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/descpageRCYONEX-VC958G.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/VC958Greview.html",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "v1kld3fOzVs",
+        titulo: "Yonex VCORE 95 8th Gen: The Ultimate Control Racquet? A True Player's Frame? Find Out in Our Review",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "yonex-vcore-98-2026",
+    marca: "Yonex",
+    modelo: "VCORE 98",
+    version: "8.ª generación, 305 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 325,
+      inercia_swingweight: 321,
+      rigidez_ra: 63,
+      perfil_mm: [23, 23.5, 22],
+      patron: "16x19"
+    },
+    color_principal: "#C21F3A",
+    color_secundario: "#1D1A1D",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Fuerza y efecto en una 98 con carácter.",
+    para_quien: "Para jugadores agresivos de fondo que quieren más pegada y giro de lo normal en una cabeza de 98.",
+    no_para_quien: "No es para ti si vives de la regularidad o de colocar la bola con exactitud.",
+    lo_mejor: [
+      "Mucha pegada para su tamaño",
+      "Fácil y estable al volear",
+      "Saque con efecto y velocidad"
+    ],
+    lo_peor: [
+      "La bola sale alta y cuesta sujetarla",
+      "Más dura que la anterior y exigente"
+    ],
+    sensaciones: "Al golpear corre y gira mucho, y a la mitad de los probadores se les escapaba. En el saque el efecto y la velocidad salen solos. En la volea esa fuerza se controla mejor y cierra puntos.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/VC988Greview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama VCORE 2026",
+        enlace: "https://www.tennisnerd.net/gear/racquets/yonex-vcore-2026-review/62233",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "_e3Im4NEYbI",
+        titulo: "Yonex VCORE 98 (8th Gen 2026) Racquet Review: Spin Monster or Overhyped?",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "Ra-xiJ3BkAg",
+        titulo: "YONEX VCORE 2026 REVIEW - First impressions",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "yonex-vcore-100-2026",
+    marca: "Yonex",
+    modelo: "VCORE 100",
+    version: "8.ª generación, 300 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 325,
+      rigidez_ra: 65,
+      perfil_mm: [24, 26, 23],
+      patron: "16x19"
+    },
+    color_principal: "#C21F3A",
+    color_secundario: "#1D1A1D",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Bola alta, pesada y con giro; frenarla es cosa tuya.",
+    para_quien: "Para jugadores que liftan de forma natural y quieren potencia y margen sobre la red.",
+    no_para_quien: "No es para ti si golpeas plano o si se te van largas las bolas en los puntos importantes.",
+    lo_mejor: [
+      "Potencia y giro abundantes",
+      "Saque fácil, con variedad",
+      "Volea estable y con pegada"
+    ],
+    lo_peor: [
+      "Difícil medir la profundidad",
+      "Al restar obliga a ser prudente"
+    ],
+    sensaciones: "Al golpear pasa la red con mucho margen, pero a veces manda la bola más larga de lo que quieres. En el saque convenció a todos. En la volea es estable y remata con fuerza.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/VC108Greview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama VCORE 2026",
+        enlace: "https://www.tennisnerd.net/gear/racquets/yonex-vcore-2026-review/62233",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "1UKNcry_pCk",
+        titulo: "¿Cual es la Mejor Yonex? - Ezone Vs Vcore",
+        canal: "Coach Cala",
+        idioma: "es",
+        tipo: "comparativa",
+        con: [
+          "yonex-ezone-100-2025"
+        ],
+        minuto: null
+      },
+      {
+        id_youtube: "CM6k87mv9fw",
+        titulo: "Yonex VCORE 100 (8th Gen) Review: The Spin Upgrade Everyone Wanted?",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "yonex-percept-100-2023",
+    marca: "Yonex",
+    modelo: "Percept 100",
+    version: "300 g",
+    anio: 2023,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 315,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 318,
+      rigidez_ra: 66,
+      perfil_mm: [23, 23, 23],
+      patron: "16x19"
+    },
+    color_principal: "#7FB5A0",
+    color_secundario: "#22382F",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Control sin drama: ágil, equilibrada y algo tímida de fuerza.",
+    para_quien: "Para jugadores de nivel medio o alto que ponen su propia velocidad y quieren control con una cabeza de 100.",
+    no_para_quien: "No es para ti si buscas puntos gratis con el saque o un tacto muy vivo.",
+    lo_mejor: [
+      "Agilísima en toda la pista",
+      "Potencia fácil de controlar",
+      "Restos agresivos con confianza"
+    ],
+    lo_peor: [
+      "Saque con poca ayuda",
+      "Tacto apagado y seco fuera del centro"
+    ],
+    sensaciones: "Al golpear da profundidad cómoda y se porta bien en los golpes planos. En el saque coloca y gira, pero no regala velocidad. En la volea llega a todo, aunque vibra si no le das en el centro.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con tres probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/PERCreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba en pista",
+        enlace: "https://www.tennisnerd.net/gear/racquets/yonex-percept-100-review/32082",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "emvQfor3wj8",
+        titulo: "Yonex Percept 100 Tennis Racquet Review: raw speed, controllable power, comfortable feel",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "yonex-percept-100d-2023",
+    marca: "Yonex",
+    modelo: "Percept 100D",
+    version: "305 g, cordaje cerrado",
+    anio: 2023,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 320,
+      equilibrio_encordada_mm: 325,
+      inercia_swingweight: 318,
+      rigidez_ra: 66,
+      perfil_mm: [23, 23, 23],
+      patron: "18x19"
+    },
+    color_principal: "#7FB5A0",
+    color_secundario: "#22382F",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Para golpear plano, dar un paso adelante y apuntar.",
+    para_quien: "Para jugadores que atacan entrando en la bola y quieren precisión en una raqueta de 100.",
+    no_para_quien: "No es para ti si tu bola vive del giro de muñeca o si necesitas ayuda para jugar profundo.",
+    lo_mejor: [
+      "Precisión poco habitual en una 100",
+      "Fácil de mover y de colocar en la red",
+      "Saque plano muy exacto"
+    ],
+    lo_peor: [
+      "Bola baja que se queda corta con facilidad",
+      "Dura si no le das en el centro"
+    ],
+    sensaciones: "Al golpear la bola sale baja y tensa, y la profundidad la pones tú. En el saque premia la colocación más que la fuerza. En la volea es estable y se coloca sola.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/PERC1Dreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba en pista",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/yonex-percept-100d-review/32135",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "LB5Lgs32wa8",
+        titulo: "Yonex Percept 100D Tennis Racquet Review: control & feel in 100 square inches & 18x19 string pattern",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "yonex-muse-98-2026",
+    marca: "Yonex",
+    modelo: "Muse 98",
+    version: "305 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 320,
+      equilibrio_encordada_mm: 325,
+      inercia_swingweight: 314,
+      rigidez_ra: 57,
+      perfil_mm: [24, 24, 18],
+      patron: "16x18"
+    },
+    color_principal: "#C9CDD3",
+    color_secundario: "#7D8AA5",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Precisión acolchada, de las más amables con el brazo.",
+    para_quien: "Para jugadores de nivel medio o alto que hacen el swing completo y quieren control sin castigar el brazo.",
+    no_para_quien: "No es para ti si estás empezando o si esperas profundidad y fuerza sin esfuerzo.",
+    lo_mejor: [
+      "Comodidad sobresaliente",
+      "Mucho control para un cordaje abierto",
+      "Estable con bolas fuertes"
+    ],
+    lo_peor: [
+      "No regala profundidad",
+      "Menos viva que otras Yonex de 98"
+    ],
+    sensaciones: "Al golpear responde con precisión si terminas el gesto; a medias se queda corta. En la volea es agradable y ayuda con las dejadas. La prueba consultada no entra en detalle sobre el saque.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/Yonex_Muse_98/descpage-YMUS8.html?img=1",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Express: prueba en pista de su equipo",
+        enlace: "https://tennisexpress.com/blogs/news/yonex-muse-98-tennis-racquet-review",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "5XZ1sKjfv0E",
+        titulo: "We Tested the Yonex Muse 98 & 100 — Here’s the Truth & Full Tennis Racquet Review",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "yonex-muse-100-2026"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "yonex-muse-100-2026",
+    marca: "Yonex",
+    modelo: "Muse 100",
+    version: "295 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 309,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 311,
+      rigidez_ra: 55,
+      perfil_mm: [24.5, 24.5, 18],
+      patron: "16x18"
+    },
+    color_principal: "#C9CDD3",
+    color_secundario: "#7D8AA5",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Ligera, mullida y con mucho margen sobre la red.",
+    para_quien: "Para quien empieza, vuelve a jugar o progresa y quiere pasarlo bien cuidando el codo.",
+    no_para_quien: "No es para ti si ya pegas fuerte y quieres una raqueta con más peso y más control.",
+    lo_mejor: [
+      "De las más amables con el codo y la muñeca",
+      "Bolas altas y con giro, menos fallos",
+      "Perdona los golpes descentrados"
+    ],
+    lo_peor: [
+      "No es una raqueta de potencia",
+      "Se queda corta para jugadores avanzados"
+    ],
+    sensaciones: "Al golpear levanta la bola con facilidad y reduce los errores. En el saque sale cómoda, tanto plana como con efecto. La prueba consultada no comenta la volea.",
+    nivel: [
+      "iniciación"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://tennis-warehouse.com/Yonex_Muse_100/descpageRCYONEX-YMUS10.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Express: prueba en pista de su equipo",
+        enlace: "https://tennisexpress.com/blogs/news/yonex-muse-100-tennis-racquet-review",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "5XZ1sKjfv0E",
+        titulo: "We Tested the Yonex Muse 98 & 100 — Here’s the Truth & Full Tennis Racquet Review",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "yonex-muse-98-2026"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
     id: "babolat-pure-drive-2025",
     marca: "Babolat",
     modelo: "Pure Drive",

@@ -731,6 +731,717 @@ const RAQUETAS = [
     comprobado: "2026-12-30"
   },
   {
+    id: "head-speed-pro-2026",
+    marca: "Head",
+    modelo: "Speed Pro",
+    version: "Hy-Bor, 310 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 326,
+      equilibrio_encordada_mm: 320,
+      inercia_swingweight: 328,
+      rigidez_ra: 61,
+      perfil_mm: [23, 23, 23],
+      patron: "18x20"
+    },
+    color_principal: "#1E1F22",
+    color_secundario: "#F1F1EF",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Control serio con una cabeza más grande de lo habitual.",
+    para_quien: "Para quien ya pega fuerte, juega bastante plano y quiere que la bola vaya justo donde apunta.",
+    no_para_quien: "No es para ti si dependes del liftado o si esperas que la raqueta te regale puntos con el saque.",
+    lo_mejor: [
+      "Volea firme y muy predecible",
+      "Estable ante bolas rápidas",
+      "Precisión y buen tacto desde el fondo"
+    ],
+    lo_peor: [
+      "El efecto hay que trabajárselo",
+      "Pocos puntos gratis con el saque"
+    ],
+    sensaciones: "Al golpear la bola sale limpia, más bien plana y con dirección clara. En el saque hay precisión, pero la velocidad y el efecto dependen de tu brazo. En la volea es donde más convence: no se tuerce y deja amortiguar la bola.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HSPDP6review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis Companion: prueba en pista",
+        enlace: "https://tenniscompanion.org/head-speed-pro-2026/",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "F3jkdVDCHPY",
+        titulo: "Head Speed Pro 2026 vs Speed Pro 2024 racquet battle! Which Speed Pro will win this Head to Head?",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-speed-tour-2026",
+    marca: "Head",
+    modelo: "Speed Tour",
+    version: "Hy-Bor, 305 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 97,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 325,
+      inercia_swingweight: 325,
+      rigidez_ra: 61,
+      perfil_mm: [23, 23, 23],
+      patron: "16x19"
+    },
+    color_principal: "#1E1F22",
+    color_secundario: "#F1F1EF",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Cabeza de 97 que coge más efecto del que esperas.",
+    para_quien: "Para quien hace swings largos, mezcla golpes y quiere una cabeza pequeña que no sea un ladrillo.",
+    no_para_quien: "No es para ti si necesitas que la raqueta remate los puntos por ti o si prefieres marcos finos.",
+    lo_mejor: [
+      "Mucho efecto para su tamaño de cabeza",
+      "Se coloca rápido en la red",
+      "Aguanta bien los golpes descentrados"
+    ],
+    lo_peor: [
+      "Le falta pegada para cerrar el punto",
+      "El marco grueso pide un tiempo de adaptación"
+    ],
+    sensaciones: "Al golpear es suave, deja acelerar y la bola cae dentro. El primer saque gana con el efecto y la colocación; no todos sacaron puntos directos. En la volea es ágil y precisa, con más respuesta de la esperada.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HSPDT6review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba en pista",
+        enlace: "https://www.tennisnerd.net/gear/racquets/head-speed-tour-review/62275",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "zuvLWFoWZJ0",
+        titulo: "Head Speed Tour 2026 Review: Is This The Most Controlled Speed Racquet Head Has Ever Made?",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-speed-mp-2026",
+    marca: "Head",
+    modelo: "Speed MP",
+    version: "Hy-Bor, 300 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 329,
+      rigidez_ra: 60,
+      perfil_mm: [23, 23, 23],
+      patron: "16x19"
+    },
+    color_principal: "#1E1F22",
+    color_secundario: "#F1F1EF",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Cómoda y con pegada, si te da tiempo a prepararte.",
+    para_quien: "Para jugadores de club que quieren cuidar el brazo sin renunciar a una bola con peso.",
+    no_para_quien: "No es para ti si te cuesta llegar a tiempo o si quieres una raqueta muy viva de mover.",
+    lo_mejor: [
+      "Cuida el brazo",
+      "Potencia y efecto desde el fondo",
+      "Más firme que la versión anterior"
+    ],
+    lo_peor: [
+      "A varios probadores les costó sacar con ella",
+      "Puede resultar lenta de mover"
+    ],
+    sensaciones: "Al golpear con tiempo es amortiguada y la bola sale con fuerza. En el saque decepcionó a tres de los cuatro probadores de Tennis Warehouse. En la volea hay opiniones divididas: a unos les gustó su tacto y a otra probadora le faltó conexión.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/Head_Speed_MP_2026/descpageRCHEAD-HSPMP6.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HSPMP6review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis Express: prueba en pista de su equipo",
+        enlace: "https://tennisexpress.com/blogs/news/head-speed-mp-2026-tennis-racquet-review",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "r7Il3sOQyHw",
+        titulo: "Head Speed MP 2026 vs 2024: Is the New One Actually Better? Full Comparative Tennis Racquet Review",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-gravity-pro-2025",
+    marca: "Head",
+    modelo: "Gravity Pro",
+    version: "Auxetic 2.0, 315 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 332,
+      equilibrio_encordada_mm: 320,
+      inercia_swingweight: 329,
+      rigidez_ra: 59,
+      perfil_mm: [20, 20, 20],
+      patron: "18x20"
+    },
+    color_principal: "#1F6A84",
+    color_secundario: "#15191E",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Puedes pegar a tope y la bola se queda dentro.",
+    para_quien: "Para jugadores con técnica, swing largo y potencia propia que quieren control con un tacto muy suave.",
+    no_para_quien: "No es para ti si todavía estás puliendo la técnica o si te gusta una raqueta seca y viva.",
+    lo_mejor: [
+      "Tacto blando y mucha comodidad",
+      "Control para apuntar a zonas pequeñas",
+      "Zona de golpeo amplia para una raqueta exigente"
+    ],
+    lo_peor: [
+      "Potencia baja: hay que hacer swings completos",
+      "No ayuda a liftar"
+    ],
+    sensaciones: "Al golpear es mullida y la bola sale baja y muy dirigida. En el saque brilla la colocación en plano y cortado; el liftado cuesta. En la volea es estable, aunque hay que entrar a la bola para darle profundidad.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HGPRRreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://www.tennis.com/news/articles/racquet-review-head-gravity-pro-2025-feel-control-playability",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "4gpnF9M7Uqg",
+        titulo: "Head Gravity Pro 2025 Racquet Review: loaded w/ control & feel we break down the specs & performance",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "Q1Aoy5GqmuY",
+        titulo: "HEAD Gravity 2025 Review (Pro, Tour, MP)",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "head-gravity-tour-2025",
+          "head-gravity-mp-2025"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-gravity-tour-2025",
+    marca: "Head",
+    modelo: "Gravity Tour",
+    version: "Auxetic 2.0, 305 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 328,
+      rigidez_ra: 59,
+      perfil_mm: [22, 22, 22],
+      patron: "16x19"
+    },
+    color_principal: "#1F6A84",
+    color_secundario: "#15191E",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Pensada para atacar: bola alta, con efecto y peso.",
+    para_quien: "Para quien saca, busca la derecha y quiere mandar en el punto con liftado.",
+    no_para_quien: "No es para ti si golpeas plano, si juegas a la defensiva o si te enfrentas a grandes sacadores.",
+    lo_mejor: [
+      "El efecto y la potencia salen fáciles",
+      "Suave al impacto",
+      "Buen saque, sobre todo con efecto"
+    ],
+    lo_peor: [
+      "Los golpes planos se pueden escapar",
+      "Al resto sufre con saques muy fuertes"
+    ],
+    sensaciones: "Al golpear la bola despega alta y baja con mucho efecto, mejor atacando que defendiendo. En el saque permite ser agresivo y variar. En la volea cumple y tiene tacto, pero no es su punto fuerte ante pegadores.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con seis probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HGTRRreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://www.tennis.com/news/articles/racquet-review-head-gravity-tour-2025-power-spin-alexander-zverev-australian-open",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "rxgnnW34nOQ",
+        titulo: "Is it worth the hype? Head Gravity Tour '25 Tennis Racquet Review: comfortable & modern 98in²/16x19",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "Q1Aoy5GqmuY",
+        titulo: "HEAD Gravity 2025 Review (Pro, Tour, MP)",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "head-gravity-pro-2025",
+          "head-gravity-mp-2025"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-gravity-mp-2025",
+    marca: "Head",
+    modelo: "Gravity MP",
+    version: "Auxetic 2.0, 295 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 312,
+      equilibrio_encordada_mm: 335,
+      inercia_swingweight: 323,
+      rigidez_ra: 57,
+      perfil_mm: [22, 22, 22],
+      patron: "16x20"
+    },
+    color_principal: "#1F6A84",
+    color_secundario: "#15191E",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Mimo para el brazo y sensación de tenerlo todo controlado.",
+    para_quien: "Para jugadores de nivel medio que valoran la comodidad, el tacto y un control fácil de conseguir.",
+    no_para_quien: "No es para ti si quieres que la bola corra sola o si buscas una raqueta con mucha chispa.",
+    lo_mejor: [
+      "De las más blandas: los probadores destacan su comodidad",
+      "Sólida pese a su peso contenido",
+      "Buen tacto en la red"
+    ],
+    lo_peor: [
+      "Se queda algo corta de potencia",
+      "Los bloqueos pueden quedarse cortos"
+    ],
+    sensaciones: "Al golpear es blanda y estable, con un efecto controlado y un buen revés cortado. En el saque hay precisión y efecto más que velocidad. En la volea da sensación de conexión y solidez.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con tres probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HGMPGreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis Express: prueba en pista de su equipo",
+        enlace: "https://tennisexpress.com/blogs/news/head-gravity-mp-tennis-racquet-review",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "xzPmijsuBF4",
+        titulo: "Head Gravity MP 2025 Tennis Racquet Review: a playtester favorite, loaded with comfort, & feel",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "Q1Aoy5GqmuY",
+        titulo: "HEAD Gravity 2025 Review (Pro, Tour, MP)",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "head-gravity-pro-2025",
+          "head-gravity-tour-2025"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-extreme-pro-2026",
+    marca: "Head",
+    modelo: "Extreme Pro",
+    version: "Hy-Bor, 305 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 325,
+      inercia_swingweight: 319,
+      rigidez_ra: 64,
+      perfil_mm: [22, 23, 21],
+      patron: "16x19"
+    },
+    color_principal: "#CBE83A",
+    color_secundario: "#1C1F1B",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Efecto de sobra sin que la bola se vuelva loca.",
+    para_quien: "Para competidores que liftan, aceleran rápido y quieren algo más de precisión que en una cabeza de 100.",
+    no_para_quien: "No es para ti si vives del primer saque o si no quieres probar cuerdas hasta dar con la buena.",
+    lo_mejor: [
+      "Muy fácil de mover en todos los golpes",
+      "Mezcla bien efecto y control",
+      "Buena para cerrar puntos en la red"
+    ],
+    lo_peor: [
+      "Poca potencia gratis en el primer saque",
+      "Depende mucho del cordaje y la tensión"
+    ],
+    sensaciones: "Al golpear es firme y rápida, con efecto fácil y también capaz de ir plano. En el saque funcionan mejor el cortado y el liftado que el plano. En la volea es ágil y permite dejadas; sobre su estabilidad no hay acuerdo.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con tres probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HEXP26review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis Express: prueba en pista de su equipo",
+        enlace: "https://tennisexpress.com/blogs/news/head-extreme-pro-2026-review",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "PGL50W9SQkE",
+        titulo: "HEAD Extreme Pro 2026 Tennis Racquet Review: Controlled Aggression; The Ultimate Baseline Weapon?!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-extreme-mp-2026",
+    marca: "Head",
+    modelo: "Extreme MP",
+    version: "Hy-Bor, 300 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 318,
+      rigidez_ra: 67,
+      perfil_mm: [23, 26, 21],
+      patron: "16x19"
+    },
+    color_principal: "#CBE83A",
+    color_secundario: "#1C1F1B",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Potencia y liftado fáciles para mandar desde el fondo.",
+    para_quien: "Para quien juega con efecto, quiere margen sobre la red y una raqueta fácil de acelerar.",
+    no_para_quien: "No es para ti si juegas a las líneas, si cambias mucho de dirección o si se te suelen ir largas.",
+    lo_mejor: [
+      "Potencia y efecto con poco esfuerzo",
+      "Muy ágil en todos los golpes",
+      "El saque gana chispa"
+    ],
+    lo_peor: [
+      "Al resto es fácil pasarse de largo",
+      "Se tuerce un poco en voleas descentradas"
+    ],
+    sensaciones: "Al golpear es firme y la bola sale rápida y con mucho margen. En el saque suma velocidad y efecto sin forzar. En la volea llega antes que nadie, aunque las bolas descentradas la mueven.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con tres probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HREM26review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis Express: prueba en pista de su equipo",
+        enlace: "https://tennisexpress.com/blogs/news/head-head-extreme-mp-2026-review",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "V2ToD0qPfd4",
+        titulo: "The Most Spin Friendly Head Extreme MP Racquet Yet?! | Here's Our Full Review. DEMO Now",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-radical-pro-2025",
+    marca: "Head",
+    modelo: "Radical Pro",
+    version: "Auxetic 2.0, 315 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 332,
+      equilibrio_encordada_mm: 324,
+      inercia_swingweight: 329,
+      rigidez_ra: 65,
+      perfil_mm: [20, 21.5, 21],
+      patron: "16x19"
+    },
+    color_principal: "#F0522E",
+    color_secundario: "#2B2726",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Una apisonadora para quien prepara el golpe pronto.",
+    para_quien: "Para jugadores fuertes y con buena técnica que quieren atravesar la bola y no moverse ante pegadores.",
+    no_para_quien: "No es para ti si necesitas margen de error, si reaccionas tarde o si te pesa una raqueta contundente.",
+    lo_mejor: [
+      "Firmeza ante cualquier pegador",
+      "El saque fue lo mejor de la prueba",
+      "Revés cortado bajo y penetrante"
+    ],
+    lo_peor: [
+      "Perdona poco fuera del centro",
+      "Torpe en los intercambios rápidos"
+    ],
+    sensaciones: "Al golpear la bola sale baja y con mucho peso si llegas pronto. En el saque convenció a todos los probadores, con velocidad y buenos efectos. En la volea da control y estabilidad, pero cuesta moverla deprisa.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HPRRreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis Express: prueba en pista de su equipo",
+        enlace: "https://tennisexpress.com/blogs/news/head-radical-pro-tennis-racquet-review",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "KoqSui77VaQ",
+        titulo: "Head Radical Pro 2025 Racquet Review: see which playtesters liked it & who it didn't work out for",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
+    id: "head-radical-mp-2025",
+    marca: "Head",
+    modelo: "Radical MP",
+    version: "Auxetic 2.0, 305 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330,
+      inercia_swingweight: 323,
+      rigidez_ra: 66,
+      perfil_mm: [20, 23, 21],
+      patron: "16x19"
+    },
+    color_principal: "#F0522E",
+    color_secundario: "#2B2726",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Sirve para todo, sin destacar en una sola cosa.",
+    para_quien: "Para jugadores completos que quieren probar una cabeza de 98 sin meterse en una raqueta dura de llevar.",
+    no_para_quien: "No es para ti si buscas un arma clara, sea potencia, efecto o un primer saque que haga daño.",
+    lo_mejor: [
+      "Respuesta constante y previsible",
+      "Estable para lo que pesa",
+      "Volea con tacto"
+    ],
+    lo_peor: [
+      "Le falta pegada para acabar puntos",
+      "El efecto depende de la velocidad de tu brazo"
+    ],
+    sensaciones: "Al golpear tira más a control que a potencia y va bien en cruzados y cortados. En el saque divide: el segundo sale bien, pero a varios el plano les supo a poco. En la volea es estable y con buen toque.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con siete probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HRMPreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://www.tennis.com/news/articles/racquet-review-head-radical-mp-2025-all-court-performance",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "BofoUoq09Yc",
+        titulo: "GLOBAL Head Radical MP 2025 Tennis Racquet Review: controllable power in a bold cosmetic",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-30"
+  },
+  {
     id: "babolat-pure-drive-2025",
     marca: "Babolat",
     modelo: "Pure Drive",

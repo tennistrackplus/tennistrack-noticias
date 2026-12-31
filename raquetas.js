@@ -3471,7 +3471,7 @@ const RAQUETAS = [
     ],
     lo_peor: [
       "Bola baja que se queda corta con facilidad",
-      "Castiga con dureza los golpes descentrados"
+      "Seca cuando la bola no cae en el centro"
     ],
     sensaciones: "Al golpear la bola sale baja y tensa, y la profundidad la pones tú. En el saque premia la colocación más que la fuerza. En la volea es estable y se coloca sola.",
     nivel: [

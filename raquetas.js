@@ -4290,7 +4290,7 @@ const RAQUETAS = [
     id: "dunlop-cx-200-16x19-2027",
     marca: "Dunlop",
     modelo: "CX 200 16x19",
-    version: "2027",
+    version: "305 g",
     anio: 2027,
     medidas: {
       cabeza_in2: 98,
@@ -4373,7 +4373,7 @@ const RAQUETAS = [
     id: "dunlop-cx-400-tour-2027",
     marca: "Dunlop",
     modelo: "CX 400 Tour",
-    version: "2027",
+    version: "300 g",
     anio: 2027,
     medidas: {
       cabeza_in2: 100,
@@ -4445,7 +4445,7 @@ const RAQUETAS = [
     id: "dunlop-fx-500-2026",
     marca: "Dunlop",
     modelo: "FX 500",
-    version: "2026, 300 g",
+    version: "300 g",
     anio: 2026,
     medidas: {
       cabeza_in2: 100,
@@ -4528,7 +4528,7 @@ const RAQUETAS = [
     id: "dunlop-fx-500-tour-2026",
     marca: "Dunlop",
     modelo: "FX 500 Tour",
-    version: "2026, 305 g",
+    version: "305 g",
     anio: 2026,
     medidas: {
       cabeza_in2: 98,
@@ -4606,7 +4606,7 @@ const RAQUETAS = [
     id: "dunlop-sx-300-2025",
     marca: "Dunlop",
     modelo: "SX 300",
-    version: "2025, 300 g",
+    version: "300 g",
     anio: 2025,
     medidas: {
       cabeza_in2: 100,
@@ -4673,7 +4673,7 @@ const RAQUETAS = [
     id: "dunlop-sx-300-tour-2025",
     marca: "Dunlop",
     modelo: "SX 300 Tour",
-    version: "2025, 305 g",
+    version: "305 g",
     anio: 2025,
     medidas: {
       cabeza_in2: 98,
@@ -4740,7 +4740,7 @@ const RAQUETAS = [
     id: "prince-tour-98-2026",
     marca: "Prince",
     modelo: "Tour 98",
-    version: "2026, 305 g",
+    version: "305 g",
     anio: 2026,
     medidas: {
       cabeza_in2: 98,
@@ -4825,7 +4825,7 @@ const RAQUETAS = [
     id: "prince-tour-100-310-2026",
     marca: "Prince",
     modelo: "Tour 100 310",
-    version: "2026, 310 g",
+    version: "310 g",
     anio: 2026,
     medidas: {
       cabeza_in2: 100,

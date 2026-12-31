@@ -4287,6 +4287,608 @@ const RAQUETAS = [
     comprobado: "2026-12-30"
   },
   {
+    id: "dunlop-cx-200-16x19-2027",
+    marca: "Dunlop",
+    modelo: "CX 200 16x19",
+    version: "2027",
+    anio: 2027,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 320,
+      equilibrio_encordada_mm: 320.8,
+      inercia_swingweight: 316,
+      rigidez_ra: 66,
+      perfil_mm: [21.5, 21.5, 21.5],
+      patron: "16x19"
+    },
+    color_principal: "#C8202E",
+    color_secundario: "#F2545B",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Control clásico, ahora con algo más de empuje.",
+    para_quien: "Para jugadores de golpe completo que quieren precisión y agradecen un poco de ayuda cuando llegan forzados.",
+    no_para_quien: "No es para ti si haces golpes cortos o buscas potencia sin esfuerzo.",
+    lo_mejor: [
+      "Apunta bien incluso bajo presión",
+      "Más profundidad que la versión de 2024",
+      "Buen tacto para dejadas y voleas"
+    ],
+    lo_peor: [
+      "Pide un golpe largo para ir profunda",
+      "Más firme que mullida"
+    ],
+    sensaciones: "Al golpear es directa y precisa, con más fondo y efecto que antes. En el saque corre rápido y el cortado sale muy bien. En la volea se coloca enseguida y transmite la bola.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/Dunlop_CX_200_16x19_2027_Racquet/descpageRCDUNLOP-DCX216.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennisnerd: primeras pruebas en pista",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/dunlop-cx-2027-first-impressions-more-power-more-stability-still-plenty-of-control/69728",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis Express: análisis de la CX 200 de 2027",
+        enlace: "https://tennisexpress.com/blogs/news/dunlop-cx-200-tennis-racquet-review",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "PyFECXeumH0",
+        titulo: "Two Dunlop CX 200s, Two Different Results? We Put Them to the Test! CX 16x19 & CX 18x20 Full Review",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "Dc68pG092QU",
+        titulo: "Dunlop CX 2027 Review - this is awesome!",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "dunlop-cx-400-tour-2027"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "dunlop-cx-400-tour-2027",
+    marca: "Dunlop",
+    modelo: "CX 400 Tour",
+    version: "2027",
+    anio: 2027,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330.2,
+      inercia_swingweight: 315,
+      rigidez_ra: 67,
+      perfil_mm: [23, 23, 23],
+      patron: "16x19"
+    },
+    color_principal: "#C8202E",
+    color_secundario: "#F2545B",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Una 100 formal: ayuda, pero sin descontrolarse casi nunca.",
+    para_quien: "Para jugadores de nivel medio que quieren control y a la vez profundidad más fácil.",
+    no_para_quien: "No es para ti si buscas la máxima puntería en momentos de presión.",
+    lo_mejor: [
+      "Muy regular desde el fondo",
+      "Saque con margen para soltar el brazo",
+      "Rápida y firme en la red"
+    ],
+    lo_peor: [
+      "A un probador se le escapó bajo presión",
+      "Menos precisa que la CX 200"
+    ],
+    sensaciones: "Al golpear es fiable, con chispa y efecto sin que la bola suba demasiado. En el saque da confianza, tanto liftado como cortado. En la volea reacciona rápido y aguanta bolas duras.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse Europe: ficha con medidas encordada",
+        enlace: "https://www.tenniswarehouse-europe.com/Dunlop_CX_400_Tour_2027_Racket/descpageRCDUNHGER-DCX427-EN.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Mijnracket: prueba en pista",
+        enlace: "https://mijnracket.nl/en/blogs/news/dunlop-cx-400-tour-2027-getest",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: primeras impresiones en pista",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/dunlop-cx-2027-first-impressions-more-power-more-stability-still-plenty-of-control/69728",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "M33HvIXkIrA",
+        titulo: "Dunlop CX 400 Tour Racquet Review: The CX Line Gets A Power Boost!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "dunlop-fx-500-2026",
+    marca: "Dunlop",
+    modelo: "FX 500",
+    version: "2026, 300 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330.2,
+      inercia_swingweight: 320,
+      rigidez_ra: 68,
+      perfil_mm: [23, 26, 23],
+      patron: "16x19"
+    },
+    color_principal: "#2B2F6B",
+    color_secundario: "#45B5DC",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Potencia a raudales; el freno lo pones tú.",
+    para_quien: "Para jugadores de nivel medio en adelante que quieren mandar con potencia y sacar fuerte.",
+    no_para_quien: "No es para ti si se te van largas las bolas o vives del toque.",
+    lo_mejor: [
+      "Saque con mucha pegada",
+      "Profundidad sin apenas esfuerzo",
+      "Ágil para atacar"
+    ],
+    lo_peor: [
+      "Lanza la bola y cuesta medir la distancia",
+      "Con cordaje duro puede resultar áspera"
+    ],
+    sensaciones: "Al golpear la bola sale con fuerza y altura, y conviene darle efecto. En el saque es donde más gusta. En la volea remata con facilidad, aunque hay opiniones distintas cuando no la centras.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/DF500review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama FX 500",
+        enlace: "https://www.tennisnerd.net/gear/racquets/the-dunlop-fx-500-racquet-series-for-2026/63142",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Mijnracket: prueba en pista",
+        enlace: "https://mijnracket.nl/en/blogs/news/dunlop-fx-500-2026-getest",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "_NFMkiLlyAQ",
+        titulo: "Dunlop FX 500 2025 Racquet Review: Unlock Easy Power, Big Spin & Effortless Depth",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "7gIhwW656hI",
+        titulo: "Dunlop FX 500 Review (and 500 Tour Review)",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "dunlop-fx-500-tour-2026"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "dunlop-fx-500-tour-2026",
+    marca: "Dunlop",
+    modelo: "FX 500 Tour",
+    version: "2026, 305 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 324.9,
+      inercia_swingweight: 322,
+      rigidez_ra: 65,
+      perfil_mm: [21, 23, 21],
+      patron: "16x19"
+    },
+    color_principal: "#2B2F6B",
+    color_secundario: "#45B5DC",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Potencia con cabeza para quien suelta el brazo.",
+    para_quien: "Para jugadores avanzados que atacan desde el fondo y quieren pegada sin perder el control.",
+    no_para_quien: "No es para ti si necesitas mucho perdón o una raqueta muy pesada ante grandes sacadores.",
+    lo_mejor: [
+      "Buen reparto entre fuerza y control",
+      "Saques con efecto y pegada",
+      "Cómoda sin perder sensaciones"
+    ],
+    lo_peor: [
+      "Algunas bolas flotan más de la cuenta",
+      "A varios probadores les faltó algo de peso"
+    ],
+    sensaciones: "Al golpear da velocidad y giro con facilidad, y el cortado de revés gusta. En el saque destaca, aunque a un probador le costó sujetar el segundo. En la volea es firme, con opiniones divididas sobre el tacto.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/DF50Treview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama FX 500",
+        enlace: "https://www.tennisnerd.net/gear/racquets/the-dunlop-fx-500-racquet-series-for-2026/63142",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "hn1C7dQ-uyo",
+        titulo: "Dunlop FX 500 Tour Playtest Review | Controlled Power for Modern Players",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      },
+      {
+        id_youtube: "TZXSjdVSEmM",
+        titulo: "Battle of the Blue Racquets: Babolat Pure Drive 98 vs Dunlop FX 500 Tour | Which Reviewed Better?",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "babolat-pure-drive-98-2025"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "dunlop-sx-300-2025",
+    marca: "Dunlop",
+    modelo: "SX 300",
+    version: "2025, 300 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330.2,
+      inercia_swingweight: 318,
+      rigidez_ra: 69,
+      perfil_mm: [23, 26, 23],
+      patron: "16x19"
+    },
+    color_principal: "#1F6F7A",
+    color_secundario: "#C9DC3A",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Hecha para liftar: altura, giro y bote.",
+    para_quien: "Para jugadores de nivel medio que juegan con mucho efecto y buscan una raqueta viva y manejable.",
+    no_para_quien: "No es para ti si juegas plano o necesitas medir mucho la profundidad.",
+    lo_mejor: [
+      "Efecto enorme y fácil",
+      "Segundos saques que saltan",
+      "Se mueve con rapidez"
+    ],
+    lo_peor: [
+      "Altura de salida poco constante",
+      "Tacto firme que no gusta a todos"
+    ],
+    sensaciones: "Al golpear levanta la bola con mucho giro, y sin efecto se marcha larga. En el saque ayuda al liftado y al cortado, sobre todo en el segundo. En la volea es ágil y estable, pero cuesta más el toque.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/DSX3Rreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://www.tennis.com/news/articles/racquet-review-dunlop-sx-300-string-movement-enhanced-stability-spin-generation",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "xHdPTbBklBA",
+        titulo: "Tennis players will find loads of power & spin in the new Dunlop SX 300 2025: watch our full review!",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "dunlop-sx-300-tour-2025",
+    marca: "Dunlop",
+    modelo: "SX 300 Tour",
+    version: "2025, 305 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 324.9,
+      inercia_swingweight: 321,
+      rigidez_ra: 69,
+      perfil_mm: [23, 26, 23],
+      patron: "16x19"
+    },
+    color_principal: "#1F6F7A",
+    color_secundario: "#C9DC3A",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Una 98 rebelde, con giro y pegada de 100.",
+    para_quien: "Para jugadores ofensivos con buena técnica que quieren efecto y velocidad en una cabeza de 98.",
+    no_para_quien: "No es para ti si te gustan las dejadas, el toque o los tactos blandos.",
+    lo_mejor: [
+      "Mucho giro disponible",
+      "Pegada notable para una 98",
+      "Firme al bloquear restos"
+    ],
+    lo_peor: [
+      "Rígida: la comodidad es su nota más baja",
+      "Bolas que salen disparadas sin avisar"
+    ],
+    sensaciones: "Al golpear pesa por el efecto, aunque a veces la bola sale más alta de lo previsto. En el saque hay velocidad y buenos ángulos. En la volea define con autoridad, pero las dejadas exigen mano fina.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/DSXTRreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://www.tennis.com/news/articles/racquet-review-dunlop-sx-300-tour-lively-98-lots-of-spin-friendly-attack",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "4gH4nvDIRj8",
+        titulo: "Dunlop SX 300 Tour Tennis Racquet Review: power, spin & precision in a new look for 2025",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "prince-tour-98-2026",
+    marca: "Prince",
+    modelo: "Tour 98",
+    version: "2026, 305 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 324.9,
+      inercia_swingweight: 323,
+      rigidez_ra: 64,
+      perfil_mm: [23, 23, 20],
+      patron: "16x19"
+    },
+    color_principal: "#1E1F22",
+    color_secundario: "#C4432B",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Tacto de los de antes con pegada actual.",
+    para_quien: "Para jugadores avanzados que valoran sentir la bola y dirigirla con precisión.",
+    no_para_quien: "No es para ti si todavía no centras bien la bola o quieres potencia regalada.",
+    lo_mejor: [
+      "Conexión excelente con la bola",
+      "Absorbe muy bien los golpes fuertes",
+      "Volea precisa y estable"
+    ],
+    lo_peor: [
+      "Perdona menos que la Tour 100",
+      "Dos probadores querían algo más de potencia"
+    ],
+    sensaciones: "Al golpear retiene la bola y permite buscar las esquinas con confianza. En el saque brilla más por colocación y efecto que por velocidad. En la volea es de las que invitan a subir.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse Europe: prueba con tres probadores y datos de laboratorio",
+        enlace: "https://www.tenniswarehouse-europe.com/learning_center/racquet_reviews/PTR698review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama Tour 2026",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/prince-tour-2026-racquet-review-the-return-of-a-classic/65936",
+        tipo: "prueba"
+      },
+      {
+        nombre: "TennisTraveller: prueba en pista",
+        enlace: "https://www.tennistraveller.net/en/blog/tennistraveller-tests-prince-tour",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "vdK4o0U5GZc",
+        titulo: "Prince Tour 98 2026 vs Wilson Blade 98 16x19 | Which Racquet Wins? Feel, Spin, Power, Control Tested",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "wilson-blade-98-16x19-v10"
+        ],
+        minuto: null
+      },
+      {
+        id_youtube: "tUb3ltZpZ-A",
+        titulo: "Prince Tour 2026 Review - 98, 100 and 100P",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "comparativa",
+        con: [
+          "prince-tour-100-310-2026"
+        ],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "prince-tour-100-310-2026",
+    marca: "Prince",
+    modelo: "Tour 100 310",
+    version: "2026, 310 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 326,
+      equilibrio_encordada_mm: 319.8,
+      inercia_swingweight: 321,
+      rigidez_ra: 63,
+      perfil_mm: [22, 23, 20],
+      patron: "16x18"
+    },
+    color_principal: "#1E1F22",
+    color_secundario: "#C4432B",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Peso de raqueta seria, trato de raqueta amable.",
+    para_quien: "Para jugadores con buena base que quieren estabilidad y comodidad sin renunciar al efecto.",
+    no_para_quien: "No es para ti si quieres una raqueta ligera o un cordaje muy cerrado.",
+    lo_mejor: [
+      "Punto dulce que perdona",
+      "Cómoda y firme ante bolas rápidas",
+      "Saques potentes con mucha caída"
+    ],
+    lo_peor: [
+      "Lanza un poco con cordaje suelto",
+      "A algunos expertos les supo a poca inercia"
+    ],
+    sensaciones: "Al golpear combina giro fácil y control, con margen si llegas tarde. En el saque sorprendió por velocidad y regularidad. En la volea es estable, aunque para uno le faltó conexión.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/PTR631review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba conjunta de las Tour 2026",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/prince-tour-2026-racquet-review-the-return-of-a-classic/65936",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "zqBW7R9-BAI",
+        titulo: "Prince Tour 100 310g Tennis Racquet Review | The Most Underrated Control Racquet in 2026?",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
     id: "babolat-pure-drive-2025",
     marca: "Babolat",
     modelo: "Pure Drive",

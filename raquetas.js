@@ -40,7 +40,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["babolat-pure-aero-98-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -123,7 +123,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["prince-ripcord-100-300-2025", "wilson-ultra-100-v5", "dunlop-sx-300-tour-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse Europe: ficha con medidas encordada",
@@ -190,7 +190,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["head-extreme-mp-2026", "dunlop-fx-500-2026", "tecnifibre-tfight-300-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -273,7 +273,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["wilson-defyer-98-pro-2026", "babolat-pure-drive-98-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -351,7 +351,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["wilson-blade-98-18x20-v10", "yonex-vcore-95-2026", "tecnifibre-tfight-305s-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -437,7 +437,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["head-radical-pro-2025", "head-boom-pro-2026", "tecnifibre-tfight-315s-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -523,7 +523,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["head-speed-pro-2026", "head-prestige-mp-2023", "tecnifibre-tf40-305-18x20-v3"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -604,7 +604,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["yonex-vcore-98-2026", "yonex-ezone-98-2025", "tecnifibre-tf40-305-16x19-v3"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -685,7 +685,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["head-gravity-mp-2025", "wilson-blade-98-16x19-v10", "tecnifibre-tf40-305-16x19-v3"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -771,7 +771,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["head-prestige-mp-2023", "babolat-pure-strike-98-18x20-2024", "wilson-blade-pro-98-18x20-v10"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -838,7 +838,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["prokennex-ki-q-tour-305-2026", "head-gravity-tour-2025", "wilson-clash-100-pro-v3"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -977,7 +977,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["prince-phantom-100x-320-2024", "head-prestige-pro-2023", "wilson-blade-pro-98-18x20-v10"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -1045,7 +1045,7 @@ const RAQUETAS = [
     no_para_quien: "No es para ti si golpeas plano, si juegas a la defensiva o si te enfrentas a grandes sacadores.",
     lo_mejor: [
       "El efecto y la potencia salen fáciles",
-      "Suave al impacto",
+      "Contacto muy amortiguado",
       "Buen saque, sobre todo con efecto"
     ],
     lo_peor: [
@@ -1056,7 +1056,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["head-speed-tour-2026", "prokennex-ki-q-tour-305-2026", "wilson-clash-100-pro-v3"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con seis probadores y datos de laboratorio",
@@ -1125,7 +1125,7 @@ const RAQUETAS = [
     lo_mejor: [
       "De las más blandas: los probadores destacan su comodidad",
       "Sólida pese a su peso contenido",
-      "Buen tacto en la red"
+      "Sensible en los golpes de volea"
     ],
     lo_peor: [
       "Se queda algo corta de potencia",
@@ -1135,7 +1135,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["yonex-percept-97-2023", "babolat-pure-strike-100-16x20-2024"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con tres probadores y datos de laboratorio",
@@ -1214,7 +1214,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["tecnifibre-tf40-305-16x19-v3", "wilson-rf-01-2024", "yonex-ezone-98-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con tres probadores y datos de laboratorio",
@@ -1281,7 +1281,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["yonex-percept-100-2023", "babolat-pure-aero-2026", "dunlop-fx-500-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con tres probadores y datos de laboratorio",
@@ -1348,7 +1348,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["babolat-pure-strike-98-16x19-2024", "wilson-pro-staff-97-classic-2026", "head-speed-pro-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -1415,7 +1415,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["dunlop-fx-500-tour-2026", "tecnifibre-tfight-300s-2025", "tecnifibre-tf40-305-16x19-v3"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con siete probadores y datos de laboratorio",
@@ -1482,7 +1482,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["prince-tour-98-2026", "babolat-pure-strike-98-16x19-2024", "tecnifibre-tfight-315s-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -1549,7 +1549,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["wilson-blade-100-v10"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -1616,7 +1616,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["prince-phantom-100x-320-2024", "head-gravity-pro-2025", "head-prestige-tour-2023"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -1688,7 +1688,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["volkl-c10-pro-icon", "head-gravity-pro-2025", "prince-phantom-100x-320-2024"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -1756,11 +1756,11 @@ const RAQUETAS = [
       "No es ágil: el peso se nota en la cabeza",
       "A otros probadores les supo a poco frente a sus hermanas"
     ],
-    sensaciones: "Al golpear mezcla dirección y fuerza, sobre todo si la aceleras de verdad. En el saque cuesta cogerle el punto: a unos se les iba larga y a otros les faltaba velocidad. En la volea es estable y con buen tacto.",
+    sensaciones: "Al golpear mezcla dirección y fuerza, sobre todo si la aceleras de verdad. En el saque cuesta cogerle el punto: a unos se les iba larga y a otros les faltaba velocidad. En la volea no tiembla y deja notar la bola.",
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["head-speed-pro-2026", "babolat-pure-strike-98-18x20-2024", "wilson-blade-pro-98-18x20-v10"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -1816,7 +1816,7 @@ const RAQUETAS = [
     no_para_quien: "No es para ti si tu juego va de precisión y toque o si te toca devolver bolas muy pesadas.",
     lo_mejor: [
       "Potencia y profundidad fáciles",
-      "El saque gana velocidad y efecto",
+      "Servicio más vivo de lo normal",
       "Ligera de mover"
     ],
     lo_peor: [
@@ -1827,7 +1827,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["tecnifibre-tfight-300-2025", "yonex-percept-100-2023", "babolat-pure-aero-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -1888,7 +1888,7 @@ const RAQUETAS = [
     ],
     lo_peor: [
       "Tiembla con bolas a partir de cierta velocidad",
-      "Le falta peso para acabar los puntos"
+      "Se echa de menos masa para rematar"
     ],
     sensaciones: "Al golpear la bola sube y baja con facilidad, siempre que no llegues tarde. En el saque da efecto sin cansar, aunque a algunos les costó coger el ritmo. En la volea reacciona al instante, pero las bolas fuertes la empujan.",
     nivel: [
@@ -1975,7 +1975,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["prokennex-ki-q-tour-305-2026", "head-speed-tour-2026", "prokennex-black-ace-300-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -2045,7 +2045,7 @@ const RAQUETAS = [
     no_para_quien: "No es para ti si vives del liftado, si te quedas a menudo en la red o si buscas una raqueta que perdone.",
     lo_mejor: [
       "Muy precisa, también al sacar",
-      "Suave y agradable al impacto",
+      "Sensación blanda para ser tan cerrada",
       "Excelente para voleas cortadas y dejadas"
     ],
     lo_peor: [
@@ -2056,7 +2056,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["yonex-vcore-95-2026", "babolat-pure-strike-97-2024", "tecnifibre-tfight-305s-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -2123,9 +2123,9 @@ const RAQUETAS = [
     para_quien: "Para jugadores de club que quieren control, pero con más perdón y más ayuda que en una de 98.",
     no_para_quien: "No es para ti si buscas precisión de cirujano, tacto fino en la red o mucho peso detrás de la bola.",
     lo_mejor: [
-      "Saque completo: plano, cortado y liftado",
+      "Rinde con cualquier tipo de saque",
       "Perdona más que las Blade de 98",
-      "Fácil para pelotear desde el primer día"
+      "Peloteo cómodo sin apenas adaptarse"
     ],
     lo_peor: [
       "Menos fina en dejadas y ángulos",
@@ -2135,7 +2135,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["head-boom-mp-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -2204,13 +2204,13 @@ const RAQUETAS = [
     ],
     lo_peor: [
       "Se tuerce si no le das en el centro",
-      "Sufre al devolver saques muy fuertes"
+      "Los grandes sacadores le complican el resto"
     ],
     sensaciones: "Al golpear acelera sola y la bola gira mucho, aunque pide centrar bien. En el saque el efecto abre la pista, y a varios les faltó algo de peso detrás del golpe. En la volea se coloca enseguida, pero las bolas pesadas la mueven.",
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["babolat-pure-aero-98-2026", "tecnifibre-tf40-315-18x20-v3"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -2293,7 +2293,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["yonex-vcore-100-2026", "tecnifibre-fire-305s-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -2371,7 +2371,7 @@ const RAQUETAS = [
     nivel: [
       "competición"
     ],
-    parecidas: [],
+    parecidas: ["tecnifibre-tfight-315s-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -2443,7 +2443,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["head-extreme-pro-2026", "tecnifibre-tf40-305-16x19-v3", "yonex-ezone-98-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cinco probadores y datos de laboratorio",
@@ -2586,7 +2586,7 @@ const RAQUETAS = [
       estabilidad: 0
     },
     frase: "Pegada fácil, sobre todo con el primer saque.",
-    para_quien: "Para jugadores de club que atacan desde el fondo, golpean más bien plano y quieren velocidad con poco esfuerzo.",
+    para_quien: "Para jugadores de club que atacan desde el fondo, golpean más bien plano y quieren que la bola corra sola.",
     no_para_quien: "No es para ti si buscas tacto, precisión en golpes finos o tienes el brazo sensible.",
     lo_mejor: [
       "Primer saque plano muy rápido",
@@ -2601,7 +2601,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["prince-ripcord-100-300-2025", "dunlop-fx-500-2026", "babolat-pure-aero-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -2671,7 +2671,7 @@ const RAQUETAS = [
     no_para_quien: "No es para ti si golpeas plano, has tenido problemas de brazo o no quieres cambiar cuerdas a menudo.",
     lo_mejor: [
       "Potente y muy estable",
-      "Saque con velocidad y efecto",
+      "Servicio rápido y con giro",
       "Revés cortado con mordiente"
     ],
     lo_peor: [
@@ -2682,7 +2682,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["prince-ripstick-100-300-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -2759,13 +2759,13 @@ const RAQUETAS = [
     ],
     lo_peor: [
       "Tacto apagado, poca conexión con la bola",
-      "A veces la bola sale más larga de lo previsto"
+      "Alguna bola se escapa por el fondo sin querer"
     ],
     sensaciones: "Al golpear la bola se hunde en las cuerdas y sale fuerte y con giro. En el saque perdona los fallos de ritmo y coloca bien. En la volea es estable y cómoda, pero las dejadas se quedan algo altas.",
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["head-speed-tour-2026", "head-gravity-tour-2025", "wilson-blade-pro-98-16x19-v10"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -2827,7 +2827,7 @@ const RAQUETAS = [
       manejabilidad: 0,
       estabilidad: 0
     },
-    frase: "Precisión y firmeza clásicas para quien pone su propia fuerza.",
+    frase: "Firmeza clásica: apunta muy bien, la fuerza es tuya.",
     para_quien: "Para jugadores con técnica completa que atacan por toda la pista y quieren notar cada golpe.",
     no_para_quien: "No es para ti si buscas potencia fácil, efecto exagerado o sueles llegar tarde a la bola.",
     lo_mejor: [
@@ -2843,7 +2843,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["head-radical-pro-2025", "prokennex-ki-q5-300-2026", "prince-tour-98-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -2910,7 +2910,7 @@ const RAQUETAS = [
     nivel: [
       "competición"
     ],
-    parecidas: [],
+    parecidas: ["volkl-c10-pro-icon", "head-prestige-tour-2023", "head-gravity-tour-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -2977,7 +2977,7 @@ const RAQUETAS = [
     nivel: [
       "competición"
     ],
-    parecidas: [],
+    parecidas: ["head-gravity-pro-2025", "prince-phantom-100x-320-2024", "head-prestige-mp-2023"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -3044,7 +3044,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["tecnifibre-tf40-305-16x19-v3", "yonex-vcore-98-2026", "head-extreme-pro-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -3111,7 +3111,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["babolat-pure-drive-2025", "lacoste-l23-2023", "dunlop-sx-300-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -3189,7 +3189,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["wilson-blade-98-18x20-v10", "babolat-pure-strike-97-2024", "prokennex-ki-q-tour-305-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -3246,7 +3246,7 @@ const RAQUETAS = [
     lo_mejor: [
       "Mucha pegada para su tamaño",
       "Fácil y estable al volear",
-      "Saque con efecto y velocidad"
+      "Al servir, la bola gira y corre"
     ],
     lo_peor: [
       "La bola sale alta y cuesta sujetarla",
@@ -3256,7 +3256,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["yonex-ezone-98-2025", "tecnifibre-tf40-305-16x19-v3", "prince-tour-98-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -3332,7 +3332,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["wilson-defyer-100-2026", "tecnifibre-fire-305s-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -3406,11 +3406,11 @@ const RAQUETAS = [
       "Saque con poca ayuda",
       "Tacto apagado y seco fuera del centro"
     ],
-    sensaciones: "Al golpear da profundidad cómoda y se porta bien en los golpes planos. En el saque coloca y gira, pero no regala velocidad. En la volea llega a todo, aunque vibra si no le das en el centro.",
+    sensaciones: "Al golpear da profundidad cómoda y se porta bien en los golpes planos. En el saque coloca y gira, aunque la velocidad la tienes que poner tú. En la volea llega a todo, aunque vibra si no le das en el centro.",
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["tecnifibre-tfight-300-2025", "head-extreme-mp-2026", "dunlop-cx-400-tour-2027"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con tres probadores y datos de laboratorio",
@@ -3471,7 +3471,7 @@ const RAQUETAS = [
     ],
     lo_peor: [
       "Bola baja que se queda corta con facilidad",
-      "Dura si no le das en el centro"
+      "Castiga con dureza los golpes descentrados"
     ],
     sensaciones: "Al golpear la bola sale baja y tensa, y la profundidad la pones tú. En el saque premia la colocación más que la fuerza. En la volea es estable y se coloca sola.",
     nivel: [
@@ -3613,7 +3613,7 @@ const RAQUETAS = [
     nivel: [
       "iniciación"
     ],
-    parecidas: [],
+    parecidas: ["wilson-clash-100-v3"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -3682,7 +3682,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["wilson-defyer-98-pro-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse Europe: ficha con medidas encordada",
@@ -3729,7 +3729,7 @@ const RAQUETAS = [
     lo_mejor: [
       "Restos con mucha confianza",
       "Punto dulce generoso",
-      "Cómoda, con buen tacto"
+      "Contacto blando y agradable"
     ],
     lo_peor: [
       "Poca potencia propia",
@@ -3739,7 +3739,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["yonex-ezone-98-2025", "head-extreme-pro-2026", "yonex-vcore-98-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba de 2022 con cuatro probadores y datos de laboratorio",
@@ -3794,7 +3794,7 @@ const RAQUETAS = [
     para_quien: "Para jugadores de control y contragolpe que quieren sentir la bola y crecer con la raqueta.",
     no_para_quien: "No es para ti si el liftado es tu arma principal o si prefieres raquetas con poca inercia.",
     lo_mejor: [
-      "Volea directa y precisa",
+      "En la red va justo donde apuntas",
       "Restos profundos y seguros",
       "Cómoda para tres de los cuatro probadores"
     ],
@@ -3806,7 +3806,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["babolat-pure-strike-98-18x20-2024", "tecnifibre-tfight-305s-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -3873,7 +3873,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["tecnifibre-fire-305s-2026", "head-boom-pro-2026", "babolat-pure-strike-98-16x19-2024"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -3951,7 +3951,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["babolat-pure-strike-97-2024", "wilson-blade-98-18x20-v10", "tecnifibre-tf40-305-18x20-v3"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -4034,7 +4034,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["volkl-vostra-v1-pro-2025", "head-radical-mp-2025", "tecnifibre-tfight-300-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -4102,7 +4102,7 @@ const RAQUETAS = [
     lo_mejor: [
       "Muy maniobrable en todas partes",
       "Giro y fuerza al alcance",
-      "Fácil de colocar en la red"
+      "Llega pronto a cualquier volea"
     ],
     lo_peor: [
       "Planos y cortados que flotan",
@@ -4112,7 +4112,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["yonex-percept-100-2023", "head-instinct-mp-2025", "head-extreme-mp-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -4181,7 +4181,7 @@ const RAQUETAS = [
     para_quien: "Para jugadores agresivos de fondo con buen saque que quieren potencia en una cabeza de 98.",
     no_para_quien: "No es para ti si vives del toque, de los golpes cortos o de un tacto blando.",
     lo_mejor: [
-      "Fuerza y efecto desde el fondo",
+      "Pega y gira sin despegarse del fondo",
       "Saques veloces y con giro",
       "Estable al contacto"
     ],
@@ -4193,7 +4193,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["tecnifibre-tfight-315s-2025", "wilson-defyer-100-2026", "dunlop-fx-500-tour-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -4260,7 +4260,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["dunlop-sx-300-2025", "babolat-pure-drive-2025", "lacoste-l23-2023"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -4327,7 +4327,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["volkl-vostra-v10-300-2024"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: ficha con medidas encordada",
@@ -4400,7 +4400,7 @@ const RAQUETAS = [
     lo_mejor: [
       "Muy regular desde el fondo",
       "Saque con margen para soltar el brazo",
-      "Rápida y firme en la red"
+      "Voleas ágiles que aguantan bolas duras"
     ],
     lo_peor: [
       "A un probador se le escapó bajo presión",
@@ -4410,7 +4410,7 @@ const RAQUETAS = [
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["yonex-percept-100-2023", "head-extreme-mp-2026", "yonex-ezone-100-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse Europe: ficha con medidas encordada",
@@ -4470,7 +4470,7 @@ const RAQUETAS = [
     para_quien: "Para jugadores de nivel medio en adelante que quieren mandar con potencia y sacar fuerte.",
     no_para_quien: "No es para ti si se te van largas las bolas o vives del toque.",
     lo_mejor: [
-      "Saque con mucha pegada",
+      "Servicio muy potente",
       "Profundidad sin apenas esfuerzo",
       "Ágil para atacar"
     ],
@@ -4478,11 +4478,11 @@ const RAQUETAS = [
       "Lanza la bola y cuesta medir la distancia",
       "Con cordaje duro puede resultar áspera"
     ],
-    sensaciones: "Al golpear la bola sale con fuerza y altura, y conviene darle efecto. En el saque es donde más gusta. En la volea remata con facilidad, aunque hay opiniones distintas cuando no la centras.",
+    sensaciones: "Al golpear la bola sale con fuerza y altura, y conviene darle efecto. El saque es su golpe estrella. En la volea remata con facilidad, aunque hay opiniones distintas cuando no la centras.",
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["dunlop-sx-300-2025", "head-extreme-mp-2026", "babolat-pure-aero-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -4565,7 +4565,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["head-radical-mp-2025", "prince-tour-98-2026", "tecnifibre-tf40-305-16x19-v3"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -4637,13 +4637,13 @@ const RAQUETAS = [
     ],
     lo_peor: [
       "Altura de salida poco constante",
-      "Tacto firme que no gusta a todos"
+      "Contacto seco, cuestión de gustos"
     ],
     sensaciones: "Al golpear levanta la bola con mucho giro, y sin efecto se marcha larga. En el saque ayuda al liftado y al cortado, sobre todo en el segundo. En la volea es ágil y estable, pero cuesta más el toque.",
     nivel: [
       "intermedio"
     ],
-    parecidas: [],
+    parecidas: ["tecnifibre-fire-300-2026", "babolat-pure-drive-2025", "lacoste-l23-2023"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -4710,7 +4710,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["babolat-pure-drive-plus-2025", "volkl-vostra-v1-pro-2025", "prince-ripcord-100-300-2025"],
     fuentes: [
       {
         nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
@@ -4777,7 +4777,7 @@ const RAQUETAS = [
     nivel: [
       "avanzado"
     ],
-    parecidas: [],
+    parecidas: ["head-boom-pro-2026", "dunlop-fx-500-tour-2026", "yonex-vcore-98-2026"],
     fuentes: [
       {
         nombre: "Tennis Warehouse Europe: prueba con tres probadores y datos de laboratorio",
@@ -4889,6 +4889,810 @@ const RAQUETAS = [
     comprobado: "2026-12-31"
   },
   {
+    id: "prince-phantom-100x-305-2024",
+    marca: "Prince",
+    modelo: "Phantom 100X 305",
+    version: "305 g",
+    anio: 2024,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 324.9,
+      inercia_swingweight: 320,
+      rigidez_ra: 59,
+      perfil_mm: [22, 20.5, 18],
+      patron: "16x18"
+    },
+    color_principal: "#24382D",
+    color_secundario: "#7DBE4B",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "De las más blandas: mucho mimo y poca prisa.",
+    para_quien: "Para jugadores con buen golpe que ponen por delante la comodidad, el control y el juego cortado.",
+    no_para_quien: "No es para ti si necesitas potencia gratis o no sueles centrar la bola.",
+    lo_mejor: [
+      "Una de las que más mima el brazo",
+      "Efecto abundante, liftado y cortado",
+      "Mucha mano cerca de la red"
+    ],
+    lo_peor: [
+      "Poca fuerza: la bola puede quedarse corta",
+      "Fuera del centro pierde firmeza"
+    ],
+    sensaciones: "Al golpear es mullida y obediente, pero hay que acelerar para ganar metros. En el saque funciona mejor con cortados y liftados que con potencia. En la volea ofrece control, aunque pide acompañar el golpe.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: [],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/PHNX5review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de la gama Phantom 2024",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/prince-phantom-review-2024/38251",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "wQUo_z2Zjcw",
+        titulo: "Prince Phantom 100X 305 Racquet Review is here! What we love about it: modern control, speed, spin",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "prince-phantom-100x-320-2024",
+    marca: "Prince",
+    modelo: "Phantom 100X 320",
+    version: "320 g, 18x20",
+    anio: 2024,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 335,
+      equilibrio_encordada_mm: 317.5,
+      inercia_swingweight: 327,
+      rigidez_ra: 59,
+      perfil_mm: [22, 20.5, 18],
+      patron: "18x20"
+    },
+    color_principal: "#24382D",
+    color_secundario: "#7DBE4B",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Peso, pausa y un cortado que hace daño.",
+    para_quien: "Para jugadores avanzados que mueven bien una raqueta pesada y quieren absorber y dirigir la bola.",
+    no_para_quien: "No es para ti si tu juego depende del liftado alto o te cansas a mitad de partido.",
+    lo_mejor: [
+      "Volea con mucha sensibilidad",
+      "Cortados profundos y rasos",
+      "Tacto suave incluso con golpes duros"
+    ],
+    lo_peor: [
+      "Poca potencia propia y bola de salida baja",
+      "Muy sensible a la tensión del cordaje"
+    ],
+    sensaciones: "Al golpear absorbe el ritmo rival y dirige con precisión. En el saque el peso ayuda en el primero, con efecto más discreto en el segundo. En la volea está muy a gusto si la centras.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: ["head-gravity-pro-2025", "head-prestige-pro-2023", "wilson-blade-pro-98-18x20-v10"],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/PHNX2review.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennisnerd: prueba de las Phantom 100X de 2024",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/prince-phantom-review-2024/38251",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "VA604UBlsuU",
+        titulo: "Pinpoint accuracy & outstanding feel! Why we love the Prince Phantom 100X 18x20 (TW racquet review)",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "prince-ripstick-100-300-2025",
+    marca: "Prince",
+    modelo: "Ripstick 100",
+    version: "300 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330.2,
+      inercia_swingweight: 326,
+      rigidez_ra: 67,
+      perfil_mm: [27, 25.5, 22],
+      patron: "16x18"
+    },
+    color_principal: "#D0232B",
+    color_secundario: "#1E1E21",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Mucha fuerza y agujeros enormes que ahorran esfuerzo.",
+    para_quien: "Para jugadores de nivel medio que juegan con efecto y quieren potencia sin castigar tanto el brazo.",
+    no_para_quien: "No es para ti si golpeas plano o necesitas notar cada bola en la mano.",
+    lo_mejor: [
+      "Potencia y profundidad inmediatas",
+      "Saque alegre, con buen efecto",
+      "Más blanda de lo que hace pensar su rigidez"
+    ],
+    lo_peor: [
+      "Controlar la bola al resto se hace difícil",
+      "Tacto apagado que exige adaptación"
+    ],
+    sensaciones: "Al golpear la bola coge altura y velocidad enseguida, y el efecto evita que se vaya. En el saque da alegría y perdona. En la volea es rápida, aunque las dejadas cuestan más de medir.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: ["volkl-vostra-v8-300-2024", "wilson-ultra-99-pro-v5"],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/Prince_Ripstick_100_300g/descpageRCTWABG-25RIPH.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/25RIPHreview.html",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "LnWI9UqkLIk",
+        titulo: "Prince Ripstick 100 300g Racquet Review: updated for '25 for players looking for speed, spin & power",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "prince-ripcord-100-300-2025",
+    marca: "Prince",
+    modelo: "Ripcord 100",
+    version: "300 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 330.2,
+      inercia_swingweight: 322,
+      rigidez_ra: 68,
+      perfil_mm: [27, 25, 22],
+      patron: "16x19"
+    },
+    color_principal: "#2E5FCB",
+    color_secundario: "#14203F",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Sin periodo de adaptación: cogerla y pegar.",
+    para_quien: "Para jugadores de nivel medio que quieren potencia y efecto en una raqueta sencilla de usar.",
+    no_para_quien: "No es para ti si priorizas la puntería o te gusta que la bola se hunda en las cuerdas.",
+    lo_mejor: [
+      "Fácil desde el primer peloteo",
+      "Primeros saques muy regulares",
+      "Más conectada que la Ripstick"
+    ],
+    lo_peor: [
+      "Puede ser imprevisible a ratos",
+      "Poco tiempo de bola en las cuerdas"
+    ],
+    sensaciones: "Al golpear da fuerza y giro fiables con poco trabajo. En el saque fue cómoda y regular, y uno pidió más precisión. En la volea es sólida y manejable, mejor bloqueando que acariciando.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: ["wilson-ultra-100-v5", "dunlop-fx-500-2026", "babolat-pure-drive-plus-2025"],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/Prince_Ripcord_100_300g/descpageRCTWABG-RPCDH.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/RPCDHreview.html",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "eXnVA1sFP60",
+        titulo: "Prince Ripcord 100 300g Tennis Racquet Review: Easy spin. Effortless power. Great value.",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "volkl-vostra-v1-pro-2025",
+    marca: "Völkl",
+    modelo: "Vostra V1 Pro",
+    version: "305 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 99,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 334,
+      inercia_swingweight: 321,
+      rigidez_ra: 67,
+      perfil_mm: [23, 20, 23],
+      patron: "16x19"
+    },
+    color_principal: "#1D1E22",
+    color_secundario: "#8C9096",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Suave y rápida, pero agradecería unos gramos más.",
+    para_quien: "Para jugadores de swing rápido que buscan comodidad, manejo y algo de potencia fácil.",
+    no_para_quien: "No es para ti si recibes bolas muy fuertes o centras de forma irregular.",
+    lo_mejor: [
+      "Muy agradable de tacto",
+      "Se acelera bien al sacar",
+      "Buena en dejadas y bloqueos"
+    ],
+    lo_peor: [
+      "Se tuerce si golpeas fuera del centro",
+      "El cordaje perdió tensión pronto en la prueba"
+    ],
+    sensaciones: "Al golpear combina ayuda y tacto, aunque alguna bola sale disparada. En el saque gustan el cortado y el liftado, con segundos discretos para una probadora. En la volea dividió: para unos fue lo mejor y otra la notó temblar.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: ["tecnifibre-tfight-300s-2025", "babolat-pure-aero-2026", "head-extreme-mp-2026"],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/Volkl_Vostra_V1_Pro/descpageRCVOLKL-VOSV1P.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/VOSV1Preview.html",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "LqSKhtsGTzY",
+        titulo: "Can the feel of the Volkl Vostra V1 Pro compete w/ racquets from big brands? Tennis Warehouse Review",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "volkl-vostra-v8-300-2024",
+    marca: "Völkl",
+    modelo: "Vostra V8 300",
+    version: "300 g",
+    anio: 2024,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 326.4,
+      inercia_swingweight: 323,
+      rigidez_ra: 67,
+      perfil_mm: [22, 24, 22],
+      patron: "16x18"
+    },
+    color_principal: "#D13A22",
+    color_secundario: "#24252A",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Alegre y liftadora, con tendencia a pasarse de larga.",
+    para_quien: "Para jugadores de nivel medio que quieren una raqueta ágil con fuerza y efecto a mano.",
+    no_para_quien: "No es para ti si te cuesta sujetar la bola o te molesta un tacto firme.",
+    lo_mejor: [
+      "Efecto y potencia sin pelearse",
+      "Se coloca enseguida para volear",
+      "Liftado de saque muy vivo"
+    ],
+    lo_peor: [
+      "Pide más control, sobre todo al restar",
+      "Firme en la parte alta del cordaje"
+    ],
+    sensaciones: "Al golpear regala profundidad, y conviene cerrarla con efecto. En el saque da ritmo al primero y altura al liftado. En la volea se coloca enseguida, con un contacto seco.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: ["prince-ripstick-100-300-2025"],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/Volkl_Vostra_V8_300g/descpageRCVOLKL-VOSV8M.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/VOSV8Mreview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "The Tennis Tribe: prueba de tres Völkl",
+        enlace: "https://thetennistribe.com/volkl-racquet-reviews/",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "gzIuc68dNHQ",
+        titulo: "Updated with more power & stability for 2024: Volkl Vostra V8 300 Tennis Racquet Review",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "volkl-vostra-v10-300-2024",
+    marca: "Völkl",
+    modelo: "Vostra V10 300",
+    version: "300 g",
+    anio: 2024,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 334.8,
+      inercia_swingweight: 314,
+      rigidez_ra: 68,
+      perfil_mm: [20.5, 22.5, 21],
+      patron: "16x19"
+    },
+    color_principal: "#8D9298",
+    color_secundario: "#2A2C31",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Una 98 ligera y ordenada, sin grandes alardes.",
+    para_quien: "Para jugadores de nivel medio con buena mano que quieren control en una raqueta fácil de mover.",
+    no_para_quien: "No es para ti si te toca aguantar bolas muy pesadas o no siempre centras.",
+    lo_mejor: [
+      "Ni se pasa de potencia ni de control",
+      "Cortado de saque fiable",
+      "Muy suelta en movimiento"
+    ],
+    lo_peor: [
+      "Inestable contra bolas pesadas",
+      "Tacto algo apagado"
+    ],
+    sensaciones: "Al golpear es fácil de llevar y se deja dirigir si aciertas el centro. En el saque cumple, mejor buscando los sitios que la velocidad. En la volea es rápida, aunque a dos personas les faltó toque.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: ["dunlop-cx-200-16x19-2027", "yonex-percept-100-2023"],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/descpage-VOSV10.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/VOSV10review.html",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "rRKfIKGNRpE",
+        titulo: "Volkl Vostra V10 300 Tennis Warehouse Review: Speed. Spin. Precision",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "volkl-c10-pro-icon",
+    marca: "Völkl",
+    modelo: "C10 Pro",
+    version: "Icon, probada con la pintura de 2022",
+    anio: 2022,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 349,
+      equilibrio_encordada_mm: 317.5,
+      inercia_swingweight: 326,
+      rigidez_ra: 62,
+      perfil_mm: [20, 20, 20],
+      patron: "16x19"
+    },
+    color_principal: "#E3C41F",
+    color_secundario: "#1D1D20",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Una clásica pesada que trata el brazo con cariño.",
+    para_quien: "Para jugadores avanzados y fuertes que voltean limpio, suben a la red y disfrutan de lo clásico.",
+    no_para_quien: "No es para ti si buscas ayuda, un gran liftado o una raqueta ligera.",
+    lo_mejor: [
+      "Comodidad de otra época",
+      "Volea firme y con toque",
+      "Segura contra saques potentes"
+    ],
+    lo_peor: [
+      "Punto dulce pequeño y bajo",
+      "El peso se nota cuando llega el cansancio"
+    ],
+    sensaciones: "Al golpear es sedosa y contundente, con más masa que chispa. En el saque plano y cortado rinde muy bien, aunque el liftado alto cuesta más. En la volea bloquea, dirige y deja caer la bola.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: ["head-prestige-tour-2023", "wilson-blade-pro-98-16x19-v10", "head-gravity-tour-2025"],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/C10Preview.html",
+        tipo: "prueba"
+      },
+      {
+        nombre: "Tennis.com: prueba en pista",
+        enlace: "https://www.tennis.com/baseline/articles/racquet-review-volkl-c10-pro",
+        tipo: "prueba"
+      },
+      {
+        nombre: "The Tennis Tribe: prueba en pista de tres modelos Völkl",
+        enlace: "https://thetennistribe.com/volkl-racquet-reviews/",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "StW_p5keNTo",
+        titulo: "Volkl C10 Pro 2022 Tennis Racquet Review: 25 years of surgical control & sublime feel",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "prokennex-ki-q-tour-305-2026",
+    marca: "ProKennex",
+    modelo: "Ki Q+ Tour 16x19",
+    version: "305 g",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 98,
+      peso_encordada_g: 323,
+      equilibrio_encordada_mm: 324.9,
+      inercia_swingweight: 325,
+      rigidez_ra: 61,
+      perfil_mm: [20.5, 20.5, 20.5],
+      patron: "16x19"
+    },
+    color_principal: "#A8ACB0",
+    color_secundario: "#86C440",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Control amable que cuida el codo y pide pegada.",
+    para_quien: "Para jugadores con golpe propio que quieren precisión y un tacto muy amortiguado.",
+    no_para_quien: "No es para ti si esperas que la raqueta ponga la velocidad.",
+    lo_mejor: [
+      "Comodidad altísima",
+      "Más efecto del esperado",
+      "Dejadas y bloqueos con temple"
+    ],
+    lo_peor: [
+      "Le falta potencia gratis",
+      "Algunos restos se quedan cortos"
+    ],
+    sensaciones: "Al golpear es precisa y muy amortiguada, y hay que buscar la profundidad. En el saque manda la colocación con efecto. En la volea absorbe bien y se maneja con facilidad.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: ["head-speed-tour-2026", "wilson-blade-98-16x19-v10", "head-gravity-tour-2025"],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/ProKennex_Ki_Q_Tour_305g_16x19_Racquet/descpageRCPK-QT16S.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con dos probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/QT16Sreview.html",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "g9x5tMpQXVk",
+        titulo: "ProKennex Ki Q+Tour (305g) 16x19 & Tour Pro (305g) 18x20 Racquet Review | Which Fits Your Game?",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "prokennex-ki-q5-300-2026",
+    marca: "ProKennex",
+    modelo: "Ki Q+5 300",
+    version: "300 g, probada en la versión de 2021",
+    anio: 2026,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 315,
+      equilibrio_encordada_mm: 334.8,
+      inercia_swingweight: 330,
+      rigidez_ra: 65,
+      perfil_mm: [22, 22, 22],
+      patron: "16x20"
+    },
+    color_principal: "#A8ACB0",
+    color_secundario: "#E0CF2F",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Una locomotora de 300 gramos que no castiga.",
+    para_quien: "Para jugadores de golpe más bien plano que quieren empuje, control y poca vibración.",
+    no_para_quien: "No es para ti si necesitas una raqueta rápida o vives del liftado.",
+    lo_mejor: [
+      "Atraviesa la bola con mucha autoridad",
+      "Estable para su peso",
+      "Buena opción para brazos delicados"
+    ],
+    lo_peor: [
+      "Se siente perezosa al acelerar",
+      "Puede dar demasiada potencia a algunos"
+    ],
+    sensaciones: "Al golpear empuja mucho de derecha y al resto, y el revés a una mano cuesta más. En el saque el probador la vio sólida. En la volea también cumple, aunque no es la más ágil.",
+    nivel: [
+      "avanzado"
+    ],
+    parecidas: ["wilson-pro-staff-97-classic-2026", "tecnifibre-tfight-315s-2025", "head-radical-pro-2025"],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse Europe: ficha con medidas encordada",
+        enlace: "https://www.tenniswarehouse-europe.com/ProKennex_Ki_Q5_300g_Racket/descpageRCWESTGUT-Q5KIY-EN.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennisnerd: prueba de 2021 con cinco jugadores",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/prokennex-racquets-review-must-demo-if-you-have-tennis-elbow/24940",
+        tipo: "prueba"
+      }
+    ],
+    videos: [],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "prokennex-black-ace-300-2025",
+    marca: "ProKennex",
+    modelo: "Black Ace 300",
+    version: "300 g",
+    anio: 2025,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 318,
+      equilibrio_encordada_mm: 329.9,
+      inercia_swingweight: 324,
+      rigidez_ra: 55,
+      perfil_mm: [21, 21, 21],
+      patron: "16x19"
+    },
+    color_principal: "#1A1A1D",
+    color_secundario: "#BE2A30",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Comodísima, pero con días buenos y días raros.",
+    para_quien: "Para jugadores de nivel medio que ponen el confort por delante y agradecen algo de potencia.",
+    no_para_quien: "No es para ti si quieres que la bola salga siempre igual.",
+    lo_mejor: [
+      "Confort entre los mejores",
+      "Restos cortos y bloqueados muy útiles",
+      "Fuerza inesperada para lo blanda que es"
+    ],
+    lo_peor: [
+      "Respuesta irregular según tres de los cuatro",
+      "Los pegadores la desplazan"
+    ],
+    sensaciones: "Al golpear es flexible y potente, pero cuesta repetir el mismo golpe. En el saque hubo de todo: el favorito de uno y el punto débil de otro. En la volea amortigua bien y sufre con bolas pesadas.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: ["wilson-blade-98-16x19-v10"],
+    fuentes: [
+      {
+        nombre: "Tennis Warehouse: ficha con medidas encordada",
+        enlace: "https://www.tennis-warehouse.com/ProKennex_Black_Ace_300/descpageRCPK-PKBAC.html",
+        tipo: "medidas"
+      },
+      {
+        nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio",
+        enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/PKBACreview.html",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "MY9edtwWTvo",
+        titulo: "TW Racquet Review of the ProKennex Black Ace 300: arm friendly racquet meets spin, pocketing & feel",
+        canal: "Tennis Warehouse",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
+    id: "lacoste-l23-2023",
+    marca: "Lacoste",
+    modelo: "L23",
+    version: "300 g",
+    anio: 2023,
+    medidas: {
+      cabeza_in2: 100,
+      peso_encordada_g: 315,
+      equilibrio_encordada_mm: 327.7,
+      inercia_swingweight: 318,
+      rigidez_ra: 69,
+      perfil_mm: [23, 25, 23],
+      patron: "16x19"
+    },
+    color_principal: "#1D6A49",
+    color_secundario: "#F1F1EC",
+    ajuste_pruebas: {
+      potencia: 0,
+      control: 0,
+      efecto: 0,
+      comodidad: 0,
+      manejabilidad: 0,
+      estabilidad: 0
+    },
+    frase: "Más que una cara bonita: fiable desde el fondo.",
+    para_quien: "Para jugadores de nivel medio que quieren una raqueta equilibrada, cómoda y con estilo.",
+    no_para_quien: "No es para ti si buscas el máximo tacto o un control quirúrgico.",
+    lo_mejor: [
+      "Cómoda para lo rígida que es",
+      "Estable y fiable en el peloteo",
+      "Ayuda sin exigir demasiado"
+    ],
+    lo_peor: [
+      "Ligero efecto trampolín",
+      "A un probador le costó algo moverla"
+    ],
+    sensaciones: "Al golpear acompaña bien, con la bola un instante más en las cuerdas. Del saque no cuentan nada las pruebas consultadas. De la volea tampoco, así que conviene probarla antes.",
+    nivel: [
+      "intermedio"
+    ],
+    parecidas: ["babolat-pure-drive-2025", "dunlop-sx-300-2025", "tecnifibre-fire-300-2026"],
+    fuentes: [
+      {
+        nombre: "Tennisnerd: prueba y medidas encordada",
+        enlace: "https://www.tennisnerd.net/gear/racquets/racquet-reviews/the-lacoste-lt-23-review/33417",
+        tipo: "prueba"
+      },
+      {
+        nombre: "La Web del Tenis: opiniones de cuatro probadores",
+        enlace: "https://www.lawebdeltenis.net/diseno-al-servicio-del-equilibrio-y-el-confort/",
+        tipo: "prueba"
+      }
+    ],
+    videos: [
+      {
+        id_youtube: "piLMSTET5EQ",
+        titulo: "Lacoste L23 Review",
+        canal: "Tennisnerd",
+        idioma: "en",
+        tipo: "prueba",
+        con: [],
+        minuto: null
+      }
+    ],
+    comprobado: "2026-12-31"
+  },
+  {
     id: "babolat-pure-drive-2025",
     marca: "Babolat",
     modelo: "Pure Drive",
@@ -4920,7 +5724,7 @@ const RAQUETAS = [
     ],
     sensaciones: "Al golpear es firme y la bola sale con mucha velocidad, aunque esta versión vibra menos que las anteriores. Sacando es donde más brilla: primeros saques rápidos y profundos. En la volea hay opiniones divididas: unos cierran el punto con facilidad y otros echan en falta tacto.",
     nivel: ["intermedio"],
-    parecidas: [],
+    parecidas: ["lacoste-l23-2023", "dunlop-sx-300-2025", "tecnifibre-fire-300-2026"],
     fuentes: [
       { nombre: "Tennis Warehouse: ficha con medidas encordada", enlace: "https://www.tennis-warehouse.com/descpage-BPD25R.html", tipo: "medidas" },
       { nombre: "Tennis Warehouse: prueba con cinco probadores y datos de laboratorio", enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/BPD25Rreview.html", tipo: "prueba" },
@@ -4971,7 +5775,7 @@ const RAQUETAS = [
     ],
     sensaciones: "Al golpear es flexible y la bola se queda un instante más en las cuerdas; premia los golpes largos y a tiempo. Sacando da confianza para arriesgar en la colocación. En la volea llega rápido, pero si te tiran muy fuerte puede faltarle peso.",
     nivel: ["intermedio"],
-    parecidas: [],
+    parecidas: ["head-gravity-mp-2025", "babolat-pure-strike-100-16x20-2024"],
     fuentes: [
       { nombre: "Tennis Warehouse Europe: ficha con medidas encordada", enlace: "https://www.tenniswarehouse-europe.com/Raquette_Yonex_Percept_97_Midnight_Navy/descpage-YPER97.html", tipo: "medidas" },
       { nombre: "Tennis Warehouse: prueba con cuatro probadores y datos de laboratorio", enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/PERM97review.html", tipo: "prueba" },
@@ -5031,7 +5835,7 @@ const RAQUETAS = [
     ],
     sensaciones: "Al golpear es suave y permite soltar el brazo con confianza, sobre todo si le das efecto. En el saque los liftados salen cómodos, aunque algunos probadores echan de menos profundidad. En la volea es rápida y agradable, pero las bolas muy pesadas la empujan.",
     nivel: ["intermedio"],
-    parecidas: [],
+    parecidas: ["yonex-muse-100-2026"],
     fuentes: [
       { nombre: "Tennis Warehouse: ficha con medidas encordada", enlace: "https://www.tennis-warehouse.com/descpage-CL103V.html", tipo: "medidas" },
       { nombre: "Tennis Warehouse: prueba con seis probadores y datos de laboratorio", enlace: "https://www.tennis-warehouse.com/learning_center/racquet_reviews/CL103Vreview.html", tipo: "prueba" },

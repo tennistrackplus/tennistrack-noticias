@@ -18,8 +18,6 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
 main{max-width:640px;margin:0 auto;padding:16px 16px 24px}
-body.con-barra main{padding-bottom:16px}
-body.con-barra footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
 h1,h2,h3{color:var(--acento);line-height:1.2;margin:0;text-wrap:balance}
 h1{font-size:28px;font-weight:800}
 h1:focus{outline:none}
@@ -44,26 +42,45 @@ li{margin:0 0 6px}
 .boton:focus-visible{outline-offset:3px}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
-.volver{margin:-8px 0 4px}
-.portada{padding:8px 0 4px}
-.portada h1{font-size:32px;margin-bottom:8px}
-.portada .boton{margin-top:16px;min-height:52px;font-size:18px}
-.estilos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.estilos a{display:flex;align-items:center;min-height:56px;padding:10px 12px;background:var(--suave);color:var(--acento);border-radius:10px;font-weight:700;line-height:1.25;text-decoration:none}
+.volver{display:flex;justify-content:space-between;gap:16px;margin:-8px 0 4px}
+.portada{padding:12px 0 6px}
+.portada h1{font-size:32px;margin-bottom:6px}
+.puerta h2{margin:0;font-size:20px}
+.puerta .buscador{margin:12px 0 0}
+a.puerta{display:grid;grid-template-columns:1fr 24px;gap:12px;align-items:center;min-height:84px;color:var(--texto);text-decoration:none}
+a.puerta p,.puerta p{margin:2px 0 0;color:var(--sec)}
+.puerta .enlace{margin-top:4px}
+.sugeridas{list-style:none;padding:0;margin:4px 0 0}
+.sugeridas li{margin:0;border-bottom:1px solid var(--borde)}
+.sugeridas a{display:block;padding:10px 0;min-height:48px;text-decoration:none;font-weight:600;line-height:1.3}
+.sugeridas small{display:block;font-weight:400;font-size:14px;color:var(--sec)}
+.elige{display:grid;gap:4px;margin:0 0 14px;font-weight:600}
+.elige select{width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--sec);border-radius:10px;background:var(--tarjeta);color:var(--texto);font:inherit}
+.estilos{display:flex;gap:8px;overflow-x:auto;margin:0 -16px 14px;padding:4px 16px}
+.estilos button{flex:none;min-height:44px;padding:8px 14px;background:var(--suave);color:var(--acento);border:1px solid var(--suave);border-radius:10px;font:inherit;font-weight:600;cursor:pointer}
+.estilos button[aria-pressed=true]{background:var(--acento);border-color:var(--acento);color:#fff}
 .buscador{width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--sec);border-radius:10px;background:var(--tarjeta);color:var(--texto);font:inherit;margin-bottom:12px}
 
 .ficha-lista{display:grid;grid-template-columns:64px 1fr;gap:4px 14px;align-items:start}
-.ficha-lista .dibujo{grid-row:1/3}
 .ficha-lista .dibujo svg{width:64px;height:auto;display:block}
 .ficha-lista a.cuerpo{color:var(--texto);text-decoration:none;display:block}
 .ficha-lista p{margin:4px 0 6px}
 .destaca{font-size:14px;color:var(--sec)}
 .destaca b{color:var(--texto)}
 .destaca .num{font-size:19px;color:var(--acento)}
-.marcar{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:600;color:var(--acento);cursor:pointer}
-.marcar input{width:22px;height:22px;accent-color:var(--acento);margin:0}
-.barra{position:fixed;left:0;right:0;bottom:0;background:var(--tarjeta);border-top:1px solid var(--borde);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:5}
-.barra>div{max-width:608px;margin:0 auto;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+.huecos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 10px}
+.huecos.tres{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.hueco{display:flex;flex-direction:column;align-items:center;min-width:0;min-height:200px;padding:14px 8px 6px;background:var(--tarjeta);border:1px solid var(--borde);border-radius:10px;text-align:center}
+.hueco>a:not(.enlace){flex:1;color:var(--texto);text-decoration:none;font-weight:700;line-height:1.25}
+.hueco>a span{display:block;font-weight:400;font-size:14px;color:var(--sec)}
+.hueco svg{width:52px;height:auto;display:block;margin:0 auto 8px}
+.hueco .enlace{justify-content:center;width:100%}
+.tres .hueco{padding:12px 4px 4px}
+.tres .hueco>a:not(.enlace){font-size:14px}
+.tres .hueco .enlace{font-size:14px}
+a.hueco.libre{justify-content:center;gap:6px;border:2px dashed var(--r3);background:var(--suave);color:var(--acento);font-weight:700;text-decoration:none}
+.hueco.libre b{font-size:40px;line-height:1;font-weight:400}
+.anadir{display:grid;gap:8px}
 
 .pasos{display:flex;gap:4px;margin:4px 0 18px}
 .pasos i{flex:1;height:4px;border-radius:2px;background:var(--borde)}
@@ -114,8 +131,6 @@ dd{margin:2px 0 0;color:var(--sec)}
 .leyenda{display:grid;gap:4px;margin:0 0 12px;padding:0;list-style:none}
 .leyenda li{margin:0}
 .leyenda a{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:center;min-height:44px;color:var(--texto);font-weight:600}
-.dibujos{display:flex;justify-content:center;gap:24px;margin-bottom:8px}
-.dibujos svg{width:72px;height:auto}
 .filas{margin:16px 0 0;padding:0;list-style:none}
 .filas>li{border-top:1px solid var(--borde);padding:10px 0;margin:0}
 .fila-nota{display:grid;grid-template-columns:1fr 92px;gap:10px;align-items:center;height:22px}
@@ -128,9 +143,7 @@ footer{max-width:640px;margin:0 auto;padding:8px 16px calc(24px + env(safe-area-
 /* Tableta: la lista y los resultados, en dos columnas. */
 @media(min-width:760px){
 main:has(#lista),main:has(>article),body:has(#lista) footer{max-width:1040px}
-.barra>div{max-width:1008px}
-.estilos{grid-template-columns:repeat(3,1fr)}
-.portada .boton{max-width:480px}
+.estilos{flex-wrap:wrap;overflow:visible}
 #lista{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 #lista .tarjeta{margin:0}
 #mas{max-width:480px;margin:16px auto 0}
@@ -140,12 +153,11 @@ main:has(>article)>article{grid-column:auto}
 main:has(>article)>.boton{width:100%;max-width:480px;justify-self:center}
 }
 @media(min-width:960px){main:has(>article){grid-template-columns:repeat(3,1fr)}}
-@media(max-width:330px){.estilos{grid-template-columns:1fr}.cab-ficha{grid-template-columns:88px 1fr}.cab-ficha svg{width:88px}}
+@media(max-width:330px){.cab-ficha{grid-template-columns:88px 1fr}.cab-ficha svg{width:88px}}
 </style>
 </head>
 <body>
 <main id="app"><noscript>Activa JavaScript para usar el comparador.</noscript></main>
-<div id="barra"></div>
 <footer>Notas calculadas a partir de medidas y pruebas publicadas. Orientativas: el cordaje y la tensión cambian mucho una raqueta. Contenido elaborado con IA.</footer>
 
 <script src="raquetas.js"></script>
@@ -407,7 +419,6 @@ function barraNota(v, j) {
 /* ---------- Estado ---------- */
 const CLAVE = "comparador_raquetas_test";
 let respuestas = leerTest();
-let seleccion = [];
 function leerTest() {
   try {
     const t = JSON.parse(localStorage.getItem(CLAVE));
@@ -480,20 +491,19 @@ function elegirSorpresa(resto, top, w) {
 function destacadas(r, cuantas) {
   return NOTAS.filter(n => esNum(r.notas[n.id])).sort((a, b) => (r.notas[b.id] - MEDIA[b.id]) - (r.notas[a.id] - MEDIA[a.id])).slice(0, cuantas);
 }
-const volver = () => `<div class="volver"><button class="enlace" data-volver>Volver</button></div>`;
-const casilla = r => `<label class="marcar"><input type="checkbox" data-sel="${esc(r.id)}" ${seleccion.includes(String(r.id)) ? "checked" : ""}>Comparar<span class="oculto"> ${esc(r.nombre)}</span></label>`;
+const volver = () => `<div class="volver"><button class="enlace" data-volver>Volver</button><a class="enlace" href="#/">Inicio</a></div>`;
 function tarjetaLista(r, nota) {
   const d = nota ? [NOTA[nota]] : destacadas(r, 2);
   const txt = d.map(n => `<b>${n.nombre}</b> <span class="num">${esNum(r.final[n.id]) ? r.final[n.id] : "–"}</span> ${palabra(r.final[n.id])}${r.aprox[n.id] ? " (aproximada)" : ""}`).join(" · ");
   return `<li class="tarjeta ficha-lista"><div class="dibujo">${dibujo(r, true)}</div>
-<a class="cuerpo" href="${url(r)}"><h3>${esc(r.nombre)}</h3><span class="sec peq">${esc(r.detalle)}</span><p>${esc(r.frase)}</p><span class="destaca">${nota ? "" : "Destaca en "}${txt}</span></a>${casilla(r)}</li>`;
+<a class="cuerpo" href="${url(r)}"><h3>${esc(r.nombre)}</h3><span class="sec peq">${esc(r.detalle)}</span><p>${esc(r.frase)}</p><span class="destaca">${nota ? "" : "Destaca en "}${txt}</span></a></li>`;
 }
 const POR_TANDA = 20;
 let visibles = POR_TANDA;
 function pintarLista(rs, nota) {
   const c = $("#lista");
   if (!c) return;
-  c.innerHTML = rs.length ? rs.slice(0, visibles).map(r => tarjetaLista(r, nota)).join("") : `<li class="tarjeta">No hay ninguna raqueta con ese nombre. Prueba con la marca o con parte del modelo.</li>`;
+  c.innerHTML = rs.length ? rs.slice(0, visibles).map(r => tarjetaLista(r, nota)).join("") : `<li class="tarjeta">No hay ninguna raqueta con esa búsqueda. Prueba con otra marca o con parte del modelo.</li>`;
   const q = rs.length - visibles, m = $("#mas");
   m.innerHTML = q > 0 ? `<button class="boton claro" id="vermas">Ver ${Math.min(q, POR_TANDA)} más</button>` : "";
   if (q > 0) $("#vermas").onclick = () => { visibles += POR_TANDA; pintarLista(rs, nota); };
@@ -501,32 +511,60 @@ function pintarLista(rs, nota) {
 const LISTA_HTML = `<ul id="lista" style="list-style:none;padding:0;margin:0"></ul><div id="mas"></div>`;
 
 /* ---------- Pantallas ---------- */
-let texto = "";
+let texto = "", marcaElegida = "", orden = "";
+const MARCAS = [...new Set(CATALOGO.map(r => r.marca))].sort((a, b) => a.localeCompare(b, "es"));
+const cuantas = n => n + (n === 1 ? " raqueta" : " raquetas");
+function buscar(t, m) {
+  const p = plano(t).split(/\s+/).filter(Boolean);
+  return CATALOGO.filter(r => (!m || r.marca === m) && p.every(x => r.buscar.includes(x)));
+}
+const selectorMarca = v => `<label class="elige">Marca<select id="marca"><option value="">Todas</option>${MARCAS.map(m => `<option${m === v ? " selected" : ""}>${esc(m)}</option>`).join("")}</select></label>`;
+const FLECHA = `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="#6B0F1A" stroke-width="2.500"/></svg>`;
 function pInicio() {
-  const hay = testCompleto();
-  $("#app").innerHTML = `<div class="portada"><h1 tabindex="-1">¿Qué raqueta va con tu juego?</h1>
-<p class="sec">Seis preguntas y te decimos cuáles probar, y por qué.</p>
-<a class="boton" href="#/test/1">Hacer el test</a>${hay ? `<a class="boton claro" href="#/resultado">Ver mi último resultado</a>` : ""}</div>
-<h2>O dinos qué buscas</h2>
-<nav class="estilos" aria-label="Buscar por estilo">${ORDEN_ESTILOS.map(e => `<a href="#/estilo/${e}">${NOTA[e].busca}</a>`).join("")}</nav>
-<h2>Todas las raquetas</h2>
+  marcaElegida = orden = "";
+  $("#app").innerHTML = `<div class="portada"><h1 tabindex="-1">Encuentra tu raqueta</h1></div>
+<section class="tarjeta puerta"><h2>Busca tu raqueta</h2><p>${CATALOGO.length} modelos de ${MARCAS.length} marcas.</p>
+<form id="f" role="search"><label class="oculto" for="q">Marca o modelo</label><input class="buscador" id="q" type="search" placeholder="Marca o modelo" autocomplete="off" enterkeyhint="search" value="${esc(texto)}"></form>
+<p class="oculto" id="cuenta" role="status"></p><ul class="sugeridas" id="sug"></ul><a class="enlace" id="todas" href="#/buscar"></a></section>
+<a class="tarjeta puerta" href="#/test/1"><span><h2>Haz el test</h2><p>Seis preguntas y te decimos cuáles probar, y por qué.</p></span>${FLECHA}</a>
+<a class="tarjeta puerta" href="#/comparar"><span><h2>Compara</h2><p>Dos o tres raquetas, cara a cara.</p></span>${FLECHA}</a>
+${testCompleto() ? `<a class="enlace" href="#/resultado">Ver mi último resultado del test</a>` : ""}`;
+  const pinta = () => {
+    const hay = texto.trim(), rs = hay ? buscar(texto) : [];
+    $("#sug").innerHTML = rs.slice(0, 5).map(r => `<li><a href="${url(r)}">${esc(r.nombre)}<small>${esc(r.detalle)}</small></a></li>`).join("");
+    $("#cuenta").textContent = hay ? cuantas(rs.length) : "";
+    $("#todas").textContent = !hay ? "Ver todas" : rs.length > 5 ? `Ver las ${rs.length}` : rs.length ? "Ver en la lista" : "No está. Ver todas las que hay";
+  };
+  $("#q").oninput = e => { texto = e.target.value; pinta(); };
+  $("#f").onsubmit = e => { e.preventDefault(); ir("#/buscar"); };
+  $("#todas").onclick = () => { if (!buscar(texto).length) texto = ""; };
+  pinta();
+}
+function pBuscar() {
+  $("#app").innerHTML = `${volver()}<h1 tabindex="-1">Busca tu raqueta</h1><div style="height:14px"></div>
 <label class="oculto" for="q">Buscar por marca o modelo</label>
 <input class="buscador" id="q" type="search" placeholder="Marca o modelo" autocomplete="off" value="${esc(texto)}">
-<p class="oculto" id="cuenta" role="status"></p>${LISTA_HTML}`;
-  const filtrar = () => {
-    const t = plano(texto).split(/\s+/).filter(Boolean);
-    const rs = CATALOGO.filter(r => t.every(p => r.buscar.includes(p)));
-    pintarLista(rs);
-    $("#cuenta").textContent = texto ? rs.length + (rs.length === 1 ? " raqueta" : " raquetas") : "";
+${selectorMarca(marcaElegida)}
+<div class="estilos" role="group" aria-label="Ordenar por lo que buscas">${ORDEN_ESTILOS.map(e => `<button data-orden="${e}" aria-pressed="${orden === e}">${NOTA[e].busca}</button>`).join("")}</div>
+<p class="sec" id="cuenta" role="status"></p>${LISTA_HTML}`;
+  const pinta = () => {
+    const rs = buscar(texto, marcaElegida);
+    if (orden) rs.sort((a, b) => (b.notas[orden] ?? -1) - (a.notas[orden] ?? -1));
+    pintarLista(rs, orden);
+    $("#cuenta").textContent = cuantas(rs.length) + (orden && rs.length > 1 ? `, de más a menos ${NOTA[orden].pide}. Notas de 50 a 95.` : ".");
   };
-  $("#q").oninput = e => { texto = e.target.value; visibles = POR_TANDA; filtrar(); };
-  filtrar();
+  $("#q").oninput = e => { texto = e.target.value; visibles = POR_TANDA; pinta(); };
+  $("#marca").onchange = e => { marcaElegida = e.target.value; visibles = POR_TANDA; pinta(); };
+  const bs = document.querySelectorAll("[data-orden]");
+  bs.forEach(b => b.onclick = () => {
+    orden = orden === b.dataset.orden ? "" : b.dataset.orden; visibles = POR_TANDA;
+    bs.forEach(x => x.setAttribute("aria-pressed", x.dataset.orden === orden)); pinta();
+  });
+  pinta();
 }
 function pEstilo(e) {
-  if (!NOTA[e]) return ir("#/", true);
-  const rs = CATALOGO.slice().sort((a, b) => (b.notas[e] ?? -1) - (a.notas[e] ?? -1));
-  $("#app").innerHTML = `${volver()}<h1 tabindex="-1">${NOTA[e].busca}</h1><p class="sec" style="margin-top:6px">Ordenadas de más a menos ${NOTA[e].pide}. Notas de 50 a 95.</p>${LISTA_HTML}`;
-  pintarLista(rs, e);
+  if (NOTA[e]) orden = e;
+  ir("#/buscar", true);
 }
 function pTest(n) {
   n = parseInt(n, 10);
@@ -579,7 +617,7 @@ function pResultado() {
   $("#app").innerHTML = `${volver()}<h1 tabindex="-1">${top.length > 1 ? "Las que mejor encajan contigo" : top.length ? "La que mejor encaja contigo" : "Ninguna encaja del todo contigo"}</h1><div style="height:14px"></div>
 ${brazo ? `<div class="aviso"><p>Hemos dado prioridad a la comodidad.</p><p>Si te duele, consulta con un fisioterapeuta. Cambiar de raqueta no siempre lo arregla.</p></div>` : ""}
 ${respuestas.nivel === "iniciación" ? `<div class="aviso"><p>Estás empezando: elige la talla y el peso con tu entrenador. Importan más que el modelo.</p></div>` : ""}
-${top.length ? top.map(x => tarjetaResultado(x, act)).join("") : `<div class="tarjeta"><p>Ninguna ${mia ? "otra " : ""}raqueta de esta lista llega al ${ENCAJE.minimo_recomendar} % con lo que pides.</p><a class="boton claro" href="#/">Ver todas las raquetas</a></div>`}
+${top.length ? top.map(x => tarjetaResultado(x, act)).join("") : `<div class="tarjeta"><p>Ninguna ${mia ? "otra " : ""}raqueta de esta lista llega al ${ENCAJE.minimo_recomendar} % con lo que pides.</p><a class="boton claro" href="#/buscar">Ver todas las raquetas</a></div>`}
 ${sor ? `<h2>La sorpresa</h2><p class="sec">No es de las tres primeras, pero juega distinto y merece una prueba.</p>${tarjetaResultado(sor, act, "Sorpresa")}` : ""}
 ${mia ? `<h2>Tu raqueta de ahora</h2>${tarjetaResultado(mia, act)}` : ""}
 ${top.length > 1 ? `<a class="boton" href="#/comparar/${top.map(x => encodeURIComponent(x.r.id)).join(",")}">Comparar ${top.length === 2 ? "las dos" : "las tres"}</a>` : ""}
@@ -636,6 +674,13 @@ function vigilarMiniaturas() {
   });
 }
 
+// Para el comparador: las suyas o, si no tiene, las tres de notas más próximas.
+function similares(r) {
+  const p = (r.parecidas || []).map(i => PORID.get(String(i))).filter(x => x && x !== r);
+  if (p.length) return p.slice(0, 3);
+  const dist = x => NOTAS.reduce((t, n) => t + ((x.final[n.id] ?? 72) - (r.final[n.id] ?? 72)) ** 2, 0);
+  return CATALOGO.filter(x => x !== r).sort((a, b) => dist(a) - dist(b)).slice(0, 3);
+}
 function parecidas(r) {
   const p = (r.parecidas || []).map(i => PORID.get(String(i))).filter(x => x && x !== r);
   const fila = x => `<li><a class="enlace" href="${url(x)}">${esc(x.nombre)}</a></li>`;
@@ -658,12 +703,12 @@ const NOTA_RADAR = `<p class="sec peq" style="margin:12px 0 0">Las notas compara
 const puntos = a => `<ul>${(a || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul>`;
 function pFicha(id) {
   const r = PORID.get(id);
-  if (!r) { $("#app").innerHTML = `${volver()}<h1 tabindex="-1">Esa raqueta no está en la lista</h1><p style="margin-top:10px"><a class="enlace" href="#/">Ver todas las raquetas</a></p>`; return; }
+  if (!r) { $("#app").innerHTML = `${volver()}<h1 tabindex="-1">Esa raqueta no está en la lista</h1><p style="margin-top:10px"><a class="enlace" href="#/buscar">Ver todas las raquetas</a></p>`; return; }
   const ap = NOTAS.filter(n => r.aprox[n.id] && esNum(r.notas[n.id]));
   $("#app").innerHTML = `${volver()}<div class="cab-ficha">${dibujo(r)}<div><h1 tabindex="-1">${esc(r.nombre)}</h1><span class="sec">${esc(r.detalle)}</span><p class="frase">${esc(r.frase)}</p></div></div>
+<a class="boton" style="margin-top:20px" href="${urlComparar([r])}">Comparar con otra</a>
 <div class="dos quien" style="margin-top:20px"><section class="tarjeta"><h2>Para quién es</h2><p>${esc(r.para_quien)}</p></section><section class="tarjeta"><h2>Para quién no</h2><p>${esc(r.no_para_quien)}</p></section></div>
 <h2>Cómo juega</h2><div class="tarjeta">${radar([r])}${ap.length ? `<p class="sec peq" style="margin:8px 0 0">* Nota aproximada: falta alguna medida.</p>` : ""}${frasesPosicion(r)}${NOTA_RADAR}</div>
-${casilla(r)}
 <div class="dos">${(r.lo_mejor || []).length ? `<section><h2>Lo mejor</h2>${puntos(r.lo_mejor)}</section>` : ""}${(r.lo_peor || []).length ? `<section><h2>Lo peor</h2>${puntos(r.lo_peor)}</section>` : ""}</div>
 ${r.sensaciones ? `<h2>Sensaciones</h2><p>${esc(r.sensaciones)}</p>` : ""}
 ${bloqueVideos(r.videos, "Míralo en pista")}
@@ -701,31 +746,50 @@ function veredicto(rs) {
   if (iguales.size) f.push("Prácticamente iguales: " + [...iguales].map(([q, n]) => (q ? q + " " : "") + "en " + lista(n)).join("; ") + ".");
   return f.map(t => `<p>${t}</p>`).join("");
 }
+const urlComparar = rs => "#/comparar/" + rs.map(r => encodeURIComponent(r.id)).join(",");
+const urlElegir = (rs, i) => "#/elegir/" + rs.map(r => encodeURIComponent(r.id)).join(",") + "/" + i;
+const leerIds = t => [...new Set((t || "").split(",").map(s => { try { return decodeURIComponent(s); } catch (e) { return s; } }))].map(i => PORID.get(i)).filter(Boolean).slice(0, 3);
+function sugerir(rs) {
+  const s = similares(rs[0]).filter(x => !rs.includes(x));
+  return s.length ? `<h2>Parecidas a la ${esc(rs[0].nombre)}</h2><div class="anadir">${s.map(x => `<button class="opcion" data-pon="${esc(x.id)}">${esc(x.nombre)}<small>${esc(x.detalle)}</small></button>`).join("")}</div>` : "";
+}
 function pComparar(ids) {
-  const rs = [...new Set((ids || "").split(",").map(s => { try { return decodeURIComponent(s); } catch (e) { return s; } }))].map(i => PORID.get(i)).filter(Boolean).slice(0, 3);
-  if (rs.length < 2) { $("#app").innerHTML = `${volver()}<h1 tabindex="-1">Elige dos o tres raquetas</h1><p style="margin:10px 0 16px">Marca «Comparar» en las que te interesen.</p>${LISTA_HTML}`; pintarLista(CATALOGO); return; }
+  const rs = leerIds(ids);
+  const huecos = rs.map((r, i) => `<div class="hueco"><a href="${url(r)}">${dibujo(r, true)}<span>${esc(r.marca)}</span>${esc(r.modelo)}</a><a class="enlace" href="${urlElegir(rs, i)}">Cambiar<span class="oculto"> ${esc(r.nombre)}</span></a><button class="enlace" data-quita="${i}">Quitar<span class="oculto"> ${esc(r.nombre)}</span></button></div>`);
+  for (let i = rs.length; i < 2; i++) huecos.push(`<a class="hueco libre" href="${urlElegir(rs, i)}"><b aria-hidden="true">+</b>Añadir raqueta</a>`);
+  const cab = `${volver()}<h1 tabindex="-1">Comparador</h1><div class="huecos${rs.length === 3 ? " tres" : ""}">${huecos.join("")}</div>`;
+  const activar = () => {
+    document.querySelectorAll("[data-quita]").forEach(b => b.onclick = () => cambiarPor(urlComparar(rs.filter((_, i) => i !== +b.dataset.quita))));
+    document.querySelectorAll("[data-pon]").forEach(b => b.onclick = () => ir(urlComparar([...rs, PORID.get(b.dataset.pon)])));
+  };
+  if (rs.length < 2) { $("#app").innerHTML = cab + (rs.length ? sugerir(rs) : `<p class="sec">Elige dos y te decimos en qué se diferencian. Luego puedes añadir una tercera.</p>`); activar(); return; }
   const vistos = new Set(), idsR = rs.map(r => String(r.id));
   const vids = rs.flatMap(r => (r.videos || []).filter(v => v.tipo === "comparativa" && (v.con || []).some(c => String(c) !== String(r.id) && idsR.includes(String(c))))).filter(v => !vistos.has(v.id_youtube) && vistos.add(v.id_youtube));
-  $("#app").innerHTML = `${volver()}<h1 tabindex="-1">${rs.length === 2 ? "Cara a cara" : "Las tres, frente a frente"}</h1><div style="height:14px"></div>
-<div class="dibujos">${rs.map(r => dibujo(r)).join("")}</div>
+  $("#app").innerHTML = `${cab}${rs.length === 2 ? `<a class="boton claro" style="margin-bottom:12px" href="${urlElegir(rs, 2)}">+ Añadir una tercera</a>` : ""}
 <div class="tarjeta veredicto"><h2 style="margin-top:0">Con cuál quedarte</h2>${veredicto(rs)}</div>
 ${bloqueVideos(vids, "Míralas en pista")}
 <h2>Sus notas</h2><div class="tarjeta"><ul class="leyenda">${rs.map((r, j) => `<li><a href="${url(r)}">${muestraTrazo(j)}<span>${esc(r.nombre)}</span></a></li>`).join("")}</ul>${radar(rs)}${NOTA_RADAR}
 <ul class="filas">${NOTAS.map(n => `<li><b>${n.nombre}</b>${rs.map((r, j) => `<div class="fila-nota">${barraNota(r.final[n.id], j)}<span><span class="oculto">${esc(r.nombre)}: </span><span class="num">${esNum(r.final[n.id]) ? r.final[n.id] : "–"}${r.aprox[n.id] && esNum(r.final[n.id]) ? "*" : ""}</span> <span class="pal">${palabra(r.final[n.id])}</span></span></div>`).join("")}</li>`).join("")}</ul>
 ${rs.some(r => NOTAS.some(n => r.aprox[n.id])) ? `<p class="sec peq" style="margin:0">* Nota aproximada: falta alguna medida.</p>` : ""}</div>
 <h2>Para quién no</h2><div class="tarjeta">${rs.map((r, i) => `<p${i === rs.length - 1 ? ' style="margin:0"' : ""}><b>${esc(r.nombre)}.</b> ${esc(r.no_para_quien)}</p>`).join("")}</div>`;
+  activar();
   vigilarMiniaturas();
 }
-
-/* ---------- Barra de comparar ---------- */
-function pintarBarra() {
-  const ruta = location.hash.split("/")[1] || "", ver = seleccion.length && ["", "estilo", "ficha", "comparar"].includes(ruta) && !(ruta === "comparar" && document.querySelector(".veredicto"));
-  document.body.classList.toggle("con-barra", !!ver);
-  const n = seleccion.length;
-  $("#barra").innerHTML = ver ? `<div class="barra"><div>${n > 1 ? `<a class="boton" href="#/comparar/${seleccion.map(encodeURIComponent).join(",")}">Comparar ${n}</a>` : `<span>1 elegida. Marca otra para comparar.</span>`}<button class="enlace" id="quitar">Quitar</button></div></div>` : "";
-  if (ver) $("#quitar").onclick = () => { seleccion = []; marcarCasillas(); pintarBarra(); };
+// Elegir raqueta para un hueco. Al elegir, esta pantalla desaparece del historial.
+function pElegir(a) {
+  const corte = a.lastIndexOf("/"), rs = leerIds(a.slice(0, corte)), i = Math.min(parseInt(a.slice(corte + 1), 10) || 0, rs.length, 2);
+  const otras = rs.filter((_, j) => j !== i);
+  $("#app").innerHTML = `${volver()}<h1 tabindex="-1">${rs[i] ? "Cambia la " + esc(rs[i].nombre) : "Elige una raqueta"}</h1><div style="height:14px"></div>
+<label class="oculto" for="qe">Buscar por marca o modelo</label><input class="buscador" id="qe" type="search" placeholder="Marca o modelo" autocomplete="off">
+${selectorMarca("")}<p class="oculto" id="cuenta" role="status"></p><div class="anadir" id="elegir"></div>`;
+  const pinta = () => {
+    const l = buscar($("#qe").value, $("#marca").value).filter(r => !rs.includes(r));
+    $("#elegir").innerHTML = l.map(r => `<button class="opcion" data-v="${esc(r.id)}">${esc(r.nombre)}<small>${esc(r.detalle)}</small></button>`).join("") || `<p class="sec">No hay ninguna raqueta con esa búsqueda.</p>`;
+    $("#cuenta").textContent = cuantas(l.length);
+    $("#elegir").querySelectorAll("button").forEach(b => b.onclick = () => { const n = otras.slice(); n.splice(i, 0, PORID.get(b.dataset.v)); cambiarPor(urlComparar(n)); });
+  };
+  $("#qe").oninput = $("#marca").onchange = pinta; pinta();
 }
-function marcarCasillas() { document.querySelectorAll("[data-sel]").forEach(c => { c.checked = seleccion.includes(c.dataset.sel); c.disabled = !c.checked && seleccion.length >= 3; }); }
 
 /* ---------- Navegación con el hash: el botón atrás funciona solo ---------- */
 const alturas = {};
@@ -734,13 +798,19 @@ function ir(h, sustituir) {
   if (sustituir) { history.replaceState(null, "", h); pintar(); }
   else { haciaDelante = true; location.hash = h; }
 }
+function cambiarPor(h) {
+  ir(h, true);
+  anterior = location.hash;
+  const h1 = $("#app h1");
+  if (h1) h1.focus({ preventScroll: true });
+  window.scrollTo(0, 0);
+}
 function pintar() {
   const h = location.hash || "#/", [, ruta = "", ...arg] = h.split("/");
   let a = arg.join("/");
-  if (ruta !== "comparar") { try { a = decodeURIComponent(a); } catch (e) { /* se deja tal cual */ } }
+  if (ruta !== "comparar" && ruta !== "elegir") { try { a = decodeURIComponent(a); } catch (e) { /* se deja tal cual */ } }
   if (!CATALOGO.length) { $("#app").innerHTML = `<h1 tabindex="-1">No se ha podido cargar la lista de raquetas</h1><p style="margin-top:10px">Comprueba la conexión y vuelve a abrir esta pantalla.</p>`; return; }
-  ({ estilo: pEstilo, test: pTest, resultado: pResultado, ficha: pFicha, comparar: pComparar }[ruta] || pInicio)(a);
-  marcarCasillas(); pintarBarra();
+  ({ buscar: pBuscar, elegir: pElegir, estilo: pEstilo, test: pTest, resultado: pResultado, ficha: pFicha, comparar: pComparar }[ruta] || pInicio)(a);
 }
 function cambiar() {
   const delante = haciaDelante; haciaDelante = false;
@@ -759,13 +829,6 @@ document.addEventListener("click", e => {
   const a = e.target.closest('a[href^="#/"]');
   if (a) { haciaDelante = a.getAttribute("href") !== location.hash; }
   if (e.target.closest("[data-volver]")) { if (pasos > 0) history.back(); else ir("#/"); }
-});
-document.addEventListener("change", e => {
-  const id = e.target.dataset && e.target.dataset.sel;
-  if (!id) return;
-  seleccion = seleccion.filter(x => x !== id);
-  if (e.target.checked && seleccion.length < 3) seleccion.push(id);
-  marcarCasillas(); pintarBarra();
 });
 anterior = location.hash || "#/";
 pintar();

@@ -1,0 +1,17 @@
+estado: nada
+texto:
+android:
+iphone:
+
+# ---- Cómo se usa (las líneas con # no cuentan) ----
+# estado: nada         no sale ningún aviso
+# estado: error        «Hay un problema» (rojo)
+# estado: trabajando   «Estamos trabajando en ello» (naranja)
+# estado: solucionado  «Ya está solucionado» (verde)
+# estado: actualiza    «Hay una versión nueva» (granate, con botón)
+#
+# texto: lo que quieras contar, en una sola línea.
+# android / iphone: el número de la versión que ya lo arregla (ejemplo: 207).
+# Así sale el botón Actualizar solo a quien tenga una anterior. Si no hace
+# falta actualizar, se dejan vacíos.
+# appstore: la dirección de la app en el App Store, cuando esté publicada.
